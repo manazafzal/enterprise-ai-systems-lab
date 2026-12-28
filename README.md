@@ -6,6 +6,17 @@ Ten runnable engineering studies of enterprise AI assurance, data integrity, mod
 
 [Portfolio](https://manazafzal.com.au/) · [Try AgentProof](https://manazafzal.com.au/apps/agentproof/) · [LinkedIn](https://www.linkedin.com/in/manazafzal/)
 
+## Refactor branch evidence
+
+Phase 1 is source formatting only. The previous release at commit
+`fe37dbcf2f731930096272174c0809b664fb872b` remains the immutable baseline for its
+recorded evidence and historical verification logs. Source-byte hashes in old
+LabScope, ContractOps, Incident Atlas and VisionForge evidence refer to those
+original source files. The files and recorded measurements are preserved, not
+re-hashed or presented as new experimental evidence. For the candidate's fresh
+local test results and exact formatting audit, see
+[Phase 1 verification](verification/PHASE1.md). The live service has not changed.
+
 ## What you can run
 
 | System | Engineering focus | Live guest application |
