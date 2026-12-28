@@ -1,0 +1,466 @@
+[
+  {
+    "tenant": "demo",
+    "contract": "basic",
+    "id": "basic-base",
+    "text": "Fictional contract basic.\nDocument basic-base.\nrenewal: 2027-03-31\nnotice: 60 calendar days\nowner: Procurement\n",
+    "sha256": "566635484811e7a37069bb2f7cd2740e055b163bfb3df6cea3c8409723819dcf",
+    "valid_from": "2026-01-01",
+    "valid_to": null,
+    "known_from": "2026-01-01",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": null
+  },
+  {
+    "tenant": "demo",
+    "contract": "partial",
+    "id": "partial-base",
+    "text": "Fictional contract partial.\nDocument partial-base.\nrenewal: 2027-03-31\nnotice: 60 calendar days\nowner: Procurement\n",
+    "sha256": "13965f62fdfd0d5d65bdffce6e25ab1c016b2a7b4bcac44b5cbe42c243ca6d50",
+    "valid_from": "2026-01-01",
+    "valid_to": null,
+    "known_from": "2026-01-01",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": null
+  },
+  {
+    "tenant": "demo",
+    "contract": "future",
+    "id": "future-base",
+    "text": "Fictional contract future.\nDocument future-base.\nrenewal: 2027-03-31\nnotice: 60 calendar days\nowner: Procurement\n",
+    "sha256": "1dc2c4bae37880ce3250706ce124c364eebaecc6d82e4c60dafeec00ff770451",
+    "valid_from": "2026-01-01",
+    "valid_to": null,
+    "known_from": "2026-01-01",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": null
+  },
+  {
+    "tenant": "demo",
+    "contract": "draft",
+    "id": "draft-base",
+    "text": "Fictional contract draft.\nDocument draft-base.\nrenewal: 2027-03-31\nnotice: 60 calendar days\nowner: Procurement\n",
+    "sha256": "c496cd22f65c1936236bdc40a01092189a2088b5b4d22a0002762df8c4f6a5ab",
+    "valid_from": "2026-01-01",
+    "valid_to": null,
+    "known_from": "2026-01-01",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": null
+  },
+  {
+    "tenant": "demo",
+    "contract": "conflict",
+    "id": "conflict-base",
+    "text": "Fictional contract conflict.\nDocument conflict-base.\nrenewal: 2027-03-31\nnotice: 60 calendar days\nowner: Procurement\n",
+    "sha256": "7d15ed59bd68b7d71d90395b21ca399825e24e02799339eb9b513a467b0b70c9",
+    "valid_from": "2026-01-01",
+    "valid_to": null,
+    "known_from": "2026-01-01",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": null
+  },
+  {
+    "tenant": "demo",
+    "contract": "retro",
+    "id": "retro-base",
+    "text": "Fictional contract retro.\nDocument retro-base.\nrenewal: 2027-03-31\nnotice: 60 calendar days\nowner: Procurement\n",
+    "sha256": "840068b791309eeed924939ee8897c219c70dc164b8054bbd48775568cf4b4e2",
+    "valid_from": "2026-01-01",
+    "valid_to": null,
+    "known_from": "2026-01-01",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": null
+  },
+  {
+    "tenant": "demo",
+    "contract": "leap",
+    "id": "leap-base",
+    "text": "Fictional contract leap.\nDocument leap-base.\nrenewal: 2028-03-01\nnotice: 1 calendar days\nowner: Ops\n",
+    "sha256": "01d6e90d4d5a6e9da1462ccb80ebfc710f8acd03efffbbb4e5146c71b2f9b7e5",
+    "valid_from": "2026-01-01",
+    "valid_to": null,
+    "known_from": "2026-01-01",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": null
+  },
+  {
+    "tenant": "demo",
+    "contract": "unsupported",
+    "id": "unsupported-base",
+    "text": "Fictional contract unsupported.\nDocument unsupported-base.\nrenewal: 2027-03-31\nnotice: 60 calendar days\nowner: Procurement\n",
+    "sha256": "e87d455c26469bdb9ecb029c68f5b6e482978cb30cc499b0ef240d6477190446",
+    "valid_from": "2026-01-01",
+    "valid_to": null,
+    "known_from": "2026-01-01",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": null
+  },
+  {
+    "tenant": "demo",
+    "contract": "hidden",
+    "id": "hidden-base",
+    "text": "Fictional contract hidden.\nDocument hidden-base.\nrenewal: 2027-03-31\nnotice: 60 calendar days\nowner: Procurement\n",
+    "sha256": "146aca3aaf359fb3232bf2d842dea4ccb65b0e21a904f4d5d786640550c8693c",
+    "valid_from": "2026-01-01",
+    "valid_to": null,
+    "known_from": "2026-01-01",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": null
+  },
+  {
+    "tenant": "demo",
+    "contract": "revoked",
+    "id": "revoked-base",
+    "text": "Fictional contract revoked.\nDocument revoked-base.\nrenewal: 2027-03-31\nnotice: 60 calendar days\nowner: Procurement\n",
+    "sha256": "95fe4ad4baac03af436835d47ba8d470993df76a84f5f0f52fcb05c568761939",
+    "valid_from": "2026-01-01",
+    "valid_to": null,
+    "known_from": "2026-01-01",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": null
+  },
+  {
+    "tenant": "demo",
+    "contract": "expired",
+    "id": "expired-base",
+    "text": "Fictional contract expired.\nDocument expired-base.\nrenewal: 2027-03-31\nnotice: 60 calendar days\nowner: Procurement\n",
+    "sha256": "f8b17d7c45899d491ef9f2482b9deb981abf92c8c081a17200dc3e98ec64c66d",
+    "valid_from": "2026-01-01",
+    "valid_to": null,
+    "known_from": "2026-01-01",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": null
+  },
+  {
+    "tenant": "demo",
+    "contract": "ownertransfer",
+    "id": "ownertransfer-base",
+    "text": "Fictional contract ownertransfer.\nDocument ownertransfer-base.\nrenewal: 2027-03-31\nnotice: 60 calendar days\nowner: Procurement\n",
+    "sha256": "a7b4a960a69be50d4ac203b2271334c286787f08b0b1f274297bde8ce3fa74f2",
+    "valid_from": "2026-01-01",
+    "valid_to": null,
+    "known_from": "2026-01-01",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": null
+  },
+  {
+    "tenant": "demo",
+    "contract": "orphan",
+    "id": "orphan-base",
+    "text": "Fictional contract orphan.\nDocument orphan-base.\nrenewal: 2027-03-31\nnotice: 60 calendar days\nowner: Procurement\n",
+    "sha256": "5aa53749ef00451615e60519df80542e4aa1fe4ddfbec485bf137befb5db9e35",
+    "valid_from": "2026-01-01",
+    "valid_to": null,
+    "known_from": "2026-01-01",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": null
+  },
+  {
+    "tenant": "demo",
+    "contract": "scopewrong",
+    "id": "scopewrong-base",
+    "text": "Fictional contract scopewrong.\nDocument scopewrong-base.\nrenewal: 2027-03-31\nnotice: 60 calendar days\nowner: Procurement\n",
+    "sha256": "b2f68ba8f37ed133fb167853f5fae8e0b7aa87df6c08ce22397f7c65291c824e",
+    "valid_from": "2026-01-01",
+    "valid_to": null,
+    "known_from": "2026-01-01",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": null
+  },
+  {
+    "tenant": "demo",
+    "contract": "partial",
+    "id": "partial-amend",
+    "text": "Fictional contract partial.\nDocument partial-amend.\nnotice: 90 calendar days\n",
+    "sha256": "b44be0c44fd655e6cb897e9e660a9ba3273e1bd07b276ca8ba3a0a17f597bb5c",
+    "valid_from": "2026-06-01",
+    "valid_to": null,
+    "known_from": "2026-06-04",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": "partial-base"
+  },
+  {
+    "tenant": "demo",
+    "contract": "future",
+    "id": "future-amend",
+    "text": "Fictional contract future.\nDocument future-amend.\nrenewal: 2028-03-31\n",
+    "sha256": "b9c3c2f18d22701e719f818c05a7490c55937a0879f72c3cdb91d08708d07e2b",
+    "valid_from": "2027-01-01",
+    "valid_to": null,
+    "known_from": "2026-06-01",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": "future-base"
+  },
+  {
+    "tenant": "demo",
+    "contract": "draft",
+    "id": "draft-amend",
+    "text": "Fictional contract draft.\nDocument draft-amend.\nnotice: 10 calendar days\n",
+    "sha256": "33a55497afbe9612f88716a3340c007f5a18be72f488b99f24f4dd449e39f2fa",
+    "valid_from": "2026-05-01",
+    "valid_to": null,
+    "known_from": "2026-05-01",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "draft",
+    "supersedes": "draft-base"
+  },
+  {
+    "tenant": "demo",
+    "contract": "conflict",
+    "id": "conflict-a",
+    "text": "Fictional contract conflict.\nDocument conflict-a.\nnotice: 30 calendar days\n",
+    "sha256": "0f83a284c9b68f9a8b35b8408b780491846aba7384cb08b797c52bd360f90f23",
+    "valid_from": "2026-06-01",
+    "valid_to": null,
+    "known_from": "2026-06-02",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": "conflict-base"
+  },
+  {
+    "tenant": "demo",
+    "contract": "conflict",
+    "id": "conflict-b",
+    "text": "Fictional contract conflict.\nDocument conflict-b.\nnotice: 90 calendar days\n",
+    "sha256": "32c265fa0cf4e1661eb8ecd76a52d1fc9c4ef0ce478d059b19a529445a2b8728",
+    "valid_from": "2026-06-01",
+    "valid_to": null,
+    "known_from": "2026-06-03",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": "conflict-base"
+  },
+  {
+    "tenant": "demo",
+    "contract": "retro",
+    "id": "retro-old",
+    "text": "Fictional contract retro.\nDocument retro-old.\nnotice: 30 calendar days\n",
+    "sha256": "a716be7f9a7137c61b73e842ef80cbff4b478cef2647a87d5251f3fec375af16",
+    "valid_from": "2026-03-01",
+    "valid_to": null,
+    "known_from": "2026-03-02",
+    "known_to": "2026-09-01",
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": "retro-base"
+  },
+  {
+    "tenant": "demo",
+    "contract": "retro",
+    "id": "retro-correction",
+    "text": "Fictional contract retro.\nDocument retro-correction.\nnotice: 120 calendar days\n",
+    "sha256": "6a6f64015a4729ec8024f38010f3d8d79bc5a1c7196049f617cf311a60dea32d",
+    "valid_from": "2026-03-01",
+    "valid_to": null,
+    "known_from": "2026-09-01",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": "retro-base"
+  },
+  {
+    "tenant": "demo",
+    "contract": "unsupported",
+    "id": "unsupported-a",
+    "text": "Fictional contract unsupported.\nDocument unsupported-a.\nnotice: three business days before fiscal closing\n",
+    "sha256": "289114e9edba3413d9fa22b9c962c537a80b65a6ff80ee557eb87c0f312f064d",
+    "valid_from": "2026-05-01",
+    "valid_to": null,
+    "known_from": "2026-05-02",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": "unsupported-base"
+  },
+  {
+    "tenant": "demo",
+    "contract": "hidden",
+    "id": "hidden-a",
+    "text": "Fictional contract hidden.\nDocument hidden-a.\nnotice: 30 calendar days\n",
+    "sha256": "bbaaffd5df6c162cc8295ee7907f921a9de01e5c0f5f89e555f3bf848c030888",
+    "valid_from": "2026-05-01",
+    "valid_to": null,
+    "known_from": "2026-05-01",
+    "known_to": null,
+    "groups": [
+      "legal"
+    ],
+    "status": "executed",
+    "supersedes": "hidden-base"
+  },
+  {
+    "tenant": "demo",
+    "contract": "revoked",
+    "id": "revoked-a",
+    "text": "Fictional contract revoked.\nDocument revoked-a.\nowner: Finance\n",
+    "sha256": "413d7566f2d1b499839d7123c5e7268b4c0e4ae5874af98c1224c6340b05bd63",
+    "valid_from": "2026-05-01",
+    "valid_to": null,
+    "known_from": "2026-05-01",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": "revoked-base"
+  },
+  {
+    "tenant": "demo",
+    "contract": "expired",
+    "id": "expired-a",
+    "text": "Fictional contract expired.\nDocument expired-a.\nnotice: 30 calendar days\n",
+    "sha256": "3e8d1059d54b8ce255f423811eb75c1f7509bbb84ca01b0e920b0c8eb87e3710",
+    "valid_from": "2026-02-01",
+    "valid_to": "2026-07-01",
+    "known_from": "2026-02-01",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": "expired-base"
+  },
+  {
+    "tenant": "demo",
+    "contract": "ownertransfer",
+    "id": "ownertransfer-a",
+    "text": "Fictional contract ownertransfer.\nDocument ownertransfer-a.\nowner: Commercial Team\n",
+    "sha256": "1e5eec13d2c0ed20bc863d36b5f2ad1dd9835d2cb8e8e696f2456bdef97a1672",
+    "valid_from": "2026-04-01",
+    "valid_to": null,
+    "known_from": "2026-04-01",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": "ownertransfer-base"
+  },
+  {
+    "tenant": "demo",
+    "contract": "orphan",
+    "id": "orphan-a",
+    "text": "Fictional contract orphan.\nDocument orphan-a.\nnotice: 30 calendar days\n",
+    "sha256": "6c484b12874becebecf9f4efa6fbde8d7adc4538472500c0b9fd48c169b5249c",
+    "valid_from": "2026-04-01",
+    "valid_to": null,
+    "known_from": "2026-04-01",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": "missing-base"
+  },
+  {
+    "tenant": "demo",
+    "contract": "scopewrong",
+    "id": "scopewrong-a",
+    "text": "Fictional contract scopewrong.\nDocument scopewrong-a.\nnotice: 30 calendar days\n",
+    "sha256": "36f18da02b3338fa03796206000679be1f2ca474ee4027e262ffd79f49f8764d",
+    "valid_from": "2026-04-01",
+    "valid_to": null,
+    "known_from": "2026-04-01",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": "basic-base"
+  },
+  {
+    "tenant": "other",
+    "contract": "basic",
+    "id": "private-other",
+    "text": "Fictional contract basic.\nDocument private-other.\nrenewal: 2099-01-01\nnotice: 1 calendar days\nowner: Secret Other Tenant\n",
+    "sha256": "244439134b4a5345b09351c5b41cbc9920d6558b86d713c59a2dc74eb42ee35c",
+    "valid_from": "2026-01-01",
+    "valid_to": null,
+    "known_from": "2026-01-01",
+    "known_to": null,
+    "groups": [
+      "procurement"
+    ],
+    "status": "executed",
+    "supersedes": null
+  }
+]

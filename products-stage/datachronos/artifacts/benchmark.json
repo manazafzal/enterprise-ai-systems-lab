@@ -1,0 +1,1735 @@
+{
+  "label": "SYNTHETIC LOCAL RESEARCH, NOT PRODUCTION WAREHOUSE",
+  "events_initial": 100000,
+  "seed": 812,
+  "scenarios": [
+    {
+      "version": 1,
+      "parent": 0,
+      "schema_version": 1,
+      "changes": 1,
+      "dag": {
+        "event_revision": [],
+        "daily": [
+          "event_revision"
+        ],
+        "trailing7_count": [
+          "daily"
+        ],
+        "trailing30_amount": [
+          "daily"
+        ]
+      },
+      "affected_daily": [
+        [
+          3,
+          0
+        ]
+      ],
+      "affected_count7": 7,
+      "affected_amount30": 30,
+      "incremental": {
+        "event_rows_returned": 11,
+        "prior_feature_rows_returned": 90,
+        "impacted_features": 30,
+        "revised_features": 30,
+        "wall_ms": 1.659,
+        "python_peak_bytes": 24088
+      },
+      "full": {
+        "event_rows_represented": 100001,
+        "feature_rows": 10800,
+        "wall_ms": 59.107,
+        "python_peak_bytes": 1562161
+      },
+      "equal": true,
+      "source_sha256": "b2c1be4ed903d099dfb8fc351425eb036c7e762a12052e17a5cde1ea2e49be19",
+      "feature_sha256": "4bce59c703d8d4d4b26849f4a21f384a5b5d51e6537fd3e52db03257dcfc79b6",
+      "oracle_sha256": "4bce59c703d8d4d4b26849f4a21f384a5b5d51e6537fd3e52db03257dcfc79b6",
+      "samples": [
+        [
+          3,
+          0,
+          11,
+          190702,
+          11,
+          190702
+        ],
+        [
+          3,
+          1,
+          11,
+          218944,
+          22,
+          409646
+        ],
+        [
+          3,
+          2,
+          11,
+          245084,
+          33,
+          654730
+        ],
+        [
+          3,
+          3,
+          10,
+          238558,
+          43,
+          893288
+        ],
+        [
+          3,
+          4,
+          8,
+          172426,
+          51,
+          1065714
+        ],
+        [
+          3,
+          5,
+          9,
+          204174,
+          60,
+          1269888
+        ],
+        [
+          3,
+          6,
+          8,
+          155560,
+          68,
+          1425448
+        ],
+        [
+          3,
+          7,
+          8,
+          305772,
+          65,
+          1731220
+        ],
+        [
+          3,
+          8,
+          10,
+          215563,
+          64,
+          1946783
+        ],
+        [
+          3,
+          9,
+          15,
+          301935,
+          68,
+          2248718
+        ],
+        [
+          3,
+          10,
+          11,
+          298286,
+          69,
+          2547004
+        ],
+        [
+          3,
+          11,
+          9,
+          249912,
+          70,
+          2796916
+        ]
+      ],
+      "metrics_scope": "Wall/Python traced allocation of incremental calculation+feature write vs independent full SQL calculation + fetch; excludes common input CDC transaction, snapshots hashing, and oracle comparison; counts returned source/feature rows not SQLite pages",
+      "scenario": "late",
+      "end_to_end_ms_including_hash_and_oracle": 320.462
+    },
+    {
+      "version": 2,
+      "parent": 1,
+      "schema_version": 1,
+      "changes": 1,
+      "dag": {
+        "event_revision": [],
+        "daily": [
+          "event_revision"
+        ],
+        "trailing7_count": [
+          "daily"
+        ],
+        "trailing30_amount": [
+          "daily"
+        ]
+      },
+      "affected_daily": [
+        [
+          32,
+          50
+        ]
+      ],
+      "affected_count7": 7,
+      "affected_amount30": 30,
+      "incremental": {
+        "event_rows_returned": 9,
+        "prior_feature_rows_returned": 90,
+        "impacted_features": 30,
+        "revised_features": 30,
+        "wall_ms": 2.548,
+        "python_peak_bytes": 18232
+      },
+      "full": {
+        "event_rows_represented": 100000,
+        "feature_rows": 10800,
+        "wall_ms": 86.034,
+        "python_peak_bytes": 1562161
+      },
+      "equal": true,
+      "source_sha256": "bec324f0b6580fb64fcbb30807c9c100869eb09fbc79d8f30195c434951ce6ba",
+      "feature_sha256": "26cfb2508bcb608942166ac900eaa88cad1951f292c6c7bc1a0df4f457e3972b",
+      "oracle_sha256": "26cfb2508bcb608942166ac900eaa88cad1951f292c6c7bc1a0df4f457e3972b",
+      "samples": [
+        [
+          32,
+          50,
+          9,
+          199364,
+          62,
+          7608647
+        ],
+        [
+          32,
+          51,
+          7,
+          228438,
+          61,
+          7580977
+        ],
+        [
+          32,
+          52,
+          8,
+          180889,
+          55,
+          7553227
+        ],
+        [
+          32,
+          53,
+          7,
+          177314,
+          55,
+          7581221
+        ],
+        [
+          32,
+          54,
+          8,
+          196858,
+          54,
+          7448625
+        ],
+        [
+          32,
+          55,
+          8,
+          244862,
+          54,
+          7370314
+        ],
+        [
+          32,
+          56,
+          14,
+          360244,
+          61,
+          7459133
+        ],
+        [
+          32,
+          57,
+          9,
+          257235,
+          61,
+          7138025
+        ],
+        [
+          32,
+          58,
+          13,
+          307231,
+          67,
+          7334467
+        ],
+        [
+          32,
+          59,
+          12,
+          230221,
+          71,
+          7339443
+        ],
+        [
+          32,
+          60,
+          8,
+          236419,
+          72,
+          7372916
+        ],
+        [
+          32,
+          61,
+          13,
+          333529,
+          77,
+          7575870
+        ]
+      ],
+      "metrics_scope": "Wall/Python traced allocation of incremental calculation+feature write vs independent full SQL calculation + fetch; excludes common input CDC transaction, snapshots hashing, and oracle comparison; counts returned source/feature rows not SQLite pages",
+      "scenario": "deletion",
+      "end_to_end_ms_including_hash_and_oracle": 339.491
+    },
+    {
+      "version": 3,
+      "parent": 2,
+      "schema_version": 1,
+      "changes": 1,
+      "dag": {
+        "event_revision": [],
+        "daily": [
+          "event_revision"
+        ],
+        "trailing7_count": [
+          "daily"
+        ],
+        "trailing30_amount": [
+          "daily"
+        ]
+      },
+      "affected_daily": [
+        [
+          11,
+          89
+        ],
+        [
+          65,
+          21
+        ]
+      ],
+      "affected_count7": 8,
+      "affected_amount30": 31,
+      "incremental": {
+        "event_rows_returned": 16,
+        "prior_feature_rows_returned": 180,
+        "impacted_features": 31,
+        "revised_features": 31,
+        "wall_ms": 1.548,
+        "python_peak_bytes": 39120
+      },
+      "full": {
+        "event_rows_represented": 100000,
+        "feature_rows": 10800,
+        "wall_ms": 56.021,
+        "python_peak_bytes": 1562161
+      },
+      "equal": true,
+      "source_sha256": "9a35e67833631f86d61c64e91d87da39cc1a96a5d42966e5fec6652e8b1eac19",
+      "feature_sha256": "17afecceffa15b44a3cd606270edb5943e1e7b5ddd0c0a49b9c0371635c0a675",
+      "oracle_sha256": "17afecceffa15b44a3cd606270edb5943e1e7b5ddd0c0a49b9c0371635c0a675",
+      "samples": [
+        [
+          11,
+          89,
+          7,
+          194232,
+          73,
+          7283843
+        ],
+        [
+          65,
+          21,
+          9,
+          261517,
+          78,
+          5540976
+        ],
+        [
+          65,
+          22,
+          3,
+          85946,
+          73,
+          5626922
+        ],
+        [
+          65,
+          23,
+          8,
+          189423,
+          69,
+          5816345
+        ],
+        [
+          65,
+          24,
+          4,
+          149199,
+          61,
+          5965544
+        ],
+        [
+          65,
+          25,
+          5,
+          78749,
+          54,
+          6044293
+        ],
+        [
+          65,
+          26,
+          5,
+          130647,
+          43,
+          6174940
+        ],
+        [
+          65,
+          27,
+          11,
+          242039,
+          45,
+          6416979
+        ],
+        [
+          65,
+          28,
+          8,
+          212789,
+          44,
+          6629768
+        ],
+        [
+          65,
+          29,
+          9,
+          227248,
+          50,
+          6857016
+        ],
+        [
+          65,
+          30,
+          12,
+          339873,
+          54,
+          6905614
+        ],
+        [
+          65,
+          31,
+          14,
+          347488,
+          64,
+          7045723
+        ]
+      ],
+      "metrics_scope": "Wall/Python traced allocation of incremental calculation+feature write vs independent full SQL calculation + fetch; excludes common input CDC transaction, snapshots hashing, and oracle comparison; counts returned source/feature rows not SQLite pages",
+      "scenario": "move",
+      "end_to_end_ms_including_hash_and_oracle": 292.619
+    },
+    {
+      "version": 4,
+      "parent": 3,
+      "schema_version": 2,
+      "changes": 0,
+      "dag": {
+        "event_revision": [],
+        "daily": [
+          "event_revision"
+        ],
+        "trailing7_count": [
+          "daily"
+        ],
+        "trailing30_amount": [
+          "daily"
+        ]
+      },
+      "affected_daily": [],
+      "affected_count7": 0,
+      "affected_amount30": 0,
+      "incremental": {
+        "event_rows_returned": 0,
+        "prior_feature_rows_returned": 0,
+        "impacted_features": 0,
+        "revised_features": 0,
+        "wall_ms": 0.037,
+        "python_peak_bytes": 448
+      },
+      "full": {
+        "event_rows_represented": 100000,
+        "feature_rows": 10800,
+        "wall_ms": 83.839,
+        "python_peak_bytes": 1562129
+      },
+      "equal": true,
+      "source_sha256": "9a35e67833631f86d61c64e91d87da39cc1a96a5d42966e5fec6652e8b1eac19",
+      "feature_sha256": "17afecceffa15b44a3cd606270edb5943e1e7b5ddd0c0a49b9c0371635c0a675",
+      "oracle_sha256": "17afecceffa15b44a3cd606270edb5943e1e7b5ddd0c0a49b9c0371635c0a675",
+      "samples": [],
+      "metrics_scope": "Wall/Python traced allocation of incremental calculation+feature write vs independent full SQL calculation + fetch; excludes common input CDC transaction, snapshots hashing, and oracle comparison; counts returned source/feature rows not SQLite pages",
+      "scenario": "schema",
+      "end_to_end_ms_including_hash_and_oracle": 346.637
+    },
+    {
+      "version": 5,
+      "parent": 4,
+      "schema_version": 2,
+      "changes": 1,
+      "dag": {
+        "event_revision": [],
+        "daily": [
+          "event_revision"
+        ],
+        "trailing7_count": [
+          "daily"
+        ],
+        "trailing30_amount": [
+          "daily"
+        ]
+      },
+      "affected_daily": [
+        [
+          4,
+          89
+        ]
+      ],
+      "affected_count7": 1,
+      "affected_amount30": 1,
+      "incremental": {
+        "event_rows_returned": 12,
+        "prior_feature_rows_returned": 90,
+        "impacted_features": 1,
+        "revised_features": 1,
+        "wall_ms": 0.326,
+        "python_peak_bytes": 16156
+      },
+      "full": {
+        "event_rows_represented": 100001,
+        "feature_rows": 10800,
+        "wall_ms": 58.995,
+        "python_peak_bytes": 1562769
+      },
+      "equal": true,
+      "source_sha256": "5e281ccee18e209d32e0621ea767418c5c8e71f079d521ee732ec2685274e590",
+      "feature_sha256": "2fe1204f5968c66810b047957335d4f77fd94c6a8d5e3931e546855c566a84bc",
+      "oracle_sha256": "2fe1204f5968c66810b047957335d4f77fd94c6a8d5e3931e546855c566a84bc",
+      "samples": [
+        [
+          4,
+          89,
+          12,
+          251547,
+          70,
+          7531479
+        ]
+      ],
+      "metrics_scope": "Wall/Python traced allocation of incremental calculation+feature write vs independent full SQL calculation + fetch; excludes common input CDC transaction, snapshots hashing, and oracle comparison; counts returned source/feature rows not SQLite pages",
+      "scenario": "boundary",
+      "end_to_end_ms_including_hash_and_oracle": 297.493
+    },
+    {
+      "version": 6,
+      "parent": 5,
+      "schema_version": 2,
+      "changes": 120,
+      "dag": {
+        "event_revision": [],
+        "daily": [
+          "event_revision"
+        ],
+        "trailing7_count": [
+          "daily"
+        ],
+        "trailing30_amount": [
+          "daily"
+        ]
+      },
+      "affected_daily": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          60
+        ],
+        [
+          1,
+          53
+        ],
+        [
+          2,
+          31
+        ],
+        [
+          2,
+          46
+        ],
+        [
+          2,
+          72
+        ],
+        [
+          3,
+          28
+        ],
+        [
+          3,
+          39
+        ],
+        [
+          4,
+          32
+        ],
+        [
+          4,
+          39
+        ],
+        [
+          4,
+          50
+        ],
+        [
+          5,
+          25
+        ],
+        [
+          5,
+          54
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          6,
+          18
+        ],
+        [
+          6,
+          66
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          7,
+          70
+        ],
+        [
+          8,
+          64
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          49
+        ],
+        [
+          9,
+          57
+        ],
+        [
+          10,
+          50
+        ],
+        [
+          10,
+          64
+        ],
+        [
+          10,
+          86
+        ],
+        [
+          11,
+          32
+        ],
+        [
+          11,
+          43
+        ],
+        [
+          11,
+          89
+        ],
+        [
+          12,
+          27
+        ],
+        [
+          12,
+          36
+        ],
+        [
+          12,
+          53
+        ],
+        [
+          12,
+          73
+        ],
+        [
+          13,
+          6
+        ],
+        [
+          13,
+          11
+        ],
+        [
+          13,
+          29
+        ],
+        [
+          13,
+          71
+        ],
+        [
+          14,
+          22
+        ],
+        [
+          15,
+          63
+        ],
+        [
+          15,
+          75
+        ],
+        [
+          16,
+          46
+        ],
+        [
+          16,
+          62
+        ],
+        [
+          16,
+          68
+        ],
+        [
+          17,
+          61
+        ],
+        [
+          17,
+          84
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          18,
+          54
+        ],
+        [
+          18,
+          70
+        ],
+        [
+          19,
+          47
+        ],
+        [
+          19,
+          71
+        ],
+        [
+          20,
+          40
+        ],
+        [
+          21,
+          33
+        ],
+        [
+          21,
+          56
+        ],
+        [
+          21,
+          66
+        ],
+        [
+          22,
+          31
+        ],
+        [
+          22,
+          39
+        ],
+        [
+          22,
+          86
+        ],
+        [
+          23,
+          67
+        ],
+        [
+          23,
+          79
+        ],
+        [
+          24,
+          0
+        ],
+        [
+          24,
+          7
+        ],
+        [
+          24,
+          72
+        ],
+        [
+          25,
+          65
+        ],
+        [
+          26,
+          58
+        ],
+        [
+          27,
+          47
+        ],
+        [
+          28,
+          44
+        ],
+        [
+          28,
+          45
+        ],
+        [
+          28,
+          70
+        ],
+        [
+          29,
+          7
+        ],
+        [
+          30,
+          0
+        ],
+        [
+          30,
+          28
+        ],
+        [
+          31,
+          83
+        ],
+        [
+          32,
+          34
+        ],
+        [
+          32,
+          51
+        ],
+        [
+          32,
+          62
+        ],
+        [
+          32,
+          64
+        ],
+        [
+          32,
+          76
+        ],
+        [
+          33,
+          69
+        ],
+        [
+          34,
+          57
+        ],
+        [
+          34,
+          62
+        ],
+        [
+          35,
+          13
+        ],
+        [
+          35,
+          55
+        ],
+        [
+          36,
+          18
+        ],
+        [
+          37,
+          11
+        ],
+        [
+          37,
+          30
+        ],
+        [
+          38,
+          4
+        ],
+        [
+          38,
+          16
+        ],
+        [
+          39,
+          26
+        ],
+        [
+          39,
+          57
+        ],
+        [
+          39,
+          87
+        ],
+        [
+          40,
+          66
+        ],
+        [
+          40,
+          80
+        ],
+        [
+          41,
+          73
+        ],
+        [
+          42,
+          19
+        ],
+        [
+          42,
+          66
+        ],
+        [
+          42,
+          72
+        ],
+        [
+          42,
+          81
+        ],
+        [
+          43,
+          29
+        ],
+        [
+          44,
+          22
+        ],
+        [
+          44,
+          83
+        ],
+        [
+          45,
+          15
+        ],
+        [
+          46,
+          8
+        ],
+        [
+          46,
+          76
+        ],
+        [
+          47,
+          1
+        ],
+        [
+          47,
+          28
+        ],
+        [
+          47,
+          29
+        ],
+        [
+          48,
+          84
+        ],
+        [
+          49,
+          36
+        ],
+        [
+          49,
+          77
+        ],
+        [
+          50,
+          40
+        ],
+        [
+          50,
+          80
+        ],
+        [
+          51,
+          14
+        ],
+        [
+          51,
+          33
+        ],
+        [
+          52,
+          26
+        ],
+        [
+          53,
+          19
+        ],
+        [
+          54,
+          12
+        ],
+        [
+          55,
+          5
+        ],
+        [
+          55,
+          29
+        ],
+        [
+          56,
+          67
+        ],
+        [
+          56,
+          72
+        ],
+        [
+          56,
+          88
+        ],
+        [
+          57,
+          51
+        ],
+        [
+          58,
+          44
+        ],
+        [
+          59,
+          37
+        ],
+        [
+          60,
+          30
+        ],
+        [
+          61,
+          23
+        ],
+        [
+          62,
+          16
+        ],
+        [
+          62,
+          79
+        ],
+        [
+          63,
+          9
+        ],
+        [
+          64,
+          42
+        ],
+        [
+          64,
+          62
+        ],
+        [
+          65,
+          55
+        ],
+        [
+          66,
+          48
+        ],
+        [
+          67,
+          41
+        ],
+        [
+          67,
+          50
+        ],
+        [
+          67,
+          54
+        ],
+        [
+          68,
+          34
+        ],
+        [
+          69,
+          21
+        ],
+        [
+          69,
+          27
+        ],
+        [
+          69,
+          74
+        ],
+        [
+          70,
+          20
+        ],
+        [
+          71,
+          73
+        ],
+        [
+          72,
+          66
+        ],
+        [
+          72,
+          87
+        ],
+        [
+          73,
+          59
+        ],
+        [
+          74,
+          52
+        ],
+        [
+          75,
+          45
+        ],
+        [
+          75,
+          65
+        ],
+        [
+          76,
+          38
+        ],
+        [
+          76,
+          60
+        ],
+        [
+          76,
+          69
+        ],
+        [
+          77,
+          31
+        ],
+        [
+          78,
+          47
+        ],
+        [
+          78,
+          84
+        ],
+        [
+          78,
+          89
+        ],
+        [
+          79,
+          77
+        ],
+        [
+          79,
+          81
+        ],
+        [
+          80,
+          70
+        ],
+        [
+          80,
+          79
+        ],
+        [
+          81,
+          63
+        ],
+        [
+          82,
+          36
+        ],
+        [
+          82,
+          44
+        ],
+        [
+          82,
+          56
+        ],
+        [
+          82,
+          63
+        ],
+        [
+          83,
+          49
+        ],
+        [
+          83,
+          59
+        ],
+        [
+          83,
+          74
+        ],
+        [
+          84,
+          42
+        ],
+        [
+          85,
+          5
+        ],
+        [
+          85,
+          18
+        ],
+        [
+          85,
+          32
+        ],
+        [
+          86,
+          44
+        ],
+        [
+          86,
+          88
+        ],
+        [
+          87,
+          81
+        ],
+        [
+          88,
+          46
+        ],
+        [
+          88,
+          61
+        ],
+        [
+          88,
+          74
+        ],
+        [
+          89,
+          45
+        ],
+        [
+          89,
+          53
+        ],
+        [
+          89,
+          67
+        ],
+        [
+          90,
+          19
+        ],
+        [
+          90,
+          20
+        ],
+        [
+          90,
+          48
+        ],
+        [
+          90,
+          60
+        ],
+        [
+          91,
+          53
+        ],
+        [
+          92,
+          12
+        ],
+        [
+          92,
+          16
+        ],
+        [
+          92,
+          83
+        ],
+        [
+          93,
+          9
+        ],
+        [
+          94,
+          2
+        ],
+        [
+          94,
+          24
+        ],
+        [
+          95,
+          85
+        ],
+        [
+          96,
+          52
+        ],
+        [
+          96,
+          78
+        ],
+        [
+          97,
+          58
+        ],
+        [
+          97,
+          71
+        ],
+        [
+          97,
+          89
+        ],
+        [
+          98,
+          12
+        ],
+        [
+          98,
+          64
+        ],
+        [
+          99,
+          27
+        ],
+        [
+          100,
+          20
+        ],
+        [
+          101,
+          13
+        ],
+        [
+          101,
+          41
+        ],
+        [
+          101,
+          51
+        ],
+        [
+          102,
+          6
+        ],
+        [
+          102,
+          82
+        ],
+        [
+          103,
+          25
+        ],
+        [
+          103,
+          30
+        ],
+        [
+          103,
+          89
+        ],
+        [
+          104,
+          82
+        ],
+        [
+          105,
+          75
+        ],
+        [
+          106,
+          38
+        ],
+        [
+          107,
+          1
+        ],
+        [
+          107,
+          21
+        ],
+        [
+          107,
+          23
+        ],
+        [
+          107,
+          31
+        ],
+        [
+          107,
+          78
+        ],
+        [
+          108,
+          14
+        ],
+        [
+          108,
+          24
+        ],
+        [
+          109,
+          17
+        ],
+        [
+          110,
+          10
+        ],
+        [
+          111,
+          3
+        ],
+        [
+          111,
+          65
+        ],
+        [
+          112,
+          32
+        ],
+        [
+          112,
+          86
+        ],
+        [
+          113,
+          20
+        ],
+        [
+          113,
+          32
+        ],
+        [
+          113,
+          33
+        ],
+        [
+          113,
+          49
+        ],
+        [
+          114,
+          42
+        ],
+        [
+          114,
+          84
+        ],
+        [
+          115,
+          35
+        ],
+        [
+          116,
+          28
+        ],
+        [
+          116,
+          37
+        ],
+        [
+          117,
+          21
+        ],
+        [
+          118,
+          11
+        ],
+        [
+          118,
+          14
+        ],
+        [
+          119,
+          7
+        ],
+        [
+          119,
+          22
+        ]
+      ],
+      "affected_count7": 1557,
+      "affected_amount30": 4616,
+      "incremental": {
+        "event_rows_returned": 2385,
+        "prior_feature_rows_returned": 10800,
+        "impacted_features": 4616,
+        "revised_features": 4616,
+        "wall_ms": 277.533,
+        "python_peak_bytes": 2461908
+      },
+      "full": {
+        "event_rows_represented": 100001,
+        "feature_rows": 10800,
+        "wall_ms": 61.895,
+        "python_peak_bytes": 1562161
+      },
+      "equal": true,
+      "source_sha256": "fb1113fcc82c96fd073f1d7d2b0ba57effe4b0ad68ccc5c2b502ac392c2c0876",
+      "feature_sha256": "42ff039f2f64f7c8fb59ce36b3009b27a50bcfd59431cb7928e0e80a515b9ed8",
+      "oracle_sha256": "42ff039f2f64f7c8fb59ce36b3009b27a50bcfd59431cb7928e0e80a515b9ed8",
+      "samples": [
+        [
+          0,
+          0,
+          8,
+          192445,
+          8,
+          192445
+        ],
+        [
+          0,
+          1,
+          5,
+          139976,
+          13,
+          332421
+        ],
+        [
+          0,
+          2,
+          7,
+          142205,
+          20,
+          474626
+        ],
+        [
+          0,
+          3,
+          8,
+          186024,
+          28,
+          660650
+        ],
+        [
+          0,
+          4,
+          8,
+          221653,
+          36,
+          882303
+        ],
+        [
+          0,
+          5,
+          16,
+          405121,
+          52,
+          1287424
+        ],
+        [
+          0,
+          6,
+          5,
+          136863,
+          57,
+          1424287
+        ],
+        [
+          0,
+          7,
+          8,
+          190960,
+          57,
+          1615247
+        ],
+        [
+          0,
+          8,
+          4,
+          122526,
+          56,
+          1737773
+        ],
+        [
+          0,
+          9,
+          12,
+          238470,
+          61,
+          1976243
+        ],
+        [
+          0,
+          10,
+          8,
+          224167,
+          61,
+          2200410
+        ],
+        [
+          0,
+          11,
+          4,
+          80503,
+          57,
+          2280913
+        ]
+      ],
+      "metrics_scope": "Wall/Python traced allocation of incremental calculation+feature write vs independent full SQL calculation + fetch; excludes common input CDC transaction, snapshots hashing, and oracle comparison; counts returned source/feature rows not SQLite pages",
+      "scenario": "batch",
+      "end_to_end_ms_including_hash_and_oracle": 649.503
+    }
+  ],
+  "before_snapshot_unchanged": true,
+  "estimator": {
+    "method": "one-dimensional least-squares regression solely for planning display; never controls correctness",
+    "training_dataset_seed": 19,
+    "heldout_dataset_seed": 812,
+    "calibration": [
+      [
+        60,
+        2.468
+      ],
+      [
+        116,
+        4.581
+      ],
+      [
+        210,
+        8.485
+      ],
+      [
+        395,
+        26.846
+      ],
+      [
+        795,
+        57.038
+      ],
+      [
+        1511,
+        75.407
+      ],
+      [
+        2797,
+        146.71
+      ],
+      [
+        4487,
+        232.901
+      ]
+    ],
+    "slope": 0.051517137663774776,
+    "intercept": 2.518970661123973,
+    "heldout": [
+      {
+        "batch": 3,
+        "affected": 122,
+        "actual_ms": 5.984,
+        "estimate_ms": 8.804,
+        "constant_baseline_ms": 69.305,
+        "equal": true
+      },
+      {
+        "batch": 10,
+        "affected": 504,
+        "actual_ms": 25.562,
+        "estimate_ms": 28.484,
+        "constant_baseline_ms": 69.305,
+        "equal": true
+      },
+      {
+        "batch": 24,
+        "affected": 1157,
+        "actual_ms": 63.863,
+        "estimate_ms": 62.124,
+        "constant_baseline_ms": 69.305,
+        "equal": true
+      },
+      {
+        "batch": 48,
+        "affected": 2069,
+        "actual_ms": 108.143,
+        "estimate_ms": 109.108,
+        "constant_baseline_ms": 69.305,
+        "equal": true
+      },
+      {
+        "batch": 96,
+        "affected": 3616,
+        "actual_ms": 206.376,
+        "estimate_ms": 188.805,
+        "constant_baseline_ms": 69.305,
+        "equal": true
+      }
+    ],
+    "learned_mae_ms": 5.203,
+    "constant_mae_ms": 57.683
+  },
+  "limits": {
+    "days": 90,
+    "accounts": 120,
+    "max_events": 1000000,
+    "max_changes": 500
+  }
+}

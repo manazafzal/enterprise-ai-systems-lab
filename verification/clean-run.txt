@@ -1,0 +1,385 @@
+
+=== contractops ===
+test_acls_revocation_and_conflict (test_core.TestContract.test_acls_revocation_and_conflict) ... ok
+test_api (test_core.TestContract.test_api) ... ok
+test_benchmark (test_core.TestContract.test_benchmark) ... ok
+test_date_boundary (test_core.TestContract.test_date_boundary) ... ok
+test_source_and_rank (test_core.TestContract.test_source_and_rank) ... ok
+test_tamper_and_duplicate (test_core.TestContract.test_tamper_and_duplicate) ... ok
+test_api_audit_attack_and_delta (test_registry_delta.Regression.test_api_audit_attack_and_delta) ... ok
+test_delta_evidence_and_confirmers (test_registry_delta.Regression.test_delta_evidence_and_confirmers) ... ok
+test_exact_audit_reproducer (test_registry_delta.Regression.test_exact_audit_reproducer) ... ok
+test_missing_or_modified_registry_metadata (test_registry_delta.Regression.test_missing_or_modified_registry_metadata) ... ok
+test_registered_hidden_and_epoch_same_generic (test_registry_delta.Regression.test_registered_hidden_and_epoch_same_generic) ... ok
+test_unregistered_visible_and_cross_tenant (test_registry_delta.Regression.test_unregistered_visible_and_cross_tenant) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.027s
+
+OK
+PASS SUITE contractops
+
+=== dispute-trace ===
+test_api_replay (test_engine.Api.test_api_replay) ... 127.0.0.1 - - [28/Dec/2026 21:42:11] "POST /api/analyze HTTP/1.1" 200 -
+ok
+test_bad_payload (test_engine.Api.test_bad_payload) ... 127.0.0.1 - - [28/Dec/2026 21:42:11] "POST /api/analyze HTTP/1.1" 400 -
+127.0.0.1 - - [28/Dec/2026 21:42:11] "POST /api/analyze HTTP/1.1" 400 -
+ok
+test_entry (test_engine.Api.test_entry) ... 127.0.0.1 - - [28/Dec/2026 21:42:11] "GET / HTTP/1.1" 200 -
+ok
+test_host_origin_denied (test_engine.Api.test_host_origin_denied) ... 127.0.0.1 - - [28/Dec/2026 21:42:11] "GET / HTTP/1.1" 403 -
+127.0.0.1 - - [28/Dec/2026 21:42:11] "POST /api/analyze HTTP/1.1" 403 -
+127.0.0.1 - - [28/Dec/2026 21:42:11] "GET / HTTP/1.1" 403 -
+127.0.0.1 - - [28/Dec/2026 21:42:11] "POST /api/analyze HTTP/1.1" 403 -
+ok
+test_acceptance_missing (test_engine.Tests.test_acceptance_missing) ... ok
+test_actor_mismatch (test_engine.Tests.test_actor_mismatch) ... ok
+test_after_close_followup (test_engine.Tests.test_after_close_followup) ... ok
+test_confirmed_needs_no_missing_evidence (test_engine.Tests.test_confirmed_needs_no_missing_evidence) ... ok
+test_conflicting_duplicate (test_engine.Tests.test_conflicting_duplicate) ... ok
+test_evidence_receipts (test_engine.Tests.test_evidence_receipts) ... ok
+test_exact_duplicate_dedup (test_engine.Tests.test_exact_duplicate_dedup) ... ok
+test_exact_window (test_engine.Tests.test_exact_window) ... ok
+test_expected_states (test_engine.Tests.test_expected_states) ... ok
+test_expired_policy (test_engine.Tests.test_expired_policy) ... ok
+test_followup_after_handoff (test_engine.Tests.test_followup_after_handoff) ... ok
+test_handoff_queue_not_confirmed (test_engine.Tests.test_handoff_queue_not_confirmed) ... ok
+test_incomplete_procedure_requires_route (test_engine.Tests.test_incomplete_procedure_requires_route) ... ok
+test_independent_audit_p0_latest_answer_controls (test_engine.Tests.test_independent_audit_p0_latest_answer_controls) ... ok
+test_late_conflicting_duplicate (test_engine.Tests.test_late_conflicting_duplicate) ... ok
+test_late_out_of_order_and_exact_duplicate (test_engine.Tests.test_late_out_of_order_and_exact_duplicate) ... ok
+test_latest_answer_exact_boundary (test_engine.Tests.test_latest_answer_exact_boundary) ... ok
+test_latest_window_crosses_policy_version (test_engine.Tests.test_latest_window_crosses_policy_version) ... ok
+test_missing_open (test_engine.Tests.test_missing_open) ... ok
+test_no_claim_when_same_timestamp (test_engine.Tests.test_no_claim_when_same_timestamp) ... ok
+test_no_false_human_resolution (test_engine.Tests.test_no_false_human_resolution) ... ok
+test_old_human_request_not_overridden (test_engine.Tests.test_old_human_request_not_overridden) ... ok
+test_policy_change_window (test_engine.Tests.test_policy_change_window) ... ok
+test_precise_first_handoff_requirement (test_engine.Tests.test_precise_first_handoff_requirement) ... ok
+test_reproducibility (test_engine.Tests.test_reproducibility) ... ok
+test_silence_not_satisfaction (test_engine.Tests.test_silence_not_satisfaction) ... ok
+test_successful_handoff_still_not_resolution (test_engine.Tests.test_successful_handoff_still_not_resolution) ... ok
+test_timeline_order (test_engine.Tests.test_timeline_order) ... ok
+test_timestamp_after_coverage (test_engine.Tests.test_timestamp_after_coverage) ... ok
+test_trigger_before_acceptance_requirement (test_engine.Tests.test_trigger_before_acceptance_requirement) ... ok
+test_unelapsed_window (test_engine.Tests.test_unelapsed_window) ... ok
+test_unknown_event_field (test_engine.Tests.test_unknown_event_field) ... ok
+test_unsupported_window_basis (test_engine.Tests.test_unsupported_window_basis) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 0.549s
+
+OK
+PASS SUITE dispute-trace
+
+=== incident-atlas ===
+test_api_invalid (test_atlas.TestApi.test_api_invalid) ... 127.0.0.1 - - [28/Dec/2026 21:42:12] "POST /api/analyze HTTP/1.1" 400 -
+127.0.0.1 - - [28/Dec/2026 21:42:12] "POST /api/analyze HTTP/1.1" 400 -
+127.0.0.1 - - [28/Dec/2026 21:42:12] "POST /api/analyze HTTP/1.1" 400 -
+127.0.0.1 - - [28/Dec/2026 21:42:12] "POST /api/analyze HTTP/1.1" 400 -
+ok
+test_api_recompute (test_atlas.TestApi.test_api_recompute) ... 127.0.0.1 - - [28/Dec/2026 21:42:12] "GET /api/evidence HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 21:42:12] "POST /api/analyze HTTP/1.1" 200 -
+ok
+test_ui (test_atlas.TestApi.test_ui) ... 127.0.0.1 - - [28/Dec/2026 21:42:12] "GET / HTTP/1.1" 200 -
+ok
+test_conflicting_retry (test_atlas.TestAtlas.test_conflicting_retry) ... ok
+test_fault_mode_variants (test_atlas.TestAtlas.test_fault_mode_variants) ... ok
+test_graph_exact_links (test_atlas.TestAtlas.test_graph_exact_links) ... ok
+test_healthy (test_atlas.TestAtlas.test_healthy) ... ok
+test_identical_retry_dedup (test_atlas.TestAtlas.test_identical_retry_dedup) ... ok
+test_invalid_tick (test_atlas.TestAtlas.test_invalid_tick) ... ok
+test_missing_failed_leaf (test_atlas.TestAtlas.test_missing_failed_leaf) ... ok
+test_missing_parent (test_atlas.TestAtlas.test_missing_parent) ... ok
+test_multiple_ambiguous (test_atlas.TestAtlas.test_multiple_ambiguous) ... ok
+test_multiple_roots (test_atlas.TestAtlas.test_multiple_roots) ... ok
+test_order_invariant (test_atlas.TestAtlas.test_order_invariant) ... ok
+test_propagated_not_local (test_atlas.TestAtlas.test_propagated_not_local) ... ok
+test_real_sql_error (test_atlas.TestAtlas.test_real_sql_error) ... ok
+test_reference_observed (test_atlas.TestAtlas.test_reference_observed) ... ok
+test_repeat_and_heldout (test_atlas.TestAtlas.test_repeat_and_heldout) ... ok
+test_rootless (test_atlas.TestAtlas.test_rootless) ... ok
+test_temporal_parent_cycle (test_atlas.TestAtlas.test_temporal_parent_cycle) ... ok
+test_timeline (test_atlas.TestAtlas.test_timeline) ... ok
+test_unexpected_fields (test_atlas.TestAtlas.test_unexpected_fields) ... ok
+test_wrong_trace_id (test_atlas.TestAtlas.test_wrong_trace_id) ... ok
+test_conflict_clock_roots (test_audit_replay.TestAuditFix.test_conflict_clock_roots) ... ok
+test_duplicate_healthy (test_audit_replay.TestAuditFix.test_duplicate_healthy) ... ok
+test_exact_rootless_audit (test_audit_replay.TestAuditFix.test_exact_rootless_audit) ... ok
+test_mimimize_all_six_and_review (test_audit_replay.TestAuditFix.test_mimimize_all_six_and_review) ... ok
+test_minimize_real_fixture (test_audit_replay.TestAuditFix.test_minimize_real_fixture) ... ok
+test_no_error_missing_parent_with_root (test_audit_replay.TestAuditFix.test_no_error_missing_parent_with_root) ... ok
+test_reference_broken (test_audit_replay.TestAuditFix.test_reference_broken) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.551s
+
+OK
+PASS SUITE incident-atlas
+
+=== infermesh ===
+test_conflicting_prefix_shape (test_engine.TestEngine.test_conflicting_prefix_shape) ... ok
+test_cpu_attention_parity (test_engine.TestEngine.test_cpu_attention_parity) ... ok
+test_deadline_equal_completion_on_time (test_engine.TestEngine.test_deadline_equal_completion_on_time) ... ok
+test_duplicate_request (test_engine.TestEngine.test_duplicate_request) ... ok
+test_event_monotonic (test_engine.TestEngine.test_event_monotonic) ... ok
+test_eviction_under_pressure (test_engine.TestEngine.test_eviction_under_pressure) ... ok
+test_occupancy_metrics_not_event_limit_dependent (test_engine.TestEngine.test_occupancy_metrics_not_event_limit_dependent) ... ok
+test_prefix_length_zero (test_engine.TestEngine.test_prefix_length_zero) ... ok
+test_reproducible (test_engine.TestEngine.test_reproducible) ... ok
+test_request_limit (test_engine.TestEngine.test_request_limit) ... ok
+test_same_trace_and_work_conservation (test_engine.TestEngine.test_same_trace_and_work_conservation) ... ok
+test_shape_rejections (test_engine.TestEngine.test_shape_rejections) ... ok
+test_synthetic_prefix_cache_hit (test_engine.TestEngine.test_synthetic_prefix_cache_hit) ... ok
+test_tenant_adapter_model_isolation (test_engine.TestEngine.test_tenant_adapter_model_isolation) ... ok
+test_ttft_exists_and_ordered (test_engine.TestEngine.test_ttft_exists_and_ordered) ... ok
+test_unschedulable_capacity (test_engine.TestEngine.test_unschedulable_capacity) ... ok
+test_cross_origin (test_http.TestHttp.test_cross_origin) ... 127.0.0.1 - - [28/Dec/2026 21:42:13] "POST /api/simulate HTTP/1.1" 403 -
+ok
+test_duplicate_key_rejected (test_http.TestHttp.test_duplicate_key_rejected) ... 127.0.0.1 - - [28/Dec/2026 21:42:13] "POST /api/simulate HTTP/1.1" 400 -
+ok
+test_invalid_count (test_http.TestHttp.test_invalid_count) ... 127.0.0.1 - - [28/Dec/2026 21:42:13] "POST /api/simulate HTTP/1.1" 400 -
+ok
+test_not_found (test_http.TestHttp.test_not_found) ... 127.0.0.1 - - [28/Dec/2026 21:42:13] "GET /../engine.py HTTP/1.1" 404 -
+ok
+test_oversized (test_http.TestHttp.test_oversized) ... 127.0.0.1 - - [28/Dec/2026 21:42:13] "POST /api/simulate HTTP/1.1" 413 -
+ok
+test_real_api (test_http.TestHttp.test_real_api) ... 127.0.0.1 - - [28/Dec/2026 21:42:13] "POST /api/simulate HTTP/1.1" 200 -
+ok
+test_ui_and_public_assets (test_http.TestHttp.test_ui_and_public_assets) ... 127.0.0.1 - - [28/Dec/2026 21:42:13] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 21:42:13] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 21:42:13] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 21:42:13] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 21:42:13] "GET /api/benchmark HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 21:42:13] "GET /api/cpu-probe HTTP/1.1" 200 -
+ok
+test_unsupported_media (test_http.TestHttp.test_unsupported_media) ... 127.0.0.1 - - [28/Dec/2026 21:42:13] "POST /api/simulate HTTP/1.1" 415 -
+ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 1.128s
+
+OK
+PASS SUITE infermesh
+
+=== labscope ===
+test_both_self_rehashed_row_and_summary (test_audit_manifest.AuditManifest.test_both_self_rehashed_row_and_summary) ... ok
+test_duplicate_manifest_json (test_audit_manifest.AuditManifest.test_duplicate_manifest_json) ... ok
+test_exact_audit_reproducer (test_audit_manifest.AuditManifest.test_exact_audit_reproducer) ... ok
+test_rehashed_disk_artifact_api_rejects (test_audit_manifest.AuditManifest.test_rehashed_disk_artifact_api_rejects) ... ok
+test_strict_provenance_and_schema (test_audit_manifest.AuditManifest.test_strict_provenance_and_schema) ... ok
+test_timing_shape_not_authentic (test_audit_manifest.AuditManifest.test_timing_shape_not_authentic) ... ok
+test_valid_all_modes (test_audit_manifest.AuditManifest.test_valid_all_modes) ... ok
+test_api (test_core.APITests.test_api) ... ok
+test_exact_wrongly_rejects (test_core.CoreTests.test_exact_wrongly_rejects) ... ok
+test_family_split (test_core.CoreTests.test_family_split) ... ok
+test_independent_rejects_bad_types (test_core.CoreTests.test_independent_rejects_bad_types) ... ok
+test_manifest (test_core.CoreTests.test_manifest) ... ok
+test_mutations (test_core.CoreTests.test_mutations) ... ok
+test_valid_solvers (test_core.CoreTests.test_valid_solvers) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.121s
+
+OK
+PASS SUITE labscope
+
+=== revenue-reconcile ===
+test_adversarial_invalid (test_reconcile.Tests.test_adversarial_invalid) ... ok
+test_all_heldout (test_reconcile.Tests.test_all_heldout) ... ok
+test_ambiguity_witness (test_reconcile.Tests.test_ambiguity_witness) ... ok
+test_baselines (test_reconcile.Tests.test_baselines) ... ok
+test_budget (test_reconcile.Tests.test_budget) ... ok
+test_extra_asserted_missing_po (test_reconcile.Tests.test_extra_asserted_missing_po) ... ok
+test_http (test_reconcile.Tests.test_http) ... ok
+test_json_development (test_reconcile.Tests.test_json_development) ... ok
+test_small_exhaustive_oracle (test_reconcile.Tests.test_small_exhaustive_oracle) ... ok
+test_source_digest (test_reconcile.Tests.test_source_digest) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.532s
+
+OK
+PASS SUITE revenue-reconcile
+
+=== supplymesh ===
+test_constraints_bind (test_planning_review.TestPlanning.test_constraints_bind) ... ok
+test_exact_review_and_replay (test_planning_review.TestPlanning.test_exact_review_and_replay) ... ok
+test_excluded_supplier_no_orders (test_planning_review.TestPlanning.test_excluded_supplier_no_orders) ... ok
+test_expiration (test_planning_review.TestPlanning.test_expiration) ... ok
+test_no_offer_infeasible (test_planning_review.TestPlanning.test_no_offer_infeasible) ... ok
+test_reject_unknown_fields (test_planning_review.TestPlanning.test_reject_unknown_fields) ... ok
+test_default_correctness (test_supplymesh.TestRobust.test_default_correctness) ... ok
+test_extreme_risk (test_supplymesh.TestRobust.test_extreme_risk) ... ok
+test_heldout_no_fit (test_supplymesh.TestRobust.test_heldout_no_fit) ... ok
+test_infeasible (test_supplymesh.TestRobust.test_infeasible) ... ok
+test_one_period_oracle (test_supplymesh.TestRobust.test_one_period_oracle) ... ok
+test_reject_shape (test_supplymesh.TestRobust.test_reject_shape) ... ok
+test_synthetic_seeded_conservation (test_supplymesh.TestRobust.test_synthetic_seeded_conservation) ... ok
+test_training_floor (test_supplymesh.TestRobust.test_training_floor) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.102s
+
+OK
+PASS SUITE supplymesh
+
+=== visionforge ===
+test_api (test_core.TestVision.test_api) ... ok
+test_label_budget_and_metrics (test_core.TestVision.test_label_budget_and_metrics) ... ok
+test_manifest (test_core.TestVision.test_manifest) ... ok
+test_negative_and_budget (test_core.TestVision.test_negative_and_budget) ... ok
+test_reproducibility_and_split (test_core.TestVision.test_reproducibility_and_split) ... ok
+test_frozen_real_evidence_gate (test_release_qa.ReleaseQA.test_frozen_real_evidence_gate) ... ok
+test_group_coverage_and_release_gate (test_release_qa.ReleaseQA.test_group_coverage_and_release_gate) ... ok
+test_http_gate_and_invalid_evidence (test_release_qa.ReleaseQA.test_http_gate_and_invalid_evidence) ... ok
+test_invalid_quality_and_thresholds (test_release_qa.ReleaseQA.test_invalid_quality_and_thresholds) ... ok
+test_invalid_raster_fails_closed (test_release_qa.ReleaseQA.test_invalid_raster_fails_closed) ... ok
+test_nonfinite_verdict_never_accepts (test_release_qa.ReleaseQA.test_nonfinite_verdict_never_accepts) ... ok
+test_probability_calibration_rejects_invalid (test_release_qa.ReleaseQA.test_probability_calibration_rejects_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 3.627s
+
+OK
+PASS SUITE visionforge
+
+=== datachronos tests.py ===
+test_compound_batch (__main__.DataChronosTests.test_compound_batch) ... ok
+test_delete_last_event_in_empty_cell (__main__.DataChronosTests.test_delete_last_event_in_empty_cell) ... ok
+test_delete_unknown (__main__.DataChronosTests.test_delete_unknown) ... ok
+test_duplicate_cdc_rejected (__main__.DataChronosTests.test_duplicate_cdc_rejected) ... ok
+test_incompatible_schema_rejected (__main__.DataChronosTests.test_incompatible_schema_rejected) ... ok
+test_insert_existing (__main__.DataChronosTests.test_insert_existing) ... ok
+test_last_day_boundary (__main__.DataChronosTests.test_last_day_boundary) ... ok
+test_late_event_first_day_exact_30 (__main__.DataChronosTests.test_late_event_first_day_exact_30) ... ok
+test_move_old_and_new_account (__main__.DataChronosTests.test_move_old_and_new_account) ... ok
+test_move_same_key_late_value (__main__.DataChronosTests.test_move_same_key_late_value) ... ok
+test_no_op (__main__.DataChronosTests.test_no_op) ... ok
+test_projection_preserving_schema_drift (__main__.DataChronosTests.test_projection_preserving_schema_drift) ... ok
+test_rollback_on_oracle_mismatch (__main__.DataChronosTests.test_rollback_on_oracle_mismatch) ... ok
+test_seeded_heldout_fuzz (__main__.DataChronosTests.test_seeded_heldout_fuzz) ... ok
+test_stale_parent (__main__.DataChronosTests.test_stale_parent) ... ok
+test_successive_snapshots_stable (__main__.DataChronosTests.test_successive_snapshots_stable) ... ok
+test_unknown_fields_and_wrong_types (__main__.DataChronosTests.test_unknown_fields_and_wrong_types) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 4.745s
+
+OK
+PASS SUITE datachronos tests.py
+
+=== datachronos adaptive_tests.py ===
+test_digest_bound_to_intent_parent_strategy (__main__.AdaptiveTests.test_digest_bound_to_intent_parent_strategy) ... ok
+test_full_and_incremental_same_digest (__main__.AdaptiveTests.test_full_and_incremental_same_digest) ... ok
+test_full_oracle_mismatch_rollback (__main__.AdaptiveTests.test_full_oracle_mismatch_rollback) ... ok
+test_full_prefix_oracle_moves_delete_schema_boundary (__main__.AdaptiveTests.test_full_prefix_oracle_moves_delete_schema_boundary) ... ok
+test_parent_hash_makes_stale_plan_invalid (__main__.AdaptiveTests.test_parent_hash_makes_stale_plan_invalid) ... ok
+test_preview_does_not_mutate (__main__.AdaptiveTests.test_preview_does_not_mutate) ... ok
+test_static_exact_scope_not_batch_count (__main__.AdaptiveTests.test_static_exact_scope_not_batch_count) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.917s
+
+OK
+PASS SUITE datachronos adaptive_tests.py
+
+=== agentproof full tests ===
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> agentproof-stage@0.1.0 test
+> node --test tests/*.test.mjs
+
+PASS issued exact dual binding
+PASS forged/expired/foreign token, strict schema, 2 reviewers, same-key replay, different-key conflict, signed artifact tampering
+✔ AgentProof working API with verified local cryptographic token and actual PostgreSQL transaction (2173.334566ms)
+PASS local HTTP UI and actual issue/approve/execute API integration
+✔ loopback browser entry and actual HTTP issue, 2 approvals, execute (2269.82908ms)
+PASS issued exact dual binding
+PASS forged/expired/foreign token, strict schema, 2 reviewers, same-key replay, different-key conflict, signed artifact tampering
+✔ AgentProof working API with verified local cryptographic token and actual SQLite transaction (71.868417ms)
+PASS failure rollback / reviewer epoch / immutable evidence / same-file restart reconciliation
+✔ SQLite atomic crash path, revocation, immutable receipts and restart reconciliation (59.950943ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3372.986713
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+PASS SUITE agentproof full tests
+
+=== controlplane original PGlite ===
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> controlplane-db-stage@0.1.0 test
+> node tests/run-pglite.mjs
+
+[
+  {
+    version: 'PostgreSQL 17.5 on aarch64-unknown-linux-gnu, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 3.1.74 (1092ec30a3fb1d46b1782ff1b4db5094d3d06ae5), 32-bit'
+  }
+]
+RUN tests/bootstrap-test-auth.sql
+PASS tests/bootstrap-test-auth.sql
+RUN migrations/004_identity_policy.sql
+PASS migrations/004_identity_policy.sql
+RUN migrations/005_intents_approvals.sql
+PASS migrations/005_intents_approvals.sql
+RUN migrations/006_atomic_execution.sql
+PASS migrations/006_atomic_execution.sql
+RUN migrations/007_admin_and_hardening.sql
+PASS migrations/007_admin_and_hardening.sql
+RUN tests/invariants.sql
+PASS tests/invariants.sql
+PASS terminal postconditions { effects: 2, receipts: 2, idempotency: 2 }
+11 SQL assertion groups passed; no parallel sessions tested.
+PASS SUITE controlplane original PGlite
+
+=== controlplane reviewed bridge PGlite ===
+[
+  {
+    version: 'PostgreSQL 17.5 on aarch64-unknown-linux-gnu, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 3.1.74 (1092ec30a3fb1d46b1782ff1b4db5094d3d06ae5), 32-bit'
+  }
+]
+RUN tests/bootstrap-gateway-test-auth.sql
+PASS tests/bootstrap-gateway-test-auth.sql
+RUN staging-migrations/004_identity_policy.sql
+PASS staging-migrations/004_identity_policy.sql
+RUN staging-migrations/005_intents_approvals.sql
+PASS staging-migrations/005_intents_approvals.sql
+RUN staging-migrations/006_atomic_execution.sql
+PASS staging-migrations/006_atomic_execution.sql
+RUN staging-migrations/007_admin_and_hardening.sql
+PASS staging-migrations/007_admin_and_hardening.sql
+RUN tests/gateway-invariants-local.sql
+PASS tests/gateway-invariants-local.sql
+PASS SUITE controlplane reviewed bridge PGlite
+Guest gateway http://127.0.0.1:51759
+
+=== all ten actual HTTP semantics ===
+PASS ten route UIs
+PASS agentproof
+PASS contractops semantic deadline, complete amendment ancestry, 3 exact citations, hidden hold
+datachronos plan keys dict_keys(['plan_id', 'label', 'expires_seconds', 'plans'])
+PASS datachronos + session isolation
+PASS dispute-trace
+PASS incident-atlas
+PASS Incident Atlas bounded replay
+PASS infermesh
+PASS labscope
+PASS revenue-reconcile
+supplymesh OPTIMAL
+PASS supplymesh
+PASS visionforge
+PASS route traversal / origin / host denials
+HEALTH {'status': 'ok', 'products': 10, 'peak_rss_kib': 176512, 'rss_cap_mib': 400, 'agentproof_guest_mode': 'sqlite', 'measurements': {'agentproof': {'peak_rss_kib': 68996, 'max_child_cpu_seconds': 0.08, 'max_request_wall_seconds': 0.136}, 'contractops': {'peak_rss_kib': 38604, 'max_child_cpu_seconds': 0.07, 'max_request_wall_seconds': 0.106}, 'datachronos': {'peak_rss_kib': 48232, 'max_child_cpu_seconds': 0.73, 'max_request_wall_seconds': 0.354}, 'dispute-trace': {'peak_rss_kib': 38468, 'max_child_cpu_seconds': 0.07, 'max_request_wall_seconds': 0.11}, 'incident-atlas': {'peak_rss_kib': 38692, 'max_child_cpu_seconds': 0.04, 'max_request_wall_seconds': 0.083}, 'infermesh': {'peak_rss_kib': 37168, 'max_child_cpu_seconds': 0.03, 'max_request_wall_seconds': 0.079}, 'labscope': {'peak_rss_kib': 40644, 'max_child_cpu_seconds': 0.06, 'max_request_wall_seconds': 0.098}, 'revenue-reconcile': {'peak_rss_kib': 39468, 'max_child_cpu_seconds': 0.05, 'max_request_wall_seconds': 0.076}, 'supplymesh': {'peak_rss_kib': 83760, 'max_child_cpu_seconds': 0.32, 'max_request_wall_seconds': 0.372}, 'visionforge': {'peak_rss_kib': 176512, 'max_child_cpu_seconds': 1.6, 'max_request_wall_seconds': 0.978}}, 'scope': 'bounded guest sandbox'}
+PASS SUITE all ten actual HTTP semantics
+
+ALL CORE SUITES PASSED

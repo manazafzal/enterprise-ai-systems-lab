@@ -1,0 +1,20 @@
+{
+  "documents": [
+    {
+      "format": "json",
+      "text": "[{\"kind\":\"PO\",\"doc\":\"PO-001\",\"line\":\"L1\",\"vendor\":\"V-01\",\"currency\":\"AUD\",\"sku\":\"A-001\",\"unit\":\"EA\",\"qty\":10,\"unit_cents\":125,\"total_cents\":1250,\"refs\":[],\"box\":[1,20,125,500,147]}]"
+    },
+    {
+      "format": "json",
+      "text": "[{\"kind\":\"RECEIPT\",\"doc\":\"GR-01\",\"line\":\"L1\",\"vendor\":\"V-01\",\"currency\":\"AUD\",\"sku\":\"A-001\",\"unit\":\"EA\",\"qty\":4,\"unit_cents\":125,\"total_cents\":500,\"refs\":[\"PO-001/L1\"],\"box\":[1,20,125,500,147]}]"
+    },
+    {
+      "format": "json",
+      "text": "[{\"kind\":\"RECEIPT\",\"doc\":\"GR-02\",\"line\":\"L1\",\"vendor\":\"V-01\",\"currency\":\"AUD\",\"sku\":\"A-001\",\"unit\":\"EA\",\"qty\":6,\"unit_cents\":125,\"total_cents\":750,\"refs\":[\"PO-001/L1\"],\"box\":[1,20,125,500,147]}]"
+    },
+    {
+      "format": "json",
+      "text": "[{\"kind\":\"INVOICE\",\"doc\":\"INV-01\",\"line\":\"L1\",\"vendor\":\"V-01\",\"currency\":\"AUD\",\"sku\":\"A-001\",\"unit\":\"EA\",\"qty\":10,\"unit_cents\":125,\"total_cents\":1250,\"refs\":[\"PO-001/L1\"],\"box\":[1,20,125,500,147]}]"
+    }
+  ]
+}

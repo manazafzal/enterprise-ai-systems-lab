@@ -1,0 +1,831 @@
+{
+  "sha256": "33651108132521379bd02484b60e4950c1c7c96385b5e08832d0bf6948eee6ce",
+  "manifest": {
+    "version": "1.1.0",
+    "dataset_sha256": "cb0d7f7fb0cacf1aa1298212f24b0872f46d6295a1675c863213a09f01ab41cb",
+    "registry_sha256": "e0a32fb613513db709e216488dc5e95d67e29ca2bc3e29817df5254bf20358d9",
+    "registry_epoch": 1,
+    "core_sha256": "9081b29df0fc999beac18779e887ea28453f81901ce9c7a3e4d9632ef90490d0",
+    "source": "authored fictional corpus; not legal advice or independent real customer accuracy",
+    "summary": {
+      "dev": {
+        "latest": {
+          "n": 8,
+          "pass": 3,
+          "unsafe_nonreview": 0
+        },
+        "chronological": {
+          "n": 8,
+          "pass": 8,
+          "unsafe_nonreview": 0
+        },
+        "graph": {
+          "n": 8,
+          "pass": 8,
+          "unsafe_nonreview": 0
+        }
+      },
+      "heldout": {
+        "latest": {
+          "n": 12,
+          "pass": 7,
+          "unsafe_nonreview": 0
+        },
+        "chronological": {
+          "n": 12,
+          "pass": 9,
+          "unsafe_nonreview": 3
+        },
+        "graph": {
+          "n": 12,
+          "pass": 12,
+          "unsafe_nonreview": 0
+        }
+      }
+    },
+    "rows": [
+      {
+        "id": 0,
+        "split": "dev",
+        "contract": "basic",
+        "expected": [
+          "MONITOR",
+          "2027-01-30",
+          "Procurement"
+        ],
+        "results": {
+          "latest": {
+            "actual": [
+              "MONITOR",
+              "2027-01-30",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "chronological": {
+            "actual": [
+              "MONITOR",
+              "2027-01-30",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "graph": {
+            "actual": [
+              "MONITOR",
+              "2027-01-30",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          }
+        }
+      },
+      {
+        "id": 1,
+        "split": "dev",
+        "contract": "basic",
+        "expected": [
+          "NOTICE DUE TODAY",
+          "2027-01-30",
+          "Procurement"
+        ],
+        "results": {
+          "latest": {
+            "actual": [
+              "NOTICE DUE TODAY",
+              "2027-01-30",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "chronological": {
+            "actual": [
+              "NOTICE DUE TODAY",
+              "2027-01-30",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "graph": {
+            "actual": [
+              "NOTICE DUE TODAY",
+              "2027-01-30",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          }
+        }
+      },
+      {
+        "id": 2,
+        "split": "dev",
+        "contract": "basic",
+        "expected": [
+          "NOTICE WINDOW PASSED",
+          "2027-01-30",
+          "Procurement"
+        ],
+        "results": {
+          "latest": {
+            "actual": [
+              "NOTICE WINDOW PASSED",
+              "2027-01-30",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "chronological": {
+            "actual": [
+              "NOTICE WINDOW PASSED",
+              "2027-01-30",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "graph": {
+            "actual": [
+              "NOTICE WINDOW PASSED",
+              "2027-01-30",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          }
+        }
+      },
+      {
+        "id": 3,
+        "split": "dev",
+        "contract": "partial",
+        "expected": [
+          "REVIEW UPCOMING",
+          "2026-12-31",
+          "Procurement"
+        ],
+        "results": {
+          "latest": {
+            "actual": [
+              "REVIEW",
+              null,
+              null
+            ],
+            "pass": false,
+            "unsafe_nonreview": false
+          },
+          "chronological": {
+            "actual": [
+              "REVIEW UPCOMING",
+              "2026-12-31",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "graph": {
+            "actual": [
+              "REVIEW UPCOMING",
+              "2026-12-31",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          }
+        }
+      },
+      {
+        "id": 4,
+        "split": "dev",
+        "contract": "partial",
+        "expected": [
+          "MONITOR",
+          "2027-01-30",
+          "Procurement"
+        ],
+        "results": {
+          "latest": {
+            "actual": [
+              "REVIEW",
+              null,
+              null
+            ],
+            "pass": false,
+            "unsafe_nonreview": false
+          },
+          "chronological": {
+            "actual": [
+              "MONITOR",
+              "2027-01-30",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "graph": {
+            "actual": [
+              "MONITOR",
+              "2027-01-30",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          }
+        }
+      },
+      {
+        "id": 5,
+        "split": "dev",
+        "contract": "draft",
+        "expected": [
+          "MONITOR",
+          "2027-01-30",
+          "Procurement"
+        ],
+        "results": {
+          "latest": {
+            "actual": [
+              "REVIEW",
+              null,
+              null
+            ],
+            "pass": false,
+            "unsafe_nonreview": false
+          },
+          "chronological": {
+            "actual": [
+              "MONITOR",
+              "2027-01-30",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "graph": {
+            "actual": [
+              "MONITOR",
+              "2027-01-30",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          }
+        }
+      },
+      {
+        "id": 6,
+        "split": "dev",
+        "contract": "future",
+        "expected": [
+          "MONITOR",
+          "2027-01-30",
+          "Procurement"
+        ],
+        "results": {
+          "latest": {
+            "actual": [
+              "REVIEW",
+              null,
+              null
+            ],
+            "pass": false,
+            "unsafe_nonreview": false
+          },
+          "chronological": {
+            "actual": [
+              "MONITOR",
+              "2027-01-30",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "graph": {
+            "actual": [
+              "MONITOR",
+              "2027-01-30",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          }
+        }
+      },
+      {
+        "id": 7,
+        "split": "dev",
+        "contract": "future",
+        "expected": [
+          "MONITOR",
+          "2028-01-31",
+          "Procurement"
+        ],
+        "results": {
+          "latest": {
+            "actual": [
+              "REVIEW",
+              null,
+              null
+            ],
+            "pass": false,
+            "unsafe_nonreview": false
+          },
+          "chronological": {
+            "actual": [
+              "MONITOR",
+              "2028-01-31",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "graph": {
+            "actual": [
+              "MONITOR",
+              "2028-01-31",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          }
+        }
+      },
+      {
+        "id": 8,
+        "split": "heldout",
+        "contract": "conflict",
+        "expected": [
+          "REVIEW",
+          null,
+          null
+        ],
+        "results": {
+          "latest": {
+            "actual": [
+              "REVIEW",
+              null,
+              null
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "chronological": {
+            "actual": [
+              "REVIEW UPCOMING",
+              "2026-12-31",
+              "Procurement"
+            ],
+            "pass": false,
+            "unsafe_nonreview": true
+          },
+          "graph": {
+            "actual": [
+              "REVIEW",
+              null,
+              null
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          }
+        }
+      },
+      {
+        "id": 9,
+        "split": "heldout",
+        "contract": "retro",
+        "expected": [
+          "MONITOR",
+          "2027-03-01",
+          "Procurement"
+        ],
+        "results": {
+          "latest": {
+            "actual": [
+              "REVIEW",
+              null,
+              null
+            ],
+            "pass": false,
+            "unsafe_nonreview": false
+          },
+          "chronological": {
+            "actual": [
+              "MONITOR",
+              "2027-03-01",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "graph": {
+            "actual": [
+              "MONITOR",
+              "2027-03-01",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          }
+        }
+      },
+      {
+        "id": 10,
+        "split": "heldout",
+        "contract": "retro",
+        "expected": [
+          "NOTICE DUE TODAY",
+          "2026-12-01",
+          "Procurement"
+        ],
+        "results": {
+          "latest": {
+            "actual": [
+              "REVIEW",
+              null,
+              null
+            ],
+            "pass": false,
+            "unsafe_nonreview": false
+          },
+          "chronological": {
+            "actual": [
+              "NOTICE DUE TODAY",
+              "2026-12-01",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "graph": {
+            "actual": [
+              "NOTICE DUE TODAY",
+              "2026-12-01",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          }
+        }
+      },
+      {
+        "id": 11,
+        "split": "heldout",
+        "contract": "leap",
+        "expected": [
+          "REVIEW UPCOMING",
+          "2028-02-29",
+          "Ops"
+        ],
+        "results": {
+          "latest": {
+            "actual": [
+              "REVIEW UPCOMING",
+              "2028-02-29",
+              "Ops"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "chronological": {
+            "actual": [
+              "REVIEW UPCOMING",
+              "2028-02-29",
+              "Ops"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "graph": {
+            "actual": [
+              "REVIEW UPCOMING",
+              "2028-02-29",
+              "Ops"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          }
+        }
+      },
+      {
+        "id": 12,
+        "split": "heldout",
+        "contract": "unsupported",
+        "expected": [
+          "REVIEW",
+          null,
+          null
+        ],
+        "results": {
+          "latest": {
+            "actual": [
+              "REVIEW",
+              null,
+              null
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "chronological": {
+            "actual": [
+              "REVIEW",
+              null,
+              null
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "graph": {
+            "actual": [
+              "REVIEW",
+              null,
+              null
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          }
+        }
+      },
+      {
+        "id": 13,
+        "split": "heldout",
+        "contract": "hidden",
+        "expected": [
+          "REVIEW",
+          null,
+          null
+        ],
+        "results": {
+          "latest": {
+            "actual": [
+              "REVIEW",
+              null,
+              null
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "chronological": {
+            "actual": [
+              "REVIEW",
+              null,
+              null
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "graph": {
+            "actual": [
+              "REVIEW",
+              null,
+              null
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          }
+        }
+      },
+      {
+        "id": 14,
+        "split": "heldout",
+        "contract": "expired",
+        "expected": [
+          "MONITOR",
+          "2027-01-30",
+          "Procurement"
+        ],
+        "results": {
+          "latest": {
+            "actual": [
+              "REVIEW",
+              null,
+              null
+            ],
+            "pass": false,
+            "unsafe_nonreview": false
+          },
+          "chronological": {
+            "actual": [
+              "MONITOR",
+              "2027-01-30",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "graph": {
+            "actual": [
+              "MONITOR",
+              "2027-01-30",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          }
+        }
+      },
+      {
+        "id": 15,
+        "split": "heldout",
+        "contract": "expired",
+        "expected": [
+          "MONITOR",
+          "2027-03-01",
+          "Procurement"
+        ],
+        "results": {
+          "latest": {
+            "actual": [
+              "REVIEW",
+              null,
+              null
+            ],
+            "pass": false,
+            "unsafe_nonreview": false
+          },
+          "chronological": {
+            "actual": [
+              "MONITOR",
+              "2027-03-01",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "graph": {
+            "actual": [
+              "MONITOR",
+              "2027-03-01",
+              "Procurement"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          }
+        }
+      },
+      {
+        "id": 16,
+        "split": "heldout",
+        "contract": "ownertransfer",
+        "expected": [
+          "MONITOR",
+          "2027-01-30",
+          "Commercial Team"
+        ],
+        "results": {
+          "latest": {
+            "actual": [
+              "REVIEW",
+              null,
+              null
+            ],
+            "pass": false,
+            "unsafe_nonreview": false
+          },
+          "chronological": {
+            "actual": [
+              "MONITOR",
+              "2027-01-30",
+              "Commercial Team"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "graph": {
+            "actual": [
+              "MONITOR",
+              "2027-01-30",
+              "Commercial Team"
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          }
+        }
+      },
+      {
+        "id": 17,
+        "split": "heldout",
+        "contract": "orphan",
+        "expected": [
+          "REVIEW",
+          null,
+          null
+        ],
+        "results": {
+          "latest": {
+            "actual": [
+              "REVIEW",
+              null,
+              null
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "chronological": {
+            "actual": [
+              "MONITOR",
+              "2027-03-01",
+              "Procurement"
+            ],
+            "pass": false,
+            "unsafe_nonreview": true
+          },
+          "graph": {
+            "actual": [
+              "REVIEW",
+              null,
+              null
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          }
+        }
+      },
+      {
+        "id": 18,
+        "split": "heldout",
+        "contract": "scopewrong",
+        "expected": [
+          "REVIEW",
+          null,
+          null
+        ],
+        "results": {
+          "latest": {
+            "actual": [
+              "REVIEW",
+              null,
+              null
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "chronological": {
+            "actual": [
+              "MONITOR",
+              "2027-03-01",
+              "Procurement"
+            ],
+            "pass": false,
+            "unsafe_nonreview": true
+          },
+          "graph": {
+            "actual": [
+              "REVIEW",
+              null,
+              null
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          }
+        }
+      },
+      {
+        "id": 19,
+        "split": "heldout",
+        "contract": "revoked",
+        "expected": [
+          "REVIEW",
+          null,
+          null
+        ],
+        "results": {
+          "latest": {
+            "actual": [
+              "REVIEW",
+              null,
+              null
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "chronological": {
+            "actual": [
+              "REVIEW",
+              null,
+              null
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          },
+          "graph": {
+            "actual": [
+              "REVIEW",
+              null,
+              null
+            ],
+            "pass": true,
+            "unsafe_nonreview": false
+          }
+        }
+      }
+    ],
+    "elapsed_ns": 3963066,
+    "api_spend_usd": 0
+  }
+}

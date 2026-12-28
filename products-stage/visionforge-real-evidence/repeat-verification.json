@@ -1,0 +1,15 @@
+{
+  "repeat_metric_and_rows_identical": true,
+  "source_checksum_verified": 72,
+  "train_calibration_test_counts": [
+    16,
+    8,
+    48
+  ],
+  "original_image_files_retained_in_deliverable": 0,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "scikit_learn": "1.8.0",
+  "note": "All requested source image hashes matched owner repository LFS entries; exact duplicate checks passed; no model or threshold retuning."
+}

@@ -1,0 +1,1093 @@
+{
+  "status": "OPTIMAL",
+  "meta": {
+    "variables": 55,
+    "equalities": 18,
+    "inequalities": 4,
+    "solver_ms": 2.8502530003606807,
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "risk": 0.65,
+    "service_floor": 0.0
+  },
+  "objective": 13345.252797038354,
+  "dual": {
+    "budget_shadow_price": -0.0,
+    "budget_slack": 5461.30704210767,
+    "interpretation": "local derivative of minimized modeled cost per extra budget dollar; valid for current LP basis, not business profit"
+  },
+  "optimized_recourse": [
+    {
+      "id": "normal",
+      "total_demand": 620.0,
+      "shortage": 0.0,
+      "service": 1.0,
+      "holding_cost": 806.5598391460244,
+      "shortage_cost": 0.0,
+      "recourse_cost": 806.5598391460244,
+      "outside_horizon": 0.0,
+      "delivery_loss": 0.0,
+      "rows": [
+        {
+          "period": "W1",
+          "opening": 100,
+          "arrivals": 8.622718035234282,
+          "demand": 80.0,
+          "served": 80.0,
+          "shortage": 0.0,
+          "closing": 28.622718035234282
+        },
+        {
+          "period": "W2",
+          "opening": 28.622718035234282,
+          "arrivals": 180.0,
+          "demand": 105.0,
+          "served": 105.0,
+          "shortage": 0.0,
+          "closing": 103.62271803523429
+        },
+        {
+          "period": "W3",
+          "opening": 103.62271803523429,
+          "arrivals": 90.35376656325643,
+          "demand": 110.0,
+          "served": 110.0,
+          "shortage": 0.0,
+          "closing": 83.97648459849071
+        },
+        {
+          "period": "W4",
+          "opening": 83.97648459849071,
+          "arrivals": 73.37618170286025,
+          "demand": 105.0,
+          "served": 105.0,
+          "shortage": 0.0,
+          "closing": 52.352666301350965
+        },
+        {
+          "period": "W5",
+          "opening": 52.352666301350965,
+          "arrivals": 135.0,
+          "demand": 120.0,
+          "served": 120.0,
+          "shortage": 0.0,
+          "closing": 67.35266630135096
+        },
+        {
+          "period": "W6",
+          "opening": 67.35266630135096,
+          "arrivals": 100.0,
+          "demand": 100.0,
+          "served": 100.0,
+          "shortage": 0.0,
+          "closing": 67.35266630135096
+        }
+      ]
+    },
+    {
+      "id": "coast_disruption",
+      "total_demand": 620.0,
+      "shortage": 6.377281964765729,
+      "service": 0.989714061347152,
+      "holding_cost": 264.4908721409371,
+      "shortage_cost": 542.068967005087,
+      "recourse_cost": 806.559839146024,
+      "outside_horizon": 0.0,
+      "delivery_loss": 73.72994826611668,
+      "rows": [
+        {
+          "period": "W1",
+          "opening": 100,
+          "arrivals": 8.622718035234282,
+          "demand": 80.0,
+          "served": 80.0,
+          "shortage": 0.0,
+          "closing": 28.622718035234268
+        },
+        {
+          "period": "W2",
+          "opening": 28.622718035234268,
+          "arrivals": 180.0,
+          "demand": 105.0,
+          "served": 105.0,
+          "shortage": 0.0,
+          "closing": 103.62271803523427
+        },
+        {
+          "period": "W3",
+          "opening": 103.62271803523427,
+          "arrivals": 0.0,
+          "demand": 110.0,
+          "served": 103.62271803523427,
+          "shortage": 6.377281964765729,
+          "closing": 0.0
+        },
+        {
+          "period": "W4",
+          "opening": 0.0,
+          "arrivals": 105.0,
+          "demand": 105.0,
+          "served": 105.0,
+          "shortage": 0.0,
+          "closing": 0.0
+        },
+        {
+          "period": "W5",
+          "opening": 0.0,
+          "arrivals": 120.0,
+          "demand": 120.0,
+          "served": 120.0,
+          "shortage": 0.0,
+          "closing": 0.0
+        },
+        {
+          "period": "W6",
+          "opening": 0.0,
+          "arrivals": 100.0,
+          "demand": 100.0,
+          "served": 100.0,
+          "shortage": 0.0,
+          "closing": 0.0
+        }
+      ]
+    },
+    {
+      "id": "regional_surge",
+      "total_demand": 670.0,
+      "shortage": 4.660188209507126,
+      "service": 0.9930444952096908,
+      "holding_cost": 410.4438413379185,
+      "shortage_cost": 396.1159978081057,
+      "recourse_cost": 806.5598391460242,
+      "outside_horizon": 0.0,
+      "delivery_loss": 22.01285451085808,
+      "rows": [
+        {
+          "period": "W1",
+          "opening": 100,
+          "arrivals": 8.622718035234282,
+          "demand": 80.0,
+          "served": 80.0,
+          "shortage": 0.0,
+          "closing": 28.622718035234282
+        },
+        {
+          "period": "W2",
+          "opening": 28.622718035234282,
+          "arrivals": 180.0,
+          "demand": 105.0,
+          "served": 105.0,
+          "shortage": 0.0,
+          "closing": 103.62271803523429
+        },
+        {
+          "period": "W3",
+          "opening": 103.62271803523429,
+          "arrivals": 90.35376656325643,
+          "demand": 121.00000000000001,
+          "served": 121.00000000000001,
+          "shortage": 0.0,
+          "closing": 72.9764845984907
+        },
+        {
+          "period": "W4",
+          "opening": 72.9764845984907,
+          "arrivals": 51.363327192002174,
+          "demand": 126.0,
+          "served": 124.33981179049287,
+          "shortage": 1.660188209507126,
+          "closing": 0.0
+        },
+        {
+          "period": "W5",
+          "opening": 0.0,
+          "arrivals": 135.0,
+          "demand": 138.0,
+          "served": 135.0,
+          "shortage": 3.0,
+          "closing": 0.0
+        },
+        {
+          "period": "W6",
+          "opening": 0.0,
+          "arrivals": 100.0,
+          "demand": 100.0,
+          "served": 100.0,
+          "shortage": -0.0,
+          "closing": 0.0
+        }
+      ]
+    }
+  ],
+  "plan": {
+    "orders": {
+      "primary": [
+        100.0,
+        90.35376656325643,
+        0.0,
+        100.0,
+        100.0,
+        0.0
+      ],
+      "regional": [
+        8.622718035234282,
+        80.0,
+        0.0,
+        73.37618170286025,
+        35.0,
+        0.0
+      ],
+      "resilience": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "purchase_cost": 12538.69295789233,
+    "training": [
+      {
+        "id": "normal",
+        "total_demand": 620.0,
+        "shortage": 0.0,
+        "service": 1.0,
+        "holding_cost": 806.5598391460247,
+        "shortage_cost": 0.0,
+        "recourse_cost": 806.5598391460247,
+        "outside_horizon": 0.0,
+        "delivery_loss": 0.0,
+        "rows": [
+          {
+            "period": "W1",
+            "opening": 100.0,
+            "arrivals": 8.622718035234282,
+            "demand": 80.0,
+            "served": 80.0,
+            "shortage": 0.0,
+            "closing": 28.622718035234286
+          },
+          {
+            "period": "W2",
+            "opening": 28.622718035234286,
+            "arrivals": 180.0,
+            "demand": 105.0,
+            "served": 105.0,
+            "shortage": 0.0,
+            "closing": 103.6227180352343
+          },
+          {
+            "period": "W3",
+            "opening": 103.6227180352343,
+            "arrivals": 90.35376656325643,
+            "demand": 110.0,
+            "served": 110.0,
+            "shortage": 0.0,
+            "closing": 83.97648459849074
+          },
+          {
+            "period": "W4",
+            "opening": 83.97648459849074,
+            "arrivals": 73.37618170286025,
+            "demand": 105.0,
+            "served": 105.0,
+            "shortage": 0.0,
+            "closing": 52.35266630135101
+          },
+          {
+            "period": "W5",
+            "opening": 52.35266630135101,
+            "arrivals": 135.0,
+            "demand": 120.0,
+            "served": 120.0,
+            "shortage": 0.0,
+            "closing": 67.35266630135101
+          },
+          {
+            "period": "W6",
+            "opening": 67.35266630135101,
+            "arrivals": 100.0,
+            "demand": 100.0,
+            "served": 100.0,
+            "shortage": 0.0,
+            "closing": 67.35266630135101
+          }
+        ]
+      },
+      {
+        "id": "coast_disruption",
+        "total_demand": 620.0,
+        "shortage": 6.3772819647657,
+        "service": 0.9897140613471521,
+        "holding_cost": 264.4908721409372,
+        "shortage_cost": 542.0689670050845,
+        "recourse_cost": 806.5598391460217,
+        "outside_horizon": 0.0,
+        "delivery_loss": 73.72994826611668,
+        "rows": [
+          {
+            "period": "W1",
+            "opening": 100.0,
+            "arrivals": 8.622718035234282,
+            "demand": 80.0,
+            "served": 80.0,
+            "shortage": 0.0,
+            "closing": 28.622718035234286
+          },
+          {
+            "period": "W2",
+            "opening": 28.622718035234286,
+            "arrivals": 180.0,
+            "demand": 105.0,
+            "served": 105.0,
+            "shortage": 0.0,
+            "closing": 103.6227180352343
+          },
+          {
+            "period": "W3",
+            "opening": 103.6227180352343,
+            "arrivals": 0.0,
+            "demand": 110.0,
+            "served": 103.6227180352343,
+            "shortage": 6.3772819647657,
+            "closing": 0.0
+          },
+          {
+            "period": "W4",
+            "opening": 0.0,
+            "arrivals": 105.0,
+            "demand": 105.0,
+            "served": 105.0,
+            "shortage": 0.0,
+            "closing": 0.0
+          },
+          {
+            "period": "W5",
+            "opening": 0.0,
+            "arrivals": 120.0,
+            "demand": 120.0,
+            "served": 120.0,
+            "shortage": 0.0,
+            "closing": 0.0
+          },
+          {
+            "period": "W6",
+            "opening": 0.0,
+            "arrivals": 100.0,
+            "demand": 100.0,
+            "served": 100.0,
+            "shortage": 0.0,
+            "closing": 0.0
+          }
+        ]
+      },
+      {
+        "id": "regional_surge",
+        "total_demand": 670.0,
+        "shortage": 4.660188209507098,
+        "service": 0.9930444952096908,
+        "holding_cost": 410.4438413379186,
+        "shortage_cost": 396.1159978081033,
+        "recourse_cost": 806.5598391460219,
+        "outside_horizon": 0.0,
+        "delivery_loss": 22.01285451085808,
+        "rows": [
+          {
+            "period": "W1",
+            "opening": 100.0,
+            "arrivals": 8.622718035234282,
+            "demand": 80.0,
+            "served": 80.0,
+            "shortage": 0.0,
+            "closing": 28.622718035234286
+          },
+          {
+            "period": "W2",
+            "opening": 28.622718035234286,
+            "arrivals": 180.0,
+            "demand": 105.0,
+            "served": 105.0,
+            "shortage": 0.0,
+            "closing": 103.6227180352343
+          },
+          {
+            "period": "W3",
+            "opening": 103.6227180352343,
+            "arrivals": 90.35376656325643,
+            "demand": 121.00000000000001,
+            "served": 121.00000000000001,
+            "shortage": 0.0,
+            "closing": 72.97648459849073
+          },
+          {
+            "period": "W4",
+            "opening": 72.97648459849073,
+            "arrivals": 51.363327192002174,
+            "demand": 126.0,
+            "served": 124.3398117904929,
+            "shortage": 1.6601882095070977,
+            "closing": 0.0
+          },
+          {
+            "period": "W5",
+            "opening": 0.0,
+            "arrivals": 135.0,
+            "demand": 138.0,
+            "served": 135.0,
+            "shortage": 3.0,
+            "closing": 0.0
+          },
+          {
+            "period": "W6",
+            "opening": 0.0,
+            "arrivals": 100.0,
+            "demand": 100.0,
+            "served": 100.0,
+            "shortage": 0.0,
+            "closing": 0.0
+          }
+        ]
+      }
+    ],
+    "heldout": [
+      {
+        "id": "compound_shock",
+        "total_demand": 680.0,
+        "shortage": 155.9657236055798,
+        "service": 0.7706386417565003,
+        "holding_cost": 179.49087214093714,
+        "shortage_cost": 13257.086506474283,
+        "recourse_cost": 13436.57737861522,
+        "outside_horizon": 0.0,
+        "delivery_loss": 163.3183899069308,
+        "rows": [
+          {
+            "period": "W1",
+            "opening": 100.0,
+            "arrivals": 8.622718035234282,
+            "demand": 80.0,
+            "served": 80.0,
+            "shortage": 0.0,
+            "closing": 28.622718035234286
+          },
+          {
+            "period": "W2",
+            "opening": 28.622718035234286,
+            "arrivals": 148.0,
+            "demand": 115.50000000000001,
+            "served": 115.50000000000001,
+            "shortage": 0.0,
+            "closing": 61.122718035234286
+          },
+          {
+            "period": "W3",
+            "opening": 61.122718035234286,
+            "arrivals": 0.0,
+            "demand": 126.49999999999999,
+            "served": 61.122718035234286,
+            "shortage": 65.3772819647657,
+            "closing": 0.0
+          },
+          {
+            "period": "W4",
+            "opening": 0.0,
+            "arrivals": 73.37618170286025,
+            "demand": 126.0,
+            "served": 73.37618170286025,
+            "shortage": 52.62381829713975,
+            "closing": 0.0
+          },
+          {
+            "period": "W5",
+            "opening": 0.0,
+            "arrivals": 94.03537665632564,
+            "demand": 132.0,
+            "served": 94.03537665632564,
+            "shortage": 37.96462334367436,
+            "closing": 0.0
+          },
+          {
+            "period": "W6",
+            "opening": 0.0,
+            "arrivals": 100.0,
+            "demand": 100.0,
+            "served": 100.0,
+            "shortage": 0.0,
+            "closing": 0.0
+          }
+        ]
+      },
+      {
+        "id": "demand_peak",
+        "total_demand": 702.75,
+        "shortage": 15.397333698648993,
+        "service": 0.9780898844558534,
+        "holding_cost": 388.4438413379187,
+        "shortage_cost": 1308.7733643851643,
+        "recourse_cost": 1697.217205723083,
+        "outside_horizon": 0.0,
+        "delivery_loss": 0.0,
+        "rows": [
+          {
+            "period": "W1",
+            "opening": 100.0,
+            "arrivals": 8.622718035234282,
+            "demand": 80.0,
+            "served": 80.0,
+            "shortage": 0.0,
+            "closing": 28.622718035234286
+          },
+          {
+            "period": "W2",
+            "opening": 28.622718035234286,
+            "arrivals": 180.0,
+            "demand": 105.0,
+            "served": 105.0,
+            "shortage": 0.0,
+            "closing": 103.6227180352343
+          },
+          {
+            "period": "W3",
+            "opening": 103.6227180352343,
+            "arrivals": 90.35376656325643,
+            "demand": 132.0,
+            "served": 132.0,
+            "shortage": 0.0,
+            "closing": 61.97648459849074
+          },
+          {
+            "period": "W4",
+            "opening": 61.97648459849074,
+            "arrivals": 73.37618170286025,
+            "demand": 141.75,
+            "served": 135.352666301351,
+            "shortage": 6.397333698648993,
+            "closing": 0.0
+          },
+          {
+            "period": "W5",
+            "opening": 0.0,
+            "arrivals": 135.0,
+            "demand": 144.0,
+            "served": 135.0,
+            "shortage": 9.0,
+            "closing": 0.0
+          },
+          {
+            "period": "W6",
+            "opening": 0.0,
+            "arrivals": 100.0,
+            "demand": 100.0,
+            "served": 100.0,
+            "shortage": 0.0,
+            "closing": 0.0
+          }
+        ]
+      },
+      {
+        "id": "inland_loss",
+        "total_demand": 620.0,
+        "shortage": 0.0,
+        "service": 1.0,
+        "holding_cost": 806.5598391460247,
+        "shortage_cost": 0.0,
+        "recourse_cost": 806.5598391460247,
+        "outside_horizon": 0.0,
+        "delivery_loss": 0.0,
+        "rows": [
+          {
+            "period": "W1",
+            "opening": 100.0,
+            "arrivals": 8.622718035234282,
+            "demand": 80.0,
+            "served": 80.0,
+            "shortage": 0.0,
+            "closing": 28.622718035234286
+          },
+          {
+            "period": "W2",
+            "opening": 28.622718035234286,
+            "arrivals": 180.0,
+            "demand": 105.0,
+            "served": 105.0,
+            "shortage": 0.0,
+            "closing": 103.6227180352343
+          },
+          {
+            "period": "W3",
+            "opening": 103.6227180352343,
+            "arrivals": 90.35376656325643,
+            "demand": 110.0,
+            "served": 110.0,
+            "shortage": 0.0,
+            "closing": 83.97648459849074
+          },
+          {
+            "period": "W4",
+            "opening": 83.97648459849074,
+            "arrivals": 73.37618170286025,
+            "demand": 105.0,
+            "served": 105.0,
+            "shortage": 0.0,
+            "closing": 52.35266630135101
+          },
+          {
+            "period": "W5",
+            "opening": 52.35266630135101,
+            "arrivals": 135.0,
+            "demand": 120.0,
+            "served": 120.0,
+            "shortage": 0.0,
+            "closing": 67.35266630135101
+          },
+          {
+            "period": "W6",
+            "opening": 67.35266630135101,
+            "arrivals": 100.0,
+            "demand": 100.0,
+            "served": 100.0,
+            "shortage": 0.0,
+            "closing": 67.35266630135101
+          }
+        ]
+      }
+    ]
+  },
+  "baseline": {
+    "orders": {
+      "primary": [
+        85.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        0.0
+      ],
+      "regional": [
+        0.0,
+        0.0,
+        10.0,
+        5.0,
+        20.0,
+        0.0
+      ],
+      "resilience": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "purchase_cost": 10125.0,
+    "training": [
+      {
+        "id": "normal",
+        "total_demand": 620.0,
+        "shortage": 0.0,
+        "service": 1.0,
+        "holding_cost": 40.0,
+        "shortage_cost": 0.0,
+        "recourse_cost": 40.0,
+        "outside_horizon": 0.0,
+        "delivery_loss": 0.0,
+        "rows": [
+          {
+            "period": "W1",
+            "opening": 100.0,
+            "arrivals": 0.0,
+            "demand": 80.0,
+            "served": 80.0,
+            "shortage": 0.0,
+            "closing": 20.0
+          },
+          {
+            "period": "W2",
+            "opening": 20.0,
+            "arrivals": 85.0,
+            "demand": 105.0,
+            "served": 105.0,
+            "shortage": 0.0,
+            "closing": 0.0
+          },
+          {
+            "period": "W3",
+            "opening": 0.0,
+            "arrivals": 110.0,
+            "demand": 110.0,
+            "served": 110.0,
+            "shortage": 0.0,
+            "closing": 0.0
+          },
+          {
+            "period": "W4",
+            "opening": 0.0,
+            "arrivals": 105.0,
+            "demand": 105.0,
+            "served": 105.0,
+            "shortage": 0.0,
+            "closing": 0.0
+          },
+          {
+            "period": "W5",
+            "opening": 0.0,
+            "arrivals": 120.0,
+            "demand": 120.0,
+            "served": 120.0,
+            "shortage": 0.0,
+            "closing": 0.0
+          },
+          {
+            "period": "W6",
+            "opening": 0.0,
+            "arrivals": 100.0,
+            "demand": 100.0,
+            "served": 100.0,
+            "shortage": 0.0,
+            "closing": 0.0
+          }
+        ]
+      },
+      {
+        "id": "coast_disruption",
+        "total_demand": 620.0,
+        "shortage": 165.0,
+        "service": 0.7338709677419355,
+        "holding_cost": 120.0,
+        "shortage_cost": 14025.0,
+        "recourse_cost": 14145.0,
+        "outside_horizon": 0.0,
+        "delivery_loss": 145.0,
+        "rows": [
+          {
+            "period": "W1",
+            "opening": 100.0,
+            "arrivals": 0.0,
+            "demand": 80.0,
+            "served": 80.0,
+            "shortage": 0.0,
+            "closing": 20.0
+          },
+          {
+            "period": "W2",
+            "opening": 20.0,
+            "arrivals": 85.0,
+            "demand": 105.0,
+            "served": 105.0,
+            "shortage": 0.0,
+            "closing": 0.0
+          },
+          {
+            "period": "W3",
+            "opening": 0.0,
+            "arrivals": 10.0,
+            "demand": 110.0,
+            "served": 10.0,
+            "shortage": 100.0,
+            "closing": 0.0
+          },
+          {
+            "period": "W4",
+            "opening": 0.0,
+            "arrivals": 40.0,
+            "demand": 105.0,
+            "served": 40.0,
+            "shortage": 65.0,
+            "closing": 0.0
+          },
+          {
+            "period": "W5",
+            "opening": 0.0,
+            "arrivals": 140.0,
+            "demand": 120.0,
+            "served": 120.0,
+            "shortage": 0.0,
+            "closing": 20.0
+          },
+          {
+            "period": "W6",
+            "opening": 20.0,
+            "arrivals": 100.0,
+            "demand": 100.0,
+            "served": 100.0,
+            "shortage": 0.0,
+            "closing": 20.0
+          }
+        ]
+      },
+      {
+        "id": "regional_surge",
+        "total_demand": 670.0,
+        "shortage": 54.500000000000014,
+        "service": 0.9186567164179105,
+        "holding_cost": 40.0,
+        "shortage_cost": 4632.500000000001,
+        "recourse_cost": 4672.500000000001,
+        "outside_horizon": 0.0,
+        "delivery_loss": 4.500000000000001,
+        "rows": [
+          {
+            "period": "W1",
+            "opening": 100.0,
+            "arrivals": 0.0,
+            "demand": 80.0,
+            "served": 80.0,
+            "shortage": 0.0,
+            "closing": 20.0
+          },
+          {
+            "period": "W2",
+            "opening": 20.0,
+            "arrivals": 85.0,
+            "demand": 105.0,
+            "served": 105.0,
+            "shortage": 0.0,
+            "closing": 0.0
+          },
+          {
+            "period": "W3",
+            "opening": 0.0,
+            "arrivals": 107.0,
+            "demand": 121.00000000000001,
+            "served": 107.0,
+            "shortage": 14.000000000000014,
+            "closing": 0.0
+          },
+          {
+            "period": "W4",
+            "opening": 0.0,
+            "arrivals": 103.5,
+            "demand": 126.0,
+            "served": 103.5,
+            "shortage": 22.5,
+            "closing": 0.0
+          },
+          {
+            "period": "W5",
+            "opening": 0.0,
+            "arrivals": 120.0,
+            "demand": 138.0,
+            "served": 120.0,
+            "shortage": 18.0,
+            "closing": 0.0
+          },
+          {
+            "period": "W6",
+            "opening": 0.0,
+            "arrivals": 100.0,
+            "demand": 100.0,
+            "served": 100.0,
+            "shortage": 0.0,
+            "closing": 0.0
+          }
+        ]
+      }
+    ],
+    "heldout": [
+      {
+        "id": "compound_shock",
+        "total_demand": 680.0,
+        "shortage": 294.0,
+        "service": 0.5676470588235294,
+        "holding_cost": 40.0,
+        "shortage_cost": 24990.0,
+        "recourse_cost": 25030.0,
+        "outside_horizon": 0.0,
+        "delivery_loss": 234.0,
+        "rows": [
+          {
+            "period": "W1",
+            "opening": 100.0,
+            "arrivals": 0.0,
+            "demand": 80.0,
+            "served": 80.0,
+            "shortage": 0.0,
+            "closing": 20.0
+          },
+          {
+            "period": "W2",
+            "opening": 20.0,
+            "arrivals": 85.0,
+            "demand": 115.50000000000001,
+            "served": 105.0,
+            "shortage": 10.500000000000014,
+            "closing": 0.0
+          },
+          {
+            "period": "W3",
+            "opening": 0.0,
+            "arrivals": 6.0,
+            "demand": 126.49999999999999,
+            "served": 6.0,
+            "shortage": 120.49999999999999,
+            "closing": 0.0
+          },
+          {
+            "period": "W4",
+            "opening": 0.0,
+            "arrivals": 5.0,
+            "demand": 126.0,
+            "served": 5.0,
+            "shortage": 121.0,
+            "closing": 0.0
+          },
+          {
+            "period": "W5",
+            "opening": 0.0,
+            "arrivals": 90.0,
+            "demand": 132.0,
+            "served": 90.0,
+            "shortage": 42.0,
+            "closing": 0.0
+          },
+          {
+            "period": "W6",
+            "opening": 0.0,
+            "arrivals": 100.0,
+            "demand": 100.0,
+            "served": 100.0,
+            "shortage": 0.0,
+            "closing": 0.0
+          }
+        ]
+      },
+      {
+        "id": "demand_peak",
+        "total_demand": 702.75,
+        "shortage": 82.75,
+        "service": 0.8822483102098897,
+        "holding_cost": 40.0,
+        "shortage_cost": 7033.75,
+        "recourse_cost": 7073.75,
+        "outside_horizon": 0.0,
+        "delivery_loss": 0.0,
+        "rows": [
+          {
+            "period": "W1",
+            "opening": 100.0,
+            "arrivals": 0.0,
+            "demand": 80.0,
+            "served": 80.0,
+            "shortage": 0.0,
+            "closing": 20.0
+          },
+          {
+            "period": "W2",
+            "opening": 20.0,
+            "arrivals": 85.0,
+            "demand": 105.0,
+            "served": 105.0,
+            "shortage": 0.0,
+            "closing": 0.0
+          },
+          {
+            "period": "W3",
+            "opening": 0.0,
+            "arrivals": 110.0,
+            "demand": 132.0,
+            "served": 110.0,
+            "shortage": 22.0,
+            "closing": 0.0
+          },
+          {
+            "period": "W4",
+            "opening": 0.0,
+            "arrivals": 105.0,
+            "demand": 141.75,
+            "served": 105.0,
+            "shortage": 36.75,
+            "closing": 0.0
+          },
+          {
+            "period": "W5",
+            "opening": 0.0,
+            "arrivals": 120.0,
+            "demand": 144.0,
+            "served": 120.0,
+            "shortage": 24.0,
+            "closing": 0.0
+          },
+          {
+            "period": "W6",
+            "opening": 0.0,
+            "arrivals": 100.0,
+            "demand": 100.0,
+            "served": 100.0,
+            "shortage": 0.0,
+            "closing": 0.0
+          }
+        ]
+      },
+      {
+        "id": "inland_loss",
+        "total_demand": 620.0,
+        "shortage": 0.0,
+        "service": 1.0,
+        "holding_cost": 40.0,
+        "shortage_cost": 0.0,
+        "recourse_cost": 40.0,
+        "outside_horizon": 0.0,
+        "delivery_loss": 0.0,
+        "rows": [
+          {
+            "period": "W1",
+            "opening": 100.0,
+            "arrivals": 0.0,
+            "demand": 80.0,
+            "served": 80.0,
+            "shortage": 0.0,
+            "closing": 20.0
+          },
+          {
+            "period": "W2",
+            "opening": 20.0,
+            "arrivals": 85.0,
+            "demand": 105.0,
+            "served": 105.0,
+            "shortage": 0.0,
+            "closing": 0.0
+          },
+          {
+            "period": "W3",
+            "opening": 0.0,
+            "arrivals": 110.0,
+            "demand": 110.0,
+            "served": 110.0,
+            "shortage": 0.0,
+            "closing": 0.0
+          },
+          {
+            "period": "W4",
+            "opening": 0.0,
+            "arrivals": 105.0,
+            "demand": 105.0,
+            "served": 105.0,
+            "shortage": 0.0,
+            "closing": 0.0
+          },
+          {
+            "period": "W5",
+            "opening": 0.0,
+            "arrivals": 120.0,
+            "demand": 120.0,
+            "served": 120.0,
+            "shortage": 0.0,
+            "closing": 0.0
+          },
+          {
+            "period": "W6",
+            "opening": 0.0,
+            "arrivals": 100.0,
+            "demand": 100.0,
+            "served": 100.0,
+            "shortage": 0.0,
+            "closing": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "explanation": "Orders shared by all scenarios, not hindsight decisions. Recourse is a modeled optimal allocation, and operational comparison below applies a single greedy serve-as-available policy to both plans. Costs cover orders even if delivery fails. No actual purchasing."
+}

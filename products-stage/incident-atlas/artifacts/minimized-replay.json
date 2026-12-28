@@ -1,0 +1,667 @@
+[
+  {
+    "status": "REPRODUCED_LOCAL_FIXTURE",
+    "scope": "Known authored fixture configuration, not inferred production cause; no external calls. One-minimal under route deletion, not globally minimal program.",
+    "case_id": "holdout-db",
+    "fixture_mode": "db_schema",
+    "original_routes": [
+      "order",
+      "invoice",
+      "invoice",
+      "order",
+      "invoice"
+    ],
+    "minimal_routes": [
+      "invoice"
+    ],
+    "original_spans": 26,
+    "minimal_spans": 4,
+    "signature": [
+      [
+        "ledger-db",
+        "lookup_invoice",
+        "OperationalError"
+      ]
+    ],
+    "trials": [
+      {
+        "routes": [
+          "invoice",
+          "invoice",
+          "order",
+          "invoice"
+        ],
+        "preserved": true
+      },
+      {
+        "routes": [
+          "invoice",
+          "order",
+          "invoice"
+        ],
+        "preserved": true
+      },
+      {
+        "routes": [
+          "order",
+          "invoice"
+        ],
+        "preserved": true
+      },
+      {
+        "routes": [
+          "invoice"
+        ],
+        "preserved": true
+      }
+    ],
+    "repaired_status": "NO_ERROR_OBSERVED",
+    "minimal_trace_digest": "b9a2e212426d9507fbccaa5bf009f375ada02eb1fdee527dc5dcac12d4d4df41",
+    "source_sha256": {
+      "workload.py": "e6021696c778d88a294540399aa86ce31307403be0029bf88621e2be05f5e7a8",
+      "atlas.py": "a52f52140d336c61e4aae07e809cb085bcd453222bb49acc210ac51331a18a4b",
+      "replay.py": "766e34a3e4b11d8b8f83b0a37c547449eeda74f8ab235537bdac775d0d48dc47"
+    },
+    "minimal_spans_evidence": [
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000001",
+        "parent_id": null,
+        "service": "gateway",
+        "operation": "invoice",
+        "start_tick": 0,
+        "end_tick": 8,
+        "status": "ERROR",
+        "error_kind": "dependency"
+      },
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000002",
+        "parent_id": "0000000000000001",
+        "service": "identity",
+        "operation": "verify_scope",
+        "start_tick": 1,
+        "end_tick": 3,
+        "status": "OK",
+        "error_kind": null
+      },
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000003",
+        "parent_id": "0000000000000001",
+        "service": "billing",
+        "operation": "prepare_invoice",
+        "start_tick": 3,
+        "end_tick": 7,
+        "status": "ERROR",
+        "error_kind": "dependency"
+      },
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000004",
+        "parent_id": "0000000000000003",
+        "service": "ledger-db",
+        "operation": "lookup_invoice",
+        "start_tick": 4,
+        "end_tick": 6,
+        "status": "ERROR",
+        "error_kind": "OperationalError"
+      }
+    ],
+    "baseline_note": "Strong failing-leaf benchmark still tied 6/6; this packet is reproducibility, not improved localization."
+  },
+  {
+    "status": "REPRODUCED_LOCAL_FIXTURE",
+    "scope": "Known authored fixture configuration, not inferred production cause; no external calls. One-minimal under route deletion, not globally minimal program.",
+    "case_id": "holdout-auth",
+    "fixture_mode": "auth_scope",
+    "original_routes": [
+      "order",
+      "order",
+      "invoice",
+      "order"
+    ],
+    "minimal_routes": [
+      "order"
+    ],
+    "original_spans": 8,
+    "minimal_spans": 2,
+    "signature": [
+      [
+        "identity",
+        "verify_scope",
+        "PermissionError"
+      ]
+    ],
+    "trials": [
+      {
+        "routes": [
+          "order",
+          "invoice",
+          "order"
+        ],
+        "preserved": true
+      },
+      {
+        "routes": [
+          "invoice",
+          "order"
+        ],
+        "preserved": true
+      },
+      {
+        "routes": [
+          "order"
+        ],
+        "preserved": true
+      }
+    ],
+    "repaired_status": "NO_ERROR_OBSERVED",
+    "minimal_trace_digest": "602cfdfcde71efc0ead55616b1aae72a53f7d2a7ce0d49aeaee1eee67ff0b85b",
+    "source_sha256": {
+      "workload.py": "e6021696c778d88a294540399aa86ce31307403be0029bf88621e2be05f5e7a8",
+      "atlas.py": "a52f52140d336c61e4aae07e809cb085bcd453222bb49acc210ac51331a18a4b",
+      "replay.py": "766e34a3e4b11d8b8f83b0a37c547449eeda74f8ab235537bdac775d0d48dc47"
+    },
+    "minimal_spans_evidence": [
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000001",
+        "parent_id": null,
+        "service": "gateway",
+        "operation": "order",
+        "start_tick": 0,
+        "end_tick": 4,
+        "status": "ERROR",
+        "error_kind": "dependency"
+      },
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000002",
+        "parent_id": "0000000000000001",
+        "service": "identity",
+        "operation": "verify_scope",
+        "start_tick": 1,
+        "end_tick": 3,
+        "status": "ERROR",
+        "error_kind": "PermissionError"
+      }
+    ],
+    "baseline_note": "Strong failing-leaf benchmark still tied 6/6; this packet is reproducibility, not improved localization."
+  },
+  {
+    "status": "REPRODUCED_LOCAL_FIXTURE",
+    "scope": "Known authored fixture configuration, not inferred production cause; no external calls. One-minimal under route deletion, not globally minimal program.",
+    "case_id": "holdout-catalog",
+    "fixture_mode": "catalog_parse",
+    "original_routes": [
+      "invoice",
+      "order",
+      "order",
+      "order"
+    ],
+    "minimal_routes": [
+      "order"
+    ],
+    "original_spans": 19,
+    "minimal_spans": 5,
+    "signature": [
+      [
+        "catalog",
+        "parse_price",
+        "ValueError"
+      ]
+    ],
+    "trials": [
+      {
+        "routes": [
+          "order",
+          "order",
+          "order"
+        ],
+        "preserved": true
+      },
+      {
+        "routes": [
+          "order",
+          "order"
+        ],
+        "preserved": true
+      },
+      {
+        "routes": [
+          "order"
+        ],
+        "preserved": true
+      }
+    ],
+    "repaired_status": "NO_ERROR_OBSERVED",
+    "minimal_trace_digest": "0cfd9e5b380277557360ee4e28762b673f4f241994d05aabfa55def33e5120d9",
+    "source_sha256": {
+      "workload.py": "e6021696c778d88a294540399aa86ce31307403be0029bf88621e2be05f5e7a8",
+      "atlas.py": "a52f52140d336c61e4aae07e809cb085bcd453222bb49acc210ac51331a18a4b",
+      "replay.py": "766e34a3e4b11d8b8f83b0a37c547449eeda74f8ab235537bdac775d0d48dc47"
+    },
+    "minimal_spans_evidence": [
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000001",
+        "parent_id": null,
+        "service": "gateway",
+        "operation": "order",
+        "start_tick": 0,
+        "end_tick": 10,
+        "status": "ERROR",
+        "error_kind": "dependency"
+      },
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000002",
+        "parent_id": "0000000000000001",
+        "service": "identity",
+        "operation": "verify_scope",
+        "start_tick": 1,
+        "end_tick": 3,
+        "status": "OK",
+        "error_kind": null
+      },
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000003",
+        "parent_id": "0000000000000001",
+        "service": "orders",
+        "operation": "quote_and_reserve",
+        "start_tick": 3,
+        "end_tick": 9,
+        "status": "ERROR",
+        "error_kind": "dependency"
+      },
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000004",
+        "parent_id": "0000000000000003",
+        "service": "pricing",
+        "operation": "calculate",
+        "start_tick": 4,
+        "end_tick": 8,
+        "status": "ERROR",
+        "error_kind": "dependency"
+      },
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000005",
+        "parent_id": "0000000000000004",
+        "service": "catalog",
+        "operation": "parse_price",
+        "start_tick": 5,
+        "end_tick": 7,
+        "status": "ERROR",
+        "error_kind": "ValueError"
+      }
+    ],
+    "baseline_note": "Strong failing-leaf benchmark still tied 6/6; this packet is reproducibility, not improved localization."
+  },
+  {
+    "status": "REPRODUCED_LOCAL_FIXTURE",
+    "scope": "Known authored fixture configuration, not inferred production cause; no external calls. One-minimal under route deletion, not globally minimal program.",
+    "case_id": "holdout-stock",
+    "fixture_mode": "stock_missing",
+    "original_routes": [
+      "order",
+      "invoice",
+      "order",
+      "invoice"
+    ],
+    "minimal_routes": [
+      "order"
+    ],
+    "original_spans": 20,
+    "minimal_spans": 6,
+    "signature": [
+      [
+        "inventory",
+        "lookup_stock",
+        "TypeError"
+      ]
+    ],
+    "trials": [
+      {
+        "routes": [
+          "invoice",
+          "order",
+          "invoice"
+        ],
+        "preserved": true
+      },
+      {
+        "routes": [
+          "order",
+          "invoice"
+        ],
+        "preserved": true
+      },
+      {
+        "routes": [
+          "invoice"
+        ],
+        "preserved": false
+      },
+      {
+        "routes": [
+          "order"
+        ],
+        "preserved": true
+      }
+    ],
+    "repaired_status": "NO_ERROR_OBSERVED",
+    "minimal_trace_digest": "b8f7e218bb420209b8ce89d14cd14be1a854474c80dcc94c4f7a45c08445b7ef",
+    "source_sha256": {
+      "workload.py": "e6021696c778d88a294540399aa86ce31307403be0029bf88621e2be05f5e7a8",
+      "atlas.py": "a52f52140d336c61e4aae07e809cb085bcd453222bb49acc210ac51331a18a4b",
+      "replay.py": "766e34a3e4b11d8b8f83b0a37c547449eeda74f8ab235537bdac775d0d48dc47"
+    },
+    "minimal_spans_evidence": [
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000001",
+        "parent_id": null,
+        "service": "gateway",
+        "operation": "order",
+        "start_tick": 0,
+        "end_tick": 12,
+        "status": "ERROR",
+        "error_kind": "dependency"
+      },
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000002",
+        "parent_id": "0000000000000001",
+        "service": "identity",
+        "operation": "verify_scope",
+        "start_tick": 1,
+        "end_tick": 3,
+        "status": "OK",
+        "error_kind": null
+      },
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000003",
+        "parent_id": "0000000000000001",
+        "service": "orders",
+        "operation": "quote_and_reserve",
+        "start_tick": 3,
+        "end_tick": 11,
+        "status": "ERROR",
+        "error_kind": "dependency"
+      },
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000004",
+        "parent_id": "0000000000000003",
+        "service": "pricing",
+        "operation": "calculate",
+        "start_tick": 4,
+        "end_tick": 8,
+        "status": "OK",
+        "error_kind": null
+      },
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000005",
+        "parent_id": "0000000000000004",
+        "service": "catalog",
+        "operation": "parse_price",
+        "start_tick": 5,
+        "end_tick": 7,
+        "status": "OK",
+        "error_kind": null
+      },
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000006",
+        "parent_id": "0000000000000003",
+        "service": "inventory",
+        "operation": "lookup_stock",
+        "start_tick": 8,
+        "end_tick": 10,
+        "status": "ERROR",
+        "error_kind": "TypeError"
+      }
+    ],
+    "baseline_note": "Strong failing-leaf benchmark still tied 6/6; this packet is reproducibility, not improved localization."
+  },
+  {
+    "status": "REPRODUCED_LOCAL_FIXTURE",
+    "scope": "Known authored fixture configuration, not inferred production cause; no external calls. One-minimal under route deletion, not globally minimal program.",
+    "case_id": "holdout-pricing",
+    "fixture_mode": "pricing_zero",
+    "original_routes": [
+      "invoice",
+      "order",
+      "order"
+    ],
+    "minimal_routes": [
+      "order"
+    ],
+    "original_spans": 14,
+    "minimal_spans": 5,
+    "signature": [
+      [
+        "pricing",
+        "calculate",
+        "ZeroDivisionError"
+      ]
+    ],
+    "trials": [
+      {
+        "routes": [
+          "order",
+          "order"
+        ],
+        "preserved": true
+      },
+      {
+        "routes": [
+          "order"
+        ],
+        "preserved": true
+      }
+    ],
+    "repaired_status": "NO_ERROR_OBSERVED",
+    "minimal_trace_digest": "7065cae6c038b0352451d90a94986c2f75bd35ab51d6b8f22662d83065ac4f22",
+    "source_sha256": {
+      "workload.py": "e6021696c778d88a294540399aa86ce31307403be0029bf88621e2be05f5e7a8",
+      "atlas.py": "a52f52140d336c61e4aae07e809cb085bcd453222bb49acc210ac51331a18a4b",
+      "replay.py": "766e34a3e4b11d8b8f83b0a37c547449eeda74f8ab235537bdac775d0d48dc47"
+    },
+    "minimal_spans_evidence": [
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000001",
+        "parent_id": null,
+        "service": "gateway",
+        "operation": "order",
+        "start_tick": 0,
+        "end_tick": 10,
+        "status": "ERROR",
+        "error_kind": "dependency"
+      },
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000002",
+        "parent_id": "0000000000000001",
+        "service": "identity",
+        "operation": "verify_scope",
+        "start_tick": 1,
+        "end_tick": 3,
+        "status": "OK",
+        "error_kind": null
+      },
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000003",
+        "parent_id": "0000000000000001",
+        "service": "orders",
+        "operation": "quote_and_reserve",
+        "start_tick": 3,
+        "end_tick": 9,
+        "status": "ERROR",
+        "error_kind": "dependency"
+      },
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000004",
+        "parent_id": "0000000000000003",
+        "service": "pricing",
+        "operation": "calculate",
+        "start_tick": 4,
+        "end_tick": 8,
+        "status": "ERROR",
+        "error_kind": "ZeroDivisionError"
+      },
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000005",
+        "parent_id": "0000000000000004",
+        "service": "catalog",
+        "operation": "parse_price",
+        "start_tick": 5,
+        "end_tick": 7,
+        "status": "OK",
+        "error_kind": null
+      }
+    ],
+    "baseline_note": "Strong failing-leaf benchmark still tied 6/6; this packet is reproducibility, not improved localization."
+  },
+  {
+    "status": "REPRODUCED_LOCAL_FIXTURE",
+    "scope": "Known authored fixture configuration, not inferred production cause; no external calls. One-minimal under route deletion, not globally minimal program.",
+    "case_id": "holdout-ack",
+    "fixture_mode": "delivery_ack",
+    "original_routes": [
+      "order",
+      "order",
+      "invoice"
+    ],
+    "minimal_routes": [
+      "order"
+    ],
+    "original_spans": 18,
+    "minimal_spans": 7,
+    "signature": [
+      [
+        "dispatch",
+        "confirm_ack",
+        "TimeoutError"
+      ]
+    ],
+    "trials": [
+      {
+        "routes": [
+          "order",
+          "invoice"
+        ],
+        "preserved": true
+      },
+      {
+        "routes": [
+          "invoice"
+        ],
+        "preserved": false
+      },
+      {
+        "routes": [
+          "order"
+        ],
+        "preserved": true
+      }
+    ],
+    "repaired_status": "NO_ERROR_OBSERVED",
+    "minimal_trace_digest": "f73a33d19dec559df1f0fa45f93efcf20c573564b3674bbf5d528c1e40bdaaa6",
+    "source_sha256": {
+      "workload.py": "e6021696c778d88a294540399aa86ce31307403be0029bf88621e2be05f5e7a8",
+      "atlas.py": "a52f52140d336c61e4aae07e809cb085bcd453222bb49acc210ac51331a18a4b",
+      "replay.py": "766e34a3e4b11d8b8f83b0a37c547449eeda74f8ab235537bdac775d0d48dc47"
+    },
+    "minimal_spans_evidence": [
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000001",
+        "parent_id": null,
+        "service": "gateway",
+        "operation": "order",
+        "start_tick": 0,
+        "end_tick": 14,
+        "status": "ERROR",
+        "error_kind": "dependency"
+      },
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000002",
+        "parent_id": "0000000000000001",
+        "service": "identity",
+        "operation": "verify_scope",
+        "start_tick": 1,
+        "end_tick": 3,
+        "status": "OK",
+        "error_kind": null
+      },
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000003",
+        "parent_id": "0000000000000001",
+        "service": "orders",
+        "operation": "quote_and_reserve",
+        "start_tick": 3,
+        "end_tick": 11,
+        "status": "OK",
+        "error_kind": null
+      },
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000004",
+        "parent_id": "0000000000000003",
+        "service": "pricing",
+        "operation": "calculate",
+        "start_tick": 4,
+        "end_tick": 8,
+        "status": "OK",
+        "error_kind": null
+      },
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000005",
+        "parent_id": "0000000000000004",
+        "service": "catalog",
+        "operation": "parse_price",
+        "start_tick": 5,
+        "end_tick": 7,
+        "status": "OK",
+        "error_kind": null
+      },
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000006",
+        "parent_id": "0000000000000003",
+        "service": "inventory",
+        "operation": "lookup_stock",
+        "start_tick": 8,
+        "end_tick": 10,
+        "status": "OK",
+        "error_kind": null
+      },
+      {
+        "trace_id": "5feceb66ffc86f38d952786c6d696c79",
+        "span_id": "0000000000000007",
+        "parent_id": "0000000000000001",
+        "service": "dispatch",
+        "operation": "confirm_ack",
+        "start_tick": 11,
+        "end_tick": 13,
+        "status": "ERROR",
+        "error_kind": "TimeoutError"
+      }
+    ],
+    "baseline_note": "Strong failing-leaf benchmark still tied 6/6; this packet is reproducibility, not improved localization."
+  }
+]

@@ -1,0 +1,85 @@
+{
+  "scope": "local Python CPU; no TCP, edge, database or deployment; synthetic all cases",
+  "python": "3.12.16",
+  "scipy": "1.17.0",
+  "numpy": "2.3.5",
+  "case_sha256": "b0e8d4d01c744c4b6ed8b55dcf315e46f174bd5420c27b484c759c33b4d92fb5",
+  "risk_sensitivity": [
+    {
+      "risk": 0.0,
+      "status": "OPTIMAL",
+      "purchase": 12517.142857142859,
+      "objective": 13261.671428571428,
+      "solver_ms": 3.9797489989723545,
+      "worst_heldout": 0.7869747899159664
+    },
+    {
+      "risk": 0.2,
+      "status": "OPTIMAL",
+      "purchase": 12620.105765699596,
+      "objective": 13300.914785163422,
+      "solver_ms": 1.6750470022088848,
+      "worst_heldout": 0.7831511524918451
+    },
+    {
+      "risk": 0.4,
+      "status": "OPTIMAL",
+      "purchase": 12620.105765699596,
+      "objective": 13338.910106500183,
+      "solver_ms": 1.3417230002232827,
+      "worst_heldout": 0.7831511524918451
+    },
+    {
+      "risk": 0.6000000000000001,
+      "status": "OPTIMAL",
+      "purchase": 12538.69295789233,
+      "objective": 13345.252797038354,
+      "solver_ms": 1.343886000540806,
+      "worst_heldout": 0.7706386417565003
+    },
+    {
+      "risk": 0.8,
+      "status": "OPTIMAL",
+      "purchase": 12538.69295789233,
+      "objective": 13345.252797038356,
+      "solver_ms": 1.2983679989702068,
+      "worst_heldout": 0.7706386417565003
+    },
+    {
+      "risk": 1.0,
+      "status": "OPTIMAL",
+      "purchase": 12538.69295789233,
+      "objective": 13345.252797038354,
+      "solver_ms": 1.3217630003055092,
+      "worst_heldout": 0.7706386417565003
+    }
+  ],
+  "default_30_runs_ms": {
+    "p50": 2.451485001074616,
+    "p95_nearest_rank": 5.562408998230239,
+    "max": 8.494138000969542
+  },
+  "max_dimension_once": {
+    "wall_ms": 73.76899899827549,
+    "status": "OPTIMAL",
+    "meta": {
+      "variables": 1057,
+      "equalities": 288,
+      "inequalities": 13,
+      "solver_ms": 20.38835499843117,
+      "solver_status": 0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "risk": 0.65,
+      "service_floor": 0.0
+    },
+    "rss_peak_kib": 72064
+  },
+  "limits": {
+    "suppliers": 20,
+    "periods": 24,
+    "training_scenarios": 12,
+    "heldout_scenarios": 12,
+    "solver_time_limit_seconds": 3,
+    "public_local_http_fixed_case_only": true
+  }
+}

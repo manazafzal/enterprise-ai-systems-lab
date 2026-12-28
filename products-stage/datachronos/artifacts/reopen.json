@@ -1,0 +1,50 @@
+{
+  "label": "synthetic persisted local SQLite proof",
+  "db": "artifacts/snapshot-lineage.sqlite",
+  "versions_verified_after_reopen": 7,
+  "integrity_check": "ok",
+  "snapshots": [
+    {
+      "version": 0,
+      "source_sha256": "67cac8bea3eb23ce8954864a517490d6fb5032cf605cd106c724766cf4dc36bf",
+      "feature_sha256": "6deda3514db90368157e0801a2e1c9dbadd55ce8bc3c677c3e8a4ecefae605be",
+      "feature_rows": 10800
+    },
+    {
+      "version": 1,
+      "source_sha256": "30da91f7960954fc2835ed791b4983fabad18672ff193e463845e373019b7490",
+      "feature_sha256": "0541e1886fa91602345998e921ee6557e417c9363624d1b09b177ebd55f98842",
+      "feature_rows": 10800
+    },
+    {
+      "version": 2,
+      "source_sha256": "9d8d0f92ea15712d59842ee5ea0109797c44708038d45d8c9d375629ff9d0535",
+      "feature_sha256": "58e9c1716635d216b797c87173e4fb89f9cebba02bd8d86ebad6887dc48fcf0a",
+      "feature_rows": 10800
+    },
+    {
+      "version": 3,
+      "source_sha256": "1138674c9ad8d26042250aa5ab48cdfb4607d7b76f1061ca37fe10d603b01efb",
+      "feature_sha256": "52ed70fa572e15cbe49ff8c076b6edaf4886f03b1ea72ead7fbeae04d98748b5",
+      "feature_rows": 10800
+    },
+    {
+      "version": 4,
+      "source_sha256": "1138674c9ad8d26042250aa5ab48cdfb4607d7b76f1061ca37fe10d603b01efb",
+      "feature_sha256": "52ed70fa572e15cbe49ff8c076b6edaf4886f03b1ea72ead7fbeae04d98748b5",
+      "feature_rows": 10800
+    },
+    {
+      "version": 5,
+      "source_sha256": "2975efb7eecb6eb491772745d9195d0d4d926dca97f9049a8ddf3e3b26dfe69e",
+      "feature_sha256": "3e2e46437fd07342df7fcd9e28b102dc82f79708ae35b63c61defcbcf4860b0f",
+      "feature_rows": 10800
+    },
+    {
+      "version": 6,
+      "source_sha256": "bc9cc7c4c84a9d842b64a8d8b13231e1ef2a9cbb75466a57c356ac5894a90f3f",
+      "feature_sha256": "2b2e19dbc37c19418f3bee5c9481ebecccee4da67611287aded1ff693f8f601b",
+      "feature_rows": 10800
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+PASS ten route UIs
+PASS AgentProof explicitly unavailable at 512 MiB tier
+PASS contractops
+datachronos plan keys dict_keys(['plan_id', 'label', 'expires_seconds', 'plans'])
+PASS datachronos + session isolation
+PASS dispute-trace
+PASS incident-atlas
+PASS infermesh
+PASS labscope
+PASS revenue-reconcile
+supplymesh OPTIMAL
+PASS supplymesh
+PASS visionforge
+PASS route traversal / origin / host denials
+HEALTH {'status': 'ok', 'products': 10, 'peak_rss_kib': 176288, 'rss_cap_mib': 400, 'measurements': {'agentproof': {'peak_rss_kib': 0, 'max_child_cpu_seconds': 0.0, 'max_request_wall_seconds': 0.0}, 'contractops': {'peak_rss_kib': 36448, 'max_child_cpu_seconds': 0.1, 'max_request_wall_seconds': 0.143}, 'datachronos': {'peak_rss_kib': 48120, 'max_child_cpu_seconds': 0.65, 'max_request_wall_seconds': 0.293}, 'dispute-trace': {'peak_rss_kib': 37972, 'max_child_cpu_seconds': 0.06, 'max_request_wall_seconds': 0.105}, 'incident-atlas': {'peak_rss_kib': 35712, 'max_child_cpu_seconds': 0.04, 'max_request_wall_seconds': 0.1}, 'infermesh': {'peak_rss_kib': 37008, 'max_child_cpu_seconds': 0.07, 'max_request_wall_seconds': 0.113}, 'labscope': {'peak_rss_kib': 40252, 'max_child_cpu_seconds': 0.05, 'max_request_wall_seconds': 0.098}, 'revenue-reconcile': {'peak_rss_kib': 39184, 'max_child_cpu_seconds': 0.07, 'max_request_wall_seconds': 0.096}, 'supplymesh': {'peak_rss_kib': 80732, 'max_child_cpu_seconds': 0.3, 'max_request_wall_seconds': 0.346}, 'visionforge': {'peak_rss_kib': 176288, 'max_child_cpu_seconds': 1.76, 'max_request_wall_seconds': 1.774}}, 'scope': 'bounded guest sandbox'}

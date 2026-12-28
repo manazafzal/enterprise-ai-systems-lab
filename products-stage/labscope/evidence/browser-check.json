@@ -1,0 +1,10 @@
+{
+  "desktop": "1365x980",
+  "mobile": "390x844",
+  "run": "heldout/exact_match",
+  "table_rows": 36,
+  "manifest_download": true,
+  "no_page_or_console_errors": true,
+  "no_mobile_horizontal_overflow": true,
+  "manifest_link": "/runs/5015000aa11f24476d574b4088639f26a863ff0bbdd71dd3ce819462e60def3c"
+}

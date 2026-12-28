@@ -1,0 +1,17 @@
+{
+  "name": "agentproof-stage",
+  "version": "0.1.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "start": "node server.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "dependencies": {
+    "@electric-sql/pglite": "0.3.14"
+  },
+  "private": true
+}

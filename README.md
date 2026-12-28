@@ -1,2 +1,31 @@
-# enterprise-ai-systems-lab
-Ten runnable enterprise AI engineering studies, reproducibility tests, benchmark evidence and documented limitations.
+# Ten-product reproducibility source candidate (unpublished)
+Review-only local source candidate, distinct from the deployed portable image. No publishing or external service changes.
+ 
+## Reproduce
+Python 3.12, Node 24.24.0, npm, loopback sockets; Linux for the original gateway resource watchdog. Install the pinned packages in a fresh environment:
+```sh
+python -m venv .venv
+. .venv/bin/activate
+python -m pip install -r products-host-stage/requirements.txt
+(cd products-stage/agentproof && npm ci)
+(cd controlplane-db-stage && npm ci)
+python reproduce.py
+```
+Use a fresh writable extraction directory; generated tests may create ephemeral databases/fixtures. The runner runs Python unittest per product, DataChronos's two scripts, AgentProof's full Node tests, both local embedded PostgreSQL control-plane SQL paths, and the actual all-ten HTTP semantic gateway suite. No actual Supabase, payment, credentials, production access, or real reviewer identity. PGlite may exceed a 512MiB deployment; use >=2GiB RAM for local reproduction. The gateway's guest uses the native SQLite path with actual transactions, not hosted PostgreSQL.
+
+The original per-product README and benchmark scripts are included. Run benchmarks in scratch copies because they can overwrite recorded artifacts:
+- DataChronos: `python benchmark.py` and `python adaptive_benchmark.py` (potentially lengthy).
+- DisputeTrace / Incident Atlas: `python demo.py`.
+- InferMesh: `python bench.py`; `python cpu_probe.py` (timings hardware-dependent).
+- RevenueReconcile and SupplyMesh: `python benchmark.py`.
+- ContractOps, LabScope, VisionForge: test APIs/manifests and original README procedures; recorded JSON retained, not evidence of real external users.
+- VisionForge real-photo experiment: only original code, frozen source manifest, rights/attribution and numerical outputs, no images. Optional separately authorized internet retrieval: from `products-stage/visionforge-real-evidence` run `python acquire.py /tmp/robustad-repro source-manifest.json` then `python benchmark.py /tmp/robustad-repro`. This uses the frozen revision/hash checks, not today's moving dataset head. Not part of offline reproducibility run.
+ 
+Optional browser QA requires Python Playwright and compatible Chromium, not core-runtime dependency; source scripts included where they exist, previous screenshot binaries omitted. On systems with browser automation unavailable, use the loopback semantic HTTP suite. Actual managed-role SQL test scripts and native concurrency harness are included for review but NOT automatically executed and must never be pointed at a shared/production database. Native PostgreSQL multi-session proof and real managed JWT testing are separate gates.
+
+## Provenance / licenses
+The baseline is the verified portable release ZIP SHA256 312361f5abc94a7439cffd9a8907cbb61bb391b1f6d3b16953c69dadb9b40a11, augmented with matching original source/test/benchmark files from products-stage and controlplane-db-stage. All overlapping executable product files compared byte-for-byte; one private staging project identifier removed from a README. Original authored code is review-only: copyright remains with the applicable rights holder; no open-source or public-domain grant has been adopted. This candidate does not bundle dependencies; their upstream licenses govern their use: PGlite 0.3.14 Apache-2.0 (embedded PostgreSQL has its own PostgreSQL License), NumPy/SciPy/scikit-learn/joblib/threadpoolctl BSD family, Pillow HPND-style terms, Python PSF, Node MIT plus bundled notices. Obtain license texts from the installed distributions. RobustAD attributed separately under CC BY 4.0 in SOURCE_RIGHTS.md. SupplyMesh quantitative inputs synthetic; no restricted Comtrade data rows included. Synthetic docs, traces, invoices, schedules and generated image scenarios are fictional, not customer data; no dataset photographs, copied screenshot assets, binaries, model weights, secrets, or dependency cache included. Recorded numerical outputs are not a replacement for rerunning the tests.
+ 
+No claim of production completeness, real-world model superiority or certification. Prior benchmarks vary with hardware/timing. Any missed dependencies, changed expected outcomes, or reproducibility failures must be reported rather than silently replacing test expectations.
+
+Fresh-run evidence and exact counts: see verification/RESULTS.md and raw clean-run logs. Optional shared browser suite: start gateway in a separate local process then run `CHROMIUM_PATH=/path/to/chromium python products-host-stage/tests/browser.py http://127.0.0.1:8080`; install `playwright==1.62.0` separately.

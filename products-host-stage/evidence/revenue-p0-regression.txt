@@ -1,0 +1,15 @@
+test_adversarial_invalid (test_reconcile.Tests.test_adversarial_invalid) ... ok
+test_all_heldout (test_reconcile.Tests.test_all_heldout) ... ok
+test_ambiguity_witness (test_reconcile.Tests.test_ambiguity_witness) ... ok
+test_baselines (test_reconcile.Tests.test_baselines) ... ok
+test_budget (test_reconcile.Tests.test_budget) ... ok
+test_extra_asserted_missing_po (test_reconcile.Tests.test_extra_asserted_missing_po) ... ok
+test_http (test_reconcile.Tests.test_http) ... ok
+test_json_development (test_reconcile.Tests.test_json_development) ... ok
+test_small_exhaustive_oracle (test_reconcile.Tests.test_small_exhaustive_oracle) ... ok
+test_source_digest (test_reconcile.Tests.test_source_digest) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.535s
+
+OK

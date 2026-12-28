@@ -1,0 +1,16 @@
+{
+  "documents": [
+    {
+      "format": "csv",
+      "text": "kind,doc,line,vendor,currency,sku,unit,qty,unit_cents,total_cents,refs,box\nPO,PO-101,L1,V-01,AUD,A-001,EA,10,200,2000,,1:20:125:500:147\n"
+    },
+    {
+      "format": "csv",
+      "text": "kind,doc,line,vendor,currency,sku,unit,qty,unit_cents,total_cents,refs,box\nRECEIPT,GR-101,L1,V-01,AUD,A-001,EA,10,200,2000,PO-101/L1,1:20:125:500:147\n"
+    },
+    {
+      "format": "csv",
+      "text": "kind,doc,line,vendor,currency,sku,unit,qty,unit_cents,total_cents,refs,box\nINVOICE,INV-01,L1,V-01,AUD,A-001,EA,10,200,1999,PO-101/L1,1:20:125:500:147\n"
+    }
+  ]
+}

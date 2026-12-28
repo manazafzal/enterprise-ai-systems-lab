@@ -1,0 +1,62 @@
+{
+  "audit_reproduction": {
+    "decision": "REVIEW",
+    "reason": "No authorized complete snapshot",
+    "fields": {},
+    "citations": [],
+    "graph": [],
+    "retrieval": []
+  },
+  "delta": {
+    "decision": "PROPOSE REVIEW ONLY",
+    "changes": [
+      {
+        "field": "notice",
+        "old_value": "60 calendar days",
+        "new_value": "90 calendar days",
+        "old_evidence": {
+          "value": "60 calendar days",
+          "document": "partial-base",
+          "start": 79,
+          "end": 95,
+          "excerpt": "60 calendar days",
+          "source_text": "Fictional contract partial.\nDocument partial-base.\nrenewal: 2027-03-31\nnotice: 60 calendar days\nowner: Procurement\n",
+          "source_sha256": "13965f62fdfd0d5d65bdffce6e25ab1c016b2a7b4bcac44b5cbe42c243ca6d50",
+          "valid_from": "2026-01-01",
+          "valid_to": null,
+          "known_from": "2026-01-01",
+          "known_to": null
+        },
+        "new_evidence": {
+          "value": "90 calendar days",
+          "document": "partial-amend",
+          "start": 60,
+          "end": 76,
+          "excerpt": "90 calendar days",
+          "source_text": "Fictional contract partial.\nDocument partial-amend.\nnotice: 90 calendar days\n",
+          "source_sha256": "b44be0c44fd655e6cb897e9e660a9ba3273e1bd07b276ca8ba3a0a17f597bb5c",
+          "valid_from": "2026-06-01",
+          "valid_to": null,
+          "known_from": "2026-06-04",
+          "known_to": null
+        },
+        "value_changed": true
+      }
+    ],
+    "prior_task": {
+      "owner": "Procurement",
+      "deadline": "2027-01-30"
+    },
+    "proposed_task": {
+      "owner": "Procurement",
+      "deadline": "2026-12-31"
+    },
+    "deadline_changed": true,
+    "confirmers": [
+      "Legal / Procurement",
+      "Procurement"
+    ],
+    "rule": "Renewal minus literal calendar days; both owners acknowledge transfer when changed. No replacement task created."
+  },
+  "registry_digest": "e0a32fb613513db709e216488dc5e95d67e29ca2bc3e29817df5254bf20358d9"
+}

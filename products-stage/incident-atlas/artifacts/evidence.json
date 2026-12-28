@@ -1,0 +1,4491 @@
+{
+  "baseline": "highest error-span count; ties earliest span start then service name",
+  "baseline_spans": [
+    {
+      "end_tick": 10008,
+      "error_kind": null,
+      "operation": "invoice",
+      "parent_id": null,
+      "service": "gateway",
+      "span_id": "0000000000000001",
+      "start_tick": 10000,
+      "status": "OK",
+      "trace_id": "39e5b4830d4d9c14db7368a95b65d546"
+    },
+    {
+      "end_tick": 10003,
+      "error_kind": null,
+      "operation": "verify_scope",
+      "parent_id": "0000000000000001",
+      "service": "identity",
+      "span_id": "0000000000000002",
+      "start_tick": 10001,
+      "status": "OK",
+      "trace_id": "39e5b4830d4d9c14db7368a95b65d546"
+    },
+    {
+      "end_tick": 10007,
+      "error_kind": null,
+      "operation": "prepare_invoice",
+      "parent_id": "0000000000000001",
+      "service": "billing",
+      "span_id": "0000000000000003",
+      "start_tick": 10003,
+      "status": "OK",
+      "trace_id": "39e5b4830d4d9c14db7368a95b65d546"
+    },
+    {
+      "end_tick": 10006,
+      "error_kind": null,
+      "operation": "lookup_invoice",
+      "parent_id": "0000000000000003",
+      "service": "ledger-db",
+      "span_id": "0000000000000004",
+      "start_tick": 10004,
+      "status": "OK",
+      "trace_id": "39e5b4830d4d9c14db7368a95b65d546"
+    },
+    {
+      "end_tick": 10022,
+      "error_kind": null,
+      "operation": "order",
+      "parent_id": null,
+      "service": "gateway",
+      "span_id": "0000000000000005",
+      "start_tick": 10008,
+      "status": "OK",
+      "trace_id": "e443169117a184f91186b401133b20be"
+    },
+    {
+      "end_tick": 10011,
+      "error_kind": null,
+      "operation": "verify_scope",
+      "parent_id": "0000000000000005",
+      "service": "identity",
+      "span_id": "0000000000000006",
+      "start_tick": 10009,
+      "status": "OK",
+      "trace_id": "e443169117a184f91186b401133b20be"
+    },
+    {
+      "end_tick": 10019,
+      "error_kind": null,
+      "operation": "quote_and_reserve",
+      "parent_id": "0000000000000005",
+      "service": "orders",
+      "span_id": "0000000000000007",
+      "start_tick": 10011,
+      "status": "OK",
+      "trace_id": "e443169117a184f91186b401133b20be"
+    },
+    {
+      "end_tick": 10016,
+      "error_kind": null,
+      "operation": "calculate",
+      "parent_id": "0000000000000007",
+      "service": "pricing",
+      "span_id": "0000000000000008",
+      "start_tick": 10012,
+      "status": "OK",
+      "trace_id": "e443169117a184f91186b401133b20be"
+    },
+    {
+      "end_tick": 10015,
+      "error_kind": null,
+      "operation": "parse_price",
+      "parent_id": "0000000000000008",
+      "service": "catalog",
+      "span_id": "0000000000000009",
+      "start_tick": 10013,
+      "status": "OK",
+      "trace_id": "e443169117a184f91186b401133b20be"
+    },
+    {
+      "end_tick": 10018,
+      "error_kind": null,
+      "operation": "lookup_stock",
+      "parent_id": "0000000000000007",
+      "service": "inventory",
+      "span_id": "000000000000000a",
+      "start_tick": 10016,
+      "status": "OK",
+      "trace_id": "e443169117a184f91186b401133b20be"
+    },
+    {
+      "end_tick": 10021,
+      "error_kind": null,
+      "operation": "confirm_ack",
+      "parent_id": "0000000000000005",
+      "service": "dispatch",
+      "span_id": "000000000000000b",
+      "start_tick": 10019,
+      "status": "OK",
+      "trace_id": "e443169117a184f91186b401133b20be"
+    },
+    {
+      "end_tick": 10030,
+      "error_kind": null,
+      "operation": "invoice",
+      "parent_id": null,
+      "service": "gateway",
+      "span_id": "000000000000000c",
+      "start_tick": 10022,
+      "status": "OK",
+      "trace_id": "56acd2f85500d246e0851f77035f8b44"
+    },
+    {
+      "end_tick": 10025,
+      "error_kind": null,
+      "operation": "verify_scope",
+      "parent_id": "000000000000000c",
+      "service": "identity",
+      "span_id": "000000000000000d",
+      "start_tick": 10023,
+      "status": "OK",
+      "trace_id": "56acd2f85500d246e0851f77035f8b44"
+    },
+    {
+      "end_tick": 10029,
+      "error_kind": null,
+      "operation": "prepare_invoice",
+      "parent_id": "000000000000000c",
+      "service": "billing",
+      "span_id": "000000000000000e",
+      "start_tick": 10025,
+      "status": "OK",
+      "trace_id": "56acd2f85500d246e0851f77035f8b44"
+    },
+    {
+      "end_tick": 10028,
+      "error_kind": null,
+      "operation": "lookup_invoice",
+      "parent_id": "000000000000000e",
+      "service": "ledger-db",
+      "span_id": "000000000000000f",
+      "start_tick": 10026,
+      "status": "OK",
+      "trace_id": "56acd2f85500d246e0851f77035f8b44"
+    },
+    {
+      "end_tick": 10044,
+      "error_kind": null,
+      "operation": "order",
+      "parent_id": null,
+      "service": "gateway",
+      "span_id": "0000000000000010",
+      "start_tick": 10030,
+      "status": "OK",
+      "trace_id": "e162e30a5a4c1e44a7e04fca063c2960"
+    },
+    {
+      "end_tick": 10033,
+      "error_kind": null,
+      "operation": "verify_scope",
+      "parent_id": "0000000000000010",
+      "service": "identity",
+      "span_id": "0000000000000011",
+      "start_tick": 10031,
+      "status": "OK",
+      "trace_id": "e162e30a5a4c1e44a7e04fca063c2960"
+    },
+    {
+      "end_tick": 10041,
+      "error_kind": null,
+      "operation": "quote_and_reserve",
+      "parent_id": "0000000000000010",
+      "service": "orders",
+      "span_id": "0000000000000012",
+      "start_tick": 10033,
+      "status": "OK",
+      "trace_id": "e162e30a5a4c1e44a7e04fca063c2960"
+    },
+    {
+      "end_tick": 10038,
+      "error_kind": null,
+      "operation": "calculate",
+      "parent_id": "0000000000000012",
+      "service": "pricing",
+      "span_id": "0000000000000013",
+      "start_tick": 10034,
+      "status": "OK",
+      "trace_id": "e162e30a5a4c1e44a7e04fca063c2960"
+    },
+    {
+      "end_tick": 10037,
+      "error_kind": null,
+      "operation": "parse_price",
+      "parent_id": "0000000000000013",
+      "service": "catalog",
+      "span_id": "0000000000000014",
+      "start_tick": 10035,
+      "status": "OK",
+      "trace_id": "e162e30a5a4c1e44a7e04fca063c2960"
+    },
+    {
+      "end_tick": 10040,
+      "error_kind": null,
+      "operation": "lookup_stock",
+      "parent_id": "0000000000000012",
+      "service": "inventory",
+      "span_id": "0000000000000015",
+      "start_tick": 10038,
+      "status": "OK",
+      "trace_id": "e162e30a5a4c1e44a7e04fca063c2960"
+    },
+    {
+      "end_tick": 10043,
+      "error_kind": null,
+      "operation": "confirm_ack",
+      "parent_id": "0000000000000010",
+      "service": "dispatch",
+      "span_id": "0000000000000016",
+      "start_tick": 10041,
+      "status": "OK",
+      "trace_id": "e162e30a5a4c1e44a7e04fca063c2960"
+    }
+  ],
+  "cases": [
+    {
+      "id": "dev-db",
+      "injected_fault": "db_schema",
+      "mask": [],
+      "result": {
+        "baseline_top": "gateway",
+        "coverage_note": "Structural completeness only; absent unobserved spans cannot be proven complete without a trusted collection manifest.",
+        "edges": [
+          {
+            "callee": "ledger-db",
+            "caller": "billing",
+            "calls": 2,
+            "errors": 2,
+            "first_tick": 1004,
+            "last_tick": 1028
+          },
+          {
+            "callee": "billing",
+            "caller": "gateway",
+            "calls": 2,
+            "errors": 2,
+            "first_tick": 1003,
+            "last_tick": 1029
+          },
+          {
+            "callee": "dispatch",
+            "caller": "gateway",
+            "calls": 1,
+            "errors": 0,
+            "first_tick": 1019,
+            "last_tick": 1021
+          },
+          {
+            "callee": "identity",
+            "caller": "gateway",
+            "calls": 3,
+            "errors": 0,
+            "first_tick": 1001,
+            "last_tick": 1025
+          },
+          {
+            "callee": "orders",
+            "caller": "gateway",
+            "calls": 1,
+            "errors": 0,
+            "first_tick": 1011,
+            "last_tick": 1019
+          },
+          {
+            "callee": "inventory",
+            "caller": "orders",
+            "calls": 1,
+            "errors": 0,
+            "first_tick": 1016,
+            "last_tick": 1018
+          },
+          {
+            "callee": "pricing",
+            "caller": "orders",
+            "calls": 1,
+            "errors": 0,
+            "first_tick": 1012,
+            "last_tick": 1016
+          },
+          {
+            "callee": "catalog",
+            "caller": "pricing",
+            "calls": 1,
+            "errors": 0,
+            "first_tick": 1013,
+            "last_tick": 1015
+          }
+        ],
+        "hypotheses": [
+          {
+            "affected_traces": 2,
+            "first_local_tick": 1004,
+            "local_errors": 2,
+            "propagated_errors": 0,
+            "reference_local_errors": 0,
+            "score": 12,
+            "service": "ledger-db",
+            "witnesses": [
+              {
+                "error_kind": "OperationalError",
+                "span_id": "0000000000000004",
+                "tick": 1004,
+                "trace_id": "40510175845988f13f6162ed8526f0b0"
+              },
+              {
+                "error_kind": "OperationalError",
+                "span_id": "000000000000000f",
+                "tick": 1026,
+                "trace_id": "b281bc2c616cb3c3a097215fdc9397ae"
+              }
+            ]
+          },
+          {
+            "affected_traces": 0,
+            "first_local_tick": null,
+            "local_errors": 0,
+            "propagated_errors": 2,
+            "reference_local_errors": 0,
+            "score": -2,
+            "service": "billing",
+            "witnesses": []
+          },
+          {
+            "affected_traces": 0,
+            "first_local_tick": null,
+            "local_errors": 0,
+            "propagated_errors": 2,
+            "reference_local_errors": 0,
+            "score": -2,
+            "service": "gateway",
+            "witnesses": []
+          }
+        ],
+        "leaf_baseline_top": "ledger-db",
+        "missing_parents": [],
+        "nodes": [
+          {
+            "calls": 2,
+            "errors": 2,
+            "service": "billing"
+          },
+          {
+            "calls": 1,
+            "errors": 0,
+            "service": "catalog"
+          },
+          {
+            "calls": 1,
+            "errors": 0,
+            "service": "dispatch"
+          },
+          {
+            "calls": 3,
+            "errors": 2,
+            "service": "gateway"
+          },
+          {
+            "calls": 3,
+            "errors": 0,
+            "service": "identity"
+          },
+          {
+            "calls": 1,
+            "errors": 0,
+            "service": "inventory"
+          },
+          {
+            "calls": 2,
+            "errors": 2,
+            "service": "ledger-db"
+          },
+          {
+            "calls": 1,
+            "errors": 0,
+            "service": "orders"
+          },
+          {
+            "calls": 1,
+            "errors": 0,
+            "service": "pricing"
+          }
+        ],
+        "rootless_traces": [],
+        "selected": "ledger-db",
+        "span_count": 15,
+        "status": "HYPOTHESIS",
+        "timeline": [
+          {
+            "end_tick": 1008,
+            "local_error_services": [
+              "ledger-db"
+            ],
+            "route": "invoice",
+            "start_tick": 1000,
+            "status": "ERROR",
+            "trace_id": "40510175845988f13f6162ed8526f0b0"
+          },
+          {
+            "end_tick": 1022,
+            "local_error_services": [],
+            "route": "order",
+            "start_tick": 1008,
+            "status": "OK",
+            "trace_id": "fe675fe7aaee830b6fed09b64e034f84"
+          },
+          {
+            "end_tick": 1030,
+            "local_error_services": [
+              "ledger-db"
+            ],
+            "route": "invoice",
+            "start_tick": 1022,
+            "status": "ERROR",
+            "trace_id": "b281bc2c616cb3c3a097215fdc9397ae"
+          }
+        ],
+        "trace_count": 3,
+        "trace_digest": "4240cd6404a77caaf942cbca31b58fd983b5aaf25e314adba309882beee290cc",
+        "unresolved_dependency_errors": [],
+        "visibility_issues": []
+      },
+      "spans": [
+        {
+          "end_tick": 1008,
+          "error_kind": "dependency",
+          "operation": "invoice",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000001",
+          "start_tick": 1000,
+          "status": "ERROR",
+          "trace_id": "40510175845988f13f6162ed8526f0b0"
+        },
+        {
+          "end_tick": 1003,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "0000000000000001",
+          "service": "identity",
+          "span_id": "0000000000000002",
+          "start_tick": 1001,
+          "status": "OK",
+          "trace_id": "40510175845988f13f6162ed8526f0b0"
+        },
+        {
+          "end_tick": 1007,
+          "error_kind": "dependency",
+          "operation": "prepare_invoice",
+          "parent_id": "0000000000000001",
+          "service": "billing",
+          "span_id": "0000000000000003",
+          "start_tick": 1003,
+          "status": "ERROR",
+          "trace_id": "40510175845988f13f6162ed8526f0b0"
+        },
+        {
+          "end_tick": 1006,
+          "error_kind": "OperationalError",
+          "operation": "lookup_invoice",
+          "parent_id": "0000000000000003",
+          "service": "ledger-db",
+          "span_id": "0000000000000004",
+          "start_tick": 1004,
+          "status": "ERROR",
+          "trace_id": "40510175845988f13f6162ed8526f0b0"
+        },
+        {
+          "end_tick": 1022,
+          "error_kind": null,
+          "operation": "order",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000005",
+          "start_tick": 1008,
+          "status": "OK",
+          "trace_id": "fe675fe7aaee830b6fed09b64e034f84"
+        },
+        {
+          "end_tick": 1011,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "0000000000000005",
+          "service": "identity",
+          "span_id": "0000000000000006",
+          "start_tick": 1009,
+          "status": "OK",
+          "trace_id": "fe675fe7aaee830b6fed09b64e034f84"
+        },
+        {
+          "end_tick": 1019,
+          "error_kind": null,
+          "operation": "quote_and_reserve",
+          "parent_id": "0000000000000005",
+          "service": "orders",
+          "span_id": "0000000000000007",
+          "start_tick": 1011,
+          "status": "OK",
+          "trace_id": "fe675fe7aaee830b6fed09b64e034f84"
+        },
+        {
+          "end_tick": 1016,
+          "error_kind": null,
+          "operation": "calculate",
+          "parent_id": "0000000000000007",
+          "service": "pricing",
+          "span_id": "0000000000000008",
+          "start_tick": 1012,
+          "status": "OK",
+          "trace_id": "fe675fe7aaee830b6fed09b64e034f84"
+        },
+        {
+          "end_tick": 1015,
+          "error_kind": null,
+          "operation": "parse_price",
+          "parent_id": "0000000000000008",
+          "service": "catalog",
+          "span_id": "0000000000000009",
+          "start_tick": 1013,
+          "status": "OK",
+          "trace_id": "fe675fe7aaee830b6fed09b64e034f84"
+        },
+        {
+          "end_tick": 1018,
+          "error_kind": null,
+          "operation": "lookup_stock",
+          "parent_id": "0000000000000007",
+          "service": "inventory",
+          "span_id": "000000000000000a",
+          "start_tick": 1016,
+          "status": "OK",
+          "trace_id": "fe675fe7aaee830b6fed09b64e034f84"
+        },
+        {
+          "end_tick": 1021,
+          "error_kind": null,
+          "operation": "confirm_ack",
+          "parent_id": "0000000000000005",
+          "service": "dispatch",
+          "span_id": "000000000000000b",
+          "start_tick": 1019,
+          "status": "OK",
+          "trace_id": "fe675fe7aaee830b6fed09b64e034f84"
+        },
+        {
+          "end_tick": 1030,
+          "error_kind": "dependency",
+          "operation": "invoice",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "000000000000000c",
+          "start_tick": 1022,
+          "status": "ERROR",
+          "trace_id": "b281bc2c616cb3c3a097215fdc9397ae"
+        },
+        {
+          "end_tick": 1025,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "000000000000000c",
+          "service": "identity",
+          "span_id": "000000000000000d",
+          "start_tick": 1023,
+          "status": "OK",
+          "trace_id": "b281bc2c616cb3c3a097215fdc9397ae"
+        },
+        {
+          "end_tick": 1029,
+          "error_kind": "dependency",
+          "operation": "prepare_invoice",
+          "parent_id": "000000000000000c",
+          "service": "billing",
+          "span_id": "000000000000000e",
+          "start_tick": 1025,
+          "status": "ERROR",
+          "trace_id": "b281bc2c616cb3c3a097215fdc9397ae"
+        },
+        {
+          "end_tick": 1028,
+          "error_kind": "OperationalError",
+          "operation": "lookup_invoice",
+          "parent_id": "000000000000000e",
+          "service": "ledger-db",
+          "span_id": "000000000000000f",
+          "start_tick": 1026,
+          "status": "ERROR",
+          "trace_id": "b281bc2c616cb3c3a097215fdc9397ae"
+        }
+      ],
+      "split": "development",
+      "truth": "ledger-db"
+    },
+    {
+      "id": "dev-auth",
+      "injected_fault": "auth_scope",
+      "mask": [],
+      "result": {
+        "baseline_top": "gateway",
+        "coverage_note": "Structural completeness only; absent unobserved spans cannot be proven complete without a trusted collection manifest.",
+        "edges": [
+          {
+            "callee": "identity",
+            "caller": "gateway",
+            "calls": 2,
+            "errors": 2,
+            "first_tick": 2001,
+            "last_tick": 2007
+          }
+        ],
+        "hypotheses": [
+          {
+            "affected_traces": 2,
+            "first_local_tick": 2001,
+            "local_errors": 2,
+            "propagated_errors": 0,
+            "reference_local_errors": 0,
+            "score": 12,
+            "service": "identity",
+            "witnesses": [
+              {
+                "error_kind": "PermissionError",
+                "span_id": "0000000000000002",
+                "tick": 2001,
+                "trace_id": "81a83544cf93c245178cbc1620030f11"
+              },
+              {
+                "error_kind": "PermissionError",
+                "span_id": "0000000000000004",
+                "tick": 2005,
+                "trace_id": "85d6385b945c0d602103db39b0b654b2"
+              }
+            ]
+          },
+          {
+            "affected_traces": 0,
+            "first_local_tick": null,
+            "local_errors": 0,
+            "propagated_errors": 2,
+            "reference_local_errors": 0,
+            "score": -2,
+            "service": "gateway",
+            "witnesses": []
+          }
+        ],
+        "leaf_baseline_top": "identity",
+        "missing_parents": [],
+        "nodes": [
+          {
+            "calls": 2,
+            "errors": 2,
+            "service": "gateway"
+          },
+          {
+            "calls": 2,
+            "errors": 2,
+            "service": "identity"
+          }
+        ],
+        "rootless_traces": [],
+        "selected": "identity",
+        "span_count": 4,
+        "status": "HYPOTHESIS",
+        "timeline": [
+          {
+            "end_tick": 2004,
+            "local_error_services": [
+              "identity"
+            ],
+            "route": "invoice",
+            "start_tick": 2000,
+            "status": "ERROR",
+            "trace_id": "81a83544cf93c245178cbc1620030f11"
+          },
+          {
+            "end_tick": 2008,
+            "local_error_services": [
+              "identity"
+            ],
+            "route": "order",
+            "start_tick": 2004,
+            "status": "ERROR",
+            "trace_id": "85d6385b945c0d602103db39b0b654b2"
+          }
+        ],
+        "trace_count": 2,
+        "trace_digest": "1a706fc0747006d0f95f3989d3496c39dfda601d0fd362d41c0ae6a3c98c688c",
+        "unresolved_dependency_errors": [],
+        "visibility_issues": []
+      },
+      "spans": [
+        {
+          "end_tick": 2004,
+          "error_kind": "dependency",
+          "operation": "invoice",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000001",
+          "start_tick": 2000,
+          "status": "ERROR",
+          "trace_id": "81a83544cf93c245178cbc1620030f11"
+        },
+        {
+          "end_tick": 2003,
+          "error_kind": "PermissionError",
+          "operation": "verify_scope",
+          "parent_id": "0000000000000001",
+          "service": "identity",
+          "span_id": "0000000000000002",
+          "start_tick": 2001,
+          "status": "ERROR",
+          "trace_id": "81a83544cf93c245178cbc1620030f11"
+        },
+        {
+          "end_tick": 2008,
+          "error_kind": "dependency",
+          "operation": "order",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000003",
+          "start_tick": 2004,
+          "status": "ERROR",
+          "trace_id": "85d6385b945c0d602103db39b0b654b2"
+        },
+        {
+          "end_tick": 2007,
+          "error_kind": "PermissionError",
+          "operation": "verify_scope",
+          "parent_id": "0000000000000003",
+          "service": "identity",
+          "span_id": "0000000000000004",
+          "start_tick": 2005,
+          "status": "ERROR",
+          "trace_id": "85d6385b945c0d602103db39b0b654b2"
+        }
+      ],
+      "split": "development",
+      "truth": "identity"
+    },
+    {
+      "id": "dev-catalog",
+      "injected_fault": "catalog_parse",
+      "mask": [],
+      "result": {
+        "baseline_top": "gateway",
+        "coverage_note": "Structural completeness only; absent unobserved spans cannot be proven complete without a trusted collection manifest.",
+        "edges": [
+          {
+            "callee": "ledger-db",
+            "caller": "billing",
+            "calls": 1,
+            "errors": 0,
+            "first_tick": 3014,
+            "last_tick": 3016
+          },
+          {
+            "callee": "billing",
+            "caller": "gateway",
+            "calls": 1,
+            "errors": 0,
+            "first_tick": 3013,
+            "last_tick": 3017
+          },
+          {
+            "callee": "identity",
+            "caller": "gateway",
+            "calls": 3,
+            "errors": 0,
+            "first_tick": 3001,
+            "last_tick": 3021
+          },
+          {
+            "callee": "orders",
+            "caller": "gateway",
+            "calls": 2,
+            "errors": 2,
+            "first_tick": 3003,
+            "last_tick": 3027
+          },
+          {
+            "callee": "pricing",
+            "caller": "orders",
+            "calls": 2,
+            "errors": 2,
+            "first_tick": 3004,
+            "last_tick": 3026
+          },
+          {
+            "callee": "catalog",
+            "caller": "pricing",
+            "calls": 2,
+            "errors": 2,
+            "first_tick": 3005,
+            "last_tick": 3025
+          }
+        ],
+        "hypotheses": [
+          {
+            "affected_traces": 2,
+            "first_local_tick": 3005,
+            "local_errors": 2,
+            "propagated_errors": 0,
+            "reference_local_errors": 0,
+            "score": 12,
+            "service": "catalog",
+            "witnesses": [
+              {
+                "error_kind": "ValueError",
+                "span_id": "0000000000000005",
+                "tick": 3005,
+                "trace_id": "a176eeb31e601c3877c87c2843a2f584"
+              },
+              {
+                "error_kind": "ValueError",
+                "span_id": "000000000000000e",
+                "tick": 3023,
+                "trace_id": "3ba982075eba89702c1637b9ce03d8a3"
+              }
+            ]
+          },
+          {
+            "affected_traces": 0,
+            "first_local_tick": null,
+            "local_errors": 0,
+            "propagated_errors": 2,
+            "reference_local_errors": 0,
+            "score": -2,
+            "service": "gateway",
+            "witnesses": []
+          },
+          {
+            "affected_traces": 0,
+            "first_local_tick": null,
+            "local_errors": 0,
+            "propagated_errors": 2,
+            "reference_local_errors": 0,
+            "score": -2,
+            "service": "orders",
+            "witnesses": []
+          },
+          {
+            "affected_traces": 0,
+            "first_local_tick": null,
+            "local_errors": 0,
+            "propagated_errors": 2,
+            "reference_local_errors": 0,
+            "score": -2,
+            "service": "pricing",
+            "witnesses": []
+          }
+        ],
+        "leaf_baseline_top": "catalog",
+        "missing_parents": [],
+        "nodes": [
+          {
+            "calls": 1,
+            "errors": 0,
+            "service": "billing"
+          },
+          {
+            "calls": 2,
+            "errors": 2,
+            "service": "catalog"
+          },
+          {
+            "calls": 3,
+            "errors": 2,
+            "service": "gateway"
+          },
+          {
+            "calls": 3,
+            "errors": 0,
+            "service": "identity"
+          },
+          {
+            "calls": 1,
+            "errors": 0,
+            "service": "ledger-db"
+          },
+          {
+            "calls": 2,
+            "errors": 2,
+            "service": "orders"
+          },
+          {
+            "calls": 2,
+            "errors": 2,
+            "service": "pricing"
+          }
+        ],
+        "rootless_traces": [],
+        "selected": "catalog",
+        "span_count": 14,
+        "status": "HYPOTHESIS",
+        "timeline": [
+          {
+            "end_tick": 3010,
+            "local_error_services": [
+              "catalog"
+            ],
+            "route": "order",
+            "start_tick": 3000,
+            "status": "ERROR",
+            "trace_id": "a176eeb31e601c3877c87c2843a2f584"
+          },
+          {
+            "end_tick": 3018,
+            "local_error_services": [],
+            "route": "invoice",
+            "start_tick": 3010,
+            "status": "OK",
+            "trace_id": "a20c25627ed7bbb6d2b999c589b698e6"
+          },
+          {
+            "end_tick": 3028,
+            "local_error_services": [
+              "catalog"
+            ],
+            "route": "order",
+            "start_tick": 3018,
+            "status": "ERROR",
+            "trace_id": "3ba982075eba89702c1637b9ce03d8a3"
+          }
+        ],
+        "trace_count": 3,
+        "trace_digest": "dcd2d3eaac5f989b3f02c2eb0e8ba09a2aaafd793e50153f35b5d39f0a0409a7",
+        "unresolved_dependency_errors": [],
+        "visibility_issues": []
+      },
+      "spans": [
+        {
+          "end_tick": 3010,
+          "error_kind": "dependency",
+          "operation": "order",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000001",
+          "start_tick": 3000,
+          "status": "ERROR",
+          "trace_id": "a176eeb31e601c3877c87c2843a2f584"
+        },
+        {
+          "end_tick": 3003,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "0000000000000001",
+          "service": "identity",
+          "span_id": "0000000000000002",
+          "start_tick": 3001,
+          "status": "OK",
+          "trace_id": "a176eeb31e601c3877c87c2843a2f584"
+        },
+        {
+          "end_tick": 3009,
+          "error_kind": "dependency",
+          "operation": "quote_and_reserve",
+          "parent_id": "0000000000000001",
+          "service": "orders",
+          "span_id": "0000000000000003",
+          "start_tick": 3003,
+          "status": "ERROR",
+          "trace_id": "a176eeb31e601c3877c87c2843a2f584"
+        },
+        {
+          "end_tick": 3008,
+          "error_kind": "dependency",
+          "operation": "calculate",
+          "parent_id": "0000000000000003",
+          "service": "pricing",
+          "span_id": "0000000000000004",
+          "start_tick": 3004,
+          "status": "ERROR",
+          "trace_id": "a176eeb31e601c3877c87c2843a2f584"
+        },
+        {
+          "end_tick": 3007,
+          "error_kind": "ValueError",
+          "operation": "parse_price",
+          "parent_id": "0000000000000004",
+          "service": "catalog",
+          "span_id": "0000000000000005",
+          "start_tick": 3005,
+          "status": "ERROR",
+          "trace_id": "a176eeb31e601c3877c87c2843a2f584"
+        },
+        {
+          "end_tick": 3018,
+          "error_kind": null,
+          "operation": "invoice",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000006",
+          "start_tick": 3010,
+          "status": "OK",
+          "trace_id": "a20c25627ed7bbb6d2b999c589b698e6"
+        },
+        {
+          "end_tick": 3013,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "0000000000000006",
+          "service": "identity",
+          "span_id": "0000000000000007",
+          "start_tick": 3011,
+          "status": "OK",
+          "trace_id": "a20c25627ed7bbb6d2b999c589b698e6"
+        },
+        {
+          "end_tick": 3017,
+          "error_kind": null,
+          "operation": "prepare_invoice",
+          "parent_id": "0000000000000006",
+          "service": "billing",
+          "span_id": "0000000000000008",
+          "start_tick": 3013,
+          "status": "OK",
+          "trace_id": "a20c25627ed7bbb6d2b999c589b698e6"
+        },
+        {
+          "end_tick": 3016,
+          "error_kind": null,
+          "operation": "lookup_invoice",
+          "parent_id": "0000000000000008",
+          "service": "ledger-db",
+          "span_id": "0000000000000009",
+          "start_tick": 3014,
+          "status": "OK",
+          "trace_id": "a20c25627ed7bbb6d2b999c589b698e6"
+        },
+        {
+          "end_tick": 3028,
+          "error_kind": "dependency",
+          "operation": "order",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "000000000000000a",
+          "start_tick": 3018,
+          "status": "ERROR",
+          "trace_id": "3ba982075eba89702c1637b9ce03d8a3"
+        },
+        {
+          "end_tick": 3021,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "000000000000000a",
+          "service": "identity",
+          "span_id": "000000000000000b",
+          "start_tick": 3019,
+          "status": "OK",
+          "trace_id": "3ba982075eba89702c1637b9ce03d8a3"
+        },
+        {
+          "end_tick": 3027,
+          "error_kind": "dependency",
+          "operation": "quote_and_reserve",
+          "parent_id": "000000000000000a",
+          "service": "orders",
+          "span_id": "000000000000000c",
+          "start_tick": 3021,
+          "status": "ERROR",
+          "trace_id": "3ba982075eba89702c1637b9ce03d8a3"
+        },
+        {
+          "end_tick": 3026,
+          "error_kind": "dependency",
+          "operation": "calculate",
+          "parent_id": "000000000000000c",
+          "service": "pricing",
+          "span_id": "000000000000000d",
+          "start_tick": 3022,
+          "status": "ERROR",
+          "trace_id": "3ba982075eba89702c1637b9ce03d8a3"
+        },
+        {
+          "end_tick": 3025,
+          "error_kind": "ValueError",
+          "operation": "parse_price",
+          "parent_id": "000000000000000d",
+          "service": "catalog",
+          "span_id": "000000000000000e",
+          "start_tick": 3023,
+          "status": "ERROR",
+          "trace_id": "3ba982075eba89702c1637b9ce03d8a3"
+        }
+      ],
+      "split": "development",
+      "truth": "catalog"
+    },
+    {
+      "id": "holdout-db",
+      "injected_fault": "db_schema",
+      "mask": [],
+      "result": {
+        "baseline_top": "gateway",
+        "coverage_note": "Structural completeness only; absent unobserved spans cannot be proven complete without a trusted collection manifest.",
+        "edges": [
+          {
+            "callee": "ledger-db",
+            "caller": "billing",
+            "calls": 3,
+            "errors": 3,
+            "first_tick": 4018,
+            "last_tick": 4050
+          },
+          {
+            "callee": "billing",
+            "caller": "gateway",
+            "calls": 3,
+            "errors": 3,
+            "first_tick": 4017,
+            "last_tick": 4051
+          },
+          {
+            "callee": "dispatch",
+            "caller": "gateway",
+            "calls": 2,
+            "errors": 0,
+            "first_tick": 4011,
+            "last_tick": 4043
+          },
+          {
+            "callee": "identity",
+            "caller": "gateway",
+            "calls": 5,
+            "errors": 0,
+            "first_tick": 4001,
+            "last_tick": 4047
+          },
+          {
+            "callee": "orders",
+            "caller": "gateway",
+            "calls": 2,
+            "errors": 0,
+            "first_tick": 4003,
+            "last_tick": 4041
+          },
+          {
+            "callee": "inventory",
+            "caller": "orders",
+            "calls": 2,
+            "errors": 0,
+            "first_tick": 4008,
+            "last_tick": 4040
+          },
+          {
+            "callee": "pricing",
+            "caller": "orders",
+            "calls": 2,
+            "errors": 0,
+            "first_tick": 4004,
+            "last_tick": 4038
+          },
+          {
+            "callee": "catalog",
+            "caller": "pricing",
+            "calls": 2,
+            "errors": 0,
+            "first_tick": 4005,
+            "last_tick": 4037
+          }
+        ],
+        "hypotheses": [
+          {
+            "affected_traces": 3,
+            "first_local_tick": 4018,
+            "local_errors": 3,
+            "propagated_errors": 0,
+            "reference_local_errors": 0,
+            "score": 18,
+            "service": "ledger-db",
+            "witnesses": [
+              {
+                "error_kind": "OperationalError",
+                "span_id": "000000000000000b",
+                "tick": 4018,
+                "trace_id": "b0efc797ea75795a4fc4d408463c70b8"
+              },
+              {
+                "error_kind": "OperationalError",
+                "span_id": "000000000000000f",
+                "tick": 4026,
+                "trace_id": "c2b6e1f87f1fb289ff787dc16e5a3a06"
+              },
+              {
+                "error_kind": "OperationalError",
+                "span_id": "000000000000001a",
+                "tick": 4048,
+                "trace_id": "d49030599e25e8522a2eac92f91f6e7b"
+              }
+            ]
+          },
+          {
+            "affected_traces": 0,
+            "first_local_tick": null,
+            "local_errors": 0,
+            "propagated_errors": 3,
+            "reference_local_errors": 0,
+            "score": -3,
+            "service": "billing",
+            "witnesses": []
+          },
+          {
+            "affected_traces": 0,
+            "first_local_tick": null,
+            "local_errors": 0,
+            "propagated_errors": 3,
+            "reference_local_errors": 0,
+            "score": -3,
+            "service": "gateway",
+            "witnesses": []
+          }
+        ],
+        "leaf_baseline_top": "ledger-db",
+        "missing_parents": [],
+        "nodes": [
+          {
+            "calls": 3,
+            "errors": 3,
+            "service": "billing"
+          },
+          {
+            "calls": 2,
+            "errors": 0,
+            "service": "catalog"
+          },
+          {
+            "calls": 2,
+            "errors": 0,
+            "service": "dispatch"
+          },
+          {
+            "calls": 5,
+            "errors": 3,
+            "service": "gateway"
+          },
+          {
+            "calls": 5,
+            "errors": 0,
+            "service": "identity"
+          },
+          {
+            "calls": 2,
+            "errors": 0,
+            "service": "inventory"
+          },
+          {
+            "calls": 3,
+            "errors": 3,
+            "service": "ledger-db"
+          },
+          {
+            "calls": 2,
+            "errors": 0,
+            "service": "orders"
+          },
+          {
+            "calls": 2,
+            "errors": 0,
+            "service": "pricing"
+          }
+        ],
+        "rootless_traces": [],
+        "selected": "ledger-db",
+        "span_count": 26,
+        "status": "HYPOTHESIS",
+        "timeline": [
+          {
+            "end_tick": 4014,
+            "local_error_services": [],
+            "route": "order",
+            "start_tick": 4000,
+            "status": "OK",
+            "trace_id": "b090147020e033534635010c4f7eb6fc"
+          },
+          {
+            "end_tick": 4022,
+            "local_error_services": [
+              "ledger-db"
+            ],
+            "route": "invoice",
+            "start_tick": 4014,
+            "status": "ERROR",
+            "trace_id": "b0efc797ea75795a4fc4d408463c70b8"
+          },
+          {
+            "end_tick": 4030,
+            "local_error_services": [
+              "ledger-db"
+            ],
+            "route": "invoice",
+            "start_tick": 4022,
+            "status": "ERROR",
+            "trace_id": "c2b6e1f87f1fb289ff787dc16e5a3a06"
+          },
+          {
+            "end_tick": 4044,
+            "local_error_services": [],
+            "route": "order",
+            "start_tick": 4030,
+            "status": "OK",
+            "trace_id": "43871a4ea259ce408e919860279fa4f7"
+          },
+          {
+            "end_tick": 4052,
+            "local_error_services": [
+              "ledger-db"
+            ],
+            "route": "invoice",
+            "start_tick": 4044,
+            "status": "ERROR",
+            "trace_id": "d49030599e25e8522a2eac92f91f6e7b"
+          }
+        ],
+        "trace_count": 5,
+        "trace_digest": "3fca3f711be4b97165a71efa076d575b9add4a9a2332c7a95e7c933360532e4d",
+        "unresolved_dependency_errors": [],
+        "visibility_issues": []
+      },
+      "spans": [
+        {
+          "end_tick": 4014,
+          "error_kind": null,
+          "operation": "order",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000001",
+          "start_tick": 4000,
+          "status": "OK",
+          "trace_id": "b090147020e033534635010c4f7eb6fc"
+        },
+        {
+          "end_tick": 4003,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "0000000000000001",
+          "service": "identity",
+          "span_id": "0000000000000002",
+          "start_tick": 4001,
+          "status": "OK",
+          "trace_id": "b090147020e033534635010c4f7eb6fc"
+        },
+        {
+          "end_tick": 4011,
+          "error_kind": null,
+          "operation": "quote_and_reserve",
+          "parent_id": "0000000000000001",
+          "service": "orders",
+          "span_id": "0000000000000003",
+          "start_tick": 4003,
+          "status": "OK",
+          "trace_id": "b090147020e033534635010c4f7eb6fc"
+        },
+        {
+          "end_tick": 4008,
+          "error_kind": null,
+          "operation": "calculate",
+          "parent_id": "0000000000000003",
+          "service": "pricing",
+          "span_id": "0000000000000004",
+          "start_tick": 4004,
+          "status": "OK",
+          "trace_id": "b090147020e033534635010c4f7eb6fc"
+        },
+        {
+          "end_tick": 4007,
+          "error_kind": null,
+          "operation": "parse_price",
+          "parent_id": "0000000000000004",
+          "service": "catalog",
+          "span_id": "0000000000000005",
+          "start_tick": 4005,
+          "status": "OK",
+          "trace_id": "b090147020e033534635010c4f7eb6fc"
+        },
+        {
+          "end_tick": 4010,
+          "error_kind": null,
+          "operation": "lookup_stock",
+          "parent_id": "0000000000000003",
+          "service": "inventory",
+          "span_id": "0000000000000006",
+          "start_tick": 4008,
+          "status": "OK",
+          "trace_id": "b090147020e033534635010c4f7eb6fc"
+        },
+        {
+          "end_tick": 4013,
+          "error_kind": null,
+          "operation": "confirm_ack",
+          "parent_id": "0000000000000001",
+          "service": "dispatch",
+          "span_id": "0000000000000007",
+          "start_tick": 4011,
+          "status": "OK",
+          "trace_id": "b090147020e033534635010c4f7eb6fc"
+        },
+        {
+          "end_tick": 4022,
+          "error_kind": "dependency",
+          "operation": "invoice",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000008",
+          "start_tick": 4014,
+          "status": "ERROR",
+          "trace_id": "b0efc797ea75795a4fc4d408463c70b8"
+        },
+        {
+          "end_tick": 4017,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "0000000000000008",
+          "service": "identity",
+          "span_id": "0000000000000009",
+          "start_tick": 4015,
+          "status": "OK",
+          "trace_id": "b0efc797ea75795a4fc4d408463c70b8"
+        },
+        {
+          "end_tick": 4021,
+          "error_kind": "dependency",
+          "operation": "prepare_invoice",
+          "parent_id": "0000000000000008",
+          "service": "billing",
+          "span_id": "000000000000000a",
+          "start_tick": 4017,
+          "status": "ERROR",
+          "trace_id": "b0efc797ea75795a4fc4d408463c70b8"
+        },
+        {
+          "end_tick": 4020,
+          "error_kind": "OperationalError",
+          "operation": "lookup_invoice",
+          "parent_id": "000000000000000a",
+          "service": "ledger-db",
+          "span_id": "000000000000000b",
+          "start_tick": 4018,
+          "status": "ERROR",
+          "trace_id": "b0efc797ea75795a4fc4d408463c70b8"
+        },
+        {
+          "end_tick": 4030,
+          "error_kind": "dependency",
+          "operation": "invoice",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "000000000000000c",
+          "start_tick": 4022,
+          "status": "ERROR",
+          "trace_id": "c2b6e1f87f1fb289ff787dc16e5a3a06"
+        },
+        {
+          "end_tick": 4025,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "000000000000000c",
+          "service": "identity",
+          "span_id": "000000000000000d",
+          "start_tick": 4023,
+          "status": "OK",
+          "trace_id": "c2b6e1f87f1fb289ff787dc16e5a3a06"
+        },
+        {
+          "end_tick": 4029,
+          "error_kind": "dependency",
+          "operation": "prepare_invoice",
+          "parent_id": "000000000000000c",
+          "service": "billing",
+          "span_id": "000000000000000e",
+          "start_tick": 4025,
+          "status": "ERROR",
+          "trace_id": "c2b6e1f87f1fb289ff787dc16e5a3a06"
+        },
+        {
+          "end_tick": 4028,
+          "error_kind": "OperationalError",
+          "operation": "lookup_invoice",
+          "parent_id": "000000000000000e",
+          "service": "ledger-db",
+          "span_id": "000000000000000f",
+          "start_tick": 4026,
+          "status": "ERROR",
+          "trace_id": "c2b6e1f87f1fb289ff787dc16e5a3a06"
+        },
+        {
+          "end_tick": 4044,
+          "error_kind": null,
+          "operation": "order",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000010",
+          "start_tick": 4030,
+          "status": "OK",
+          "trace_id": "43871a4ea259ce408e919860279fa4f7"
+        },
+        {
+          "end_tick": 4033,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "0000000000000010",
+          "service": "identity",
+          "span_id": "0000000000000011",
+          "start_tick": 4031,
+          "status": "OK",
+          "trace_id": "43871a4ea259ce408e919860279fa4f7"
+        },
+        {
+          "end_tick": 4041,
+          "error_kind": null,
+          "operation": "quote_and_reserve",
+          "parent_id": "0000000000000010",
+          "service": "orders",
+          "span_id": "0000000000000012",
+          "start_tick": 4033,
+          "status": "OK",
+          "trace_id": "43871a4ea259ce408e919860279fa4f7"
+        },
+        {
+          "end_tick": 4038,
+          "error_kind": null,
+          "operation": "calculate",
+          "parent_id": "0000000000000012",
+          "service": "pricing",
+          "span_id": "0000000000000013",
+          "start_tick": 4034,
+          "status": "OK",
+          "trace_id": "43871a4ea259ce408e919860279fa4f7"
+        },
+        {
+          "end_tick": 4037,
+          "error_kind": null,
+          "operation": "parse_price",
+          "parent_id": "0000000000000013",
+          "service": "catalog",
+          "span_id": "0000000000000014",
+          "start_tick": 4035,
+          "status": "OK",
+          "trace_id": "43871a4ea259ce408e919860279fa4f7"
+        },
+        {
+          "end_tick": 4040,
+          "error_kind": null,
+          "operation": "lookup_stock",
+          "parent_id": "0000000000000012",
+          "service": "inventory",
+          "span_id": "0000000000000015",
+          "start_tick": 4038,
+          "status": "OK",
+          "trace_id": "43871a4ea259ce408e919860279fa4f7"
+        },
+        {
+          "end_tick": 4043,
+          "error_kind": null,
+          "operation": "confirm_ack",
+          "parent_id": "0000000000000010",
+          "service": "dispatch",
+          "span_id": "0000000000000016",
+          "start_tick": 4041,
+          "status": "OK",
+          "trace_id": "43871a4ea259ce408e919860279fa4f7"
+        },
+        {
+          "end_tick": 4052,
+          "error_kind": "dependency",
+          "operation": "invoice",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000017",
+          "start_tick": 4044,
+          "status": "ERROR",
+          "trace_id": "d49030599e25e8522a2eac92f91f6e7b"
+        },
+        {
+          "end_tick": 4047,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "0000000000000017",
+          "service": "identity",
+          "span_id": "0000000000000018",
+          "start_tick": 4045,
+          "status": "OK",
+          "trace_id": "d49030599e25e8522a2eac92f91f6e7b"
+        },
+        {
+          "end_tick": 4051,
+          "error_kind": "dependency",
+          "operation": "prepare_invoice",
+          "parent_id": "0000000000000017",
+          "service": "billing",
+          "span_id": "0000000000000019",
+          "start_tick": 4047,
+          "status": "ERROR",
+          "trace_id": "d49030599e25e8522a2eac92f91f6e7b"
+        },
+        {
+          "end_tick": 4050,
+          "error_kind": "OperationalError",
+          "operation": "lookup_invoice",
+          "parent_id": "0000000000000019",
+          "service": "ledger-db",
+          "span_id": "000000000000001a",
+          "start_tick": 4048,
+          "status": "ERROR",
+          "trace_id": "d49030599e25e8522a2eac92f91f6e7b"
+        }
+      ],
+      "split": "holdout",
+      "truth": "ledger-db"
+    },
+    {
+      "id": "holdout-auth",
+      "injected_fault": "auth_scope",
+      "mask": [],
+      "result": {
+        "baseline_top": "gateway",
+        "coverage_note": "Structural completeness only; absent unobserved spans cannot be proven complete without a trusted collection manifest.",
+        "edges": [
+          {
+            "callee": "identity",
+            "caller": "gateway",
+            "calls": 4,
+            "errors": 4,
+            "first_tick": 5001,
+            "last_tick": 5015
+          }
+        ],
+        "hypotheses": [
+          {
+            "affected_traces": 4,
+            "first_local_tick": 5001,
+            "local_errors": 4,
+            "propagated_errors": 0,
+            "reference_local_errors": 0,
+            "score": 24,
+            "service": "identity",
+            "witnesses": [
+              {
+                "error_kind": "PermissionError",
+                "span_id": "0000000000000002",
+                "tick": 5001,
+                "trace_id": "0f8eb4b72b6e0c9e88b388eb967b49e0"
+              },
+              {
+                "error_kind": "PermissionError",
+                "span_id": "0000000000000004",
+                "tick": 5005,
+                "trace_id": "adb019dcde61d092941e0fec4e89b405"
+              },
+              {
+                "error_kind": "PermissionError",
+                "span_id": "0000000000000006",
+                "tick": 5009,
+                "trace_id": "0a5c81430ef4b9a449c4b94b8df61699"
+              },
+              {
+                "error_kind": "PermissionError",
+                "span_id": "0000000000000008",
+                "tick": 5013,
+                "trace_id": "5ca452a03e3d5c2d4ecfc44a5d2cdec6"
+              }
+            ]
+          },
+          {
+            "affected_traces": 0,
+            "first_local_tick": null,
+            "local_errors": 0,
+            "propagated_errors": 4,
+            "reference_local_errors": 0,
+            "score": -4,
+            "service": "gateway",
+            "witnesses": []
+          }
+        ],
+        "leaf_baseline_top": "identity",
+        "missing_parents": [],
+        "nodes": [
+          {
+            "calls": 4,
+            "errors": 4,
+            "service": "gateway"
+          },
+          {
+            "calls": 4,
+            "errors": 4,
+            "service": "identity"
+          }
+        ],
+        "rootless_traces": [],
+        "selected": "identity",
+        "span_count": 8,
+        "status": "HYPOTHESIS",
+        "timeline": [
+          {
+            "end_tick": 5004,
+            "local_error_services": [
+              "identity"
+            ],
+            "route": "order",
+            "start_tick": 5000,
+            "status": "ERROR",
+            "trace_id": "0f8eb4b72b6e0c9e88b388eb967b49e0"
+          },
+          {
+            "end_tick": 5008,
+            "local_error_services": [
+              "identity"
+            ],
+            "route": "order",
+            "start_tick": 5004,
+            "status": "ERROR",
+            "trace_id": "adb019dcde61d092941e0fec4e89b405"
+          },
+          {
+            "end_tick": 5012,
+            "local_error_services": [
+              "identity"
+            ],
+            "route": "invoice",
+            "start_tick": 5008,
+            "status": "ERROR",
+            "trace_id": "0a5c81430ef4b9a449c4b94b8df61699"
+          },
+          {
+            "end_tick": 5016,
+            "local_error_services": [
+              "identity"
+            ],
+            "route": "order",
+            "start_tick": 5012,
+            "status": "ERROR",
+            "trace_id": "5ca452a03e3d5c2d4ecfc44a5d2cdec6"
+          }
+        ],
+        "trace_count": 4,
+        "trace_digest": "00dc4aa408678e5fb00d8e95ad7af47f3599d0e54d400c189f053b34620c6a46",
+        "unresolved_dependency_errors": [],
+        "visibility_issues": []
+      },
+      "spans": [
+        {
+          "end_tick": 5004,
+          "error_kind": "dependency",
+          "operation": "order",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000001",
+          "start_tick": 5000,
+          "status": "ERROR",
+          "trace_id": "0f8eb4b72b6e0c9e88b388eb967b49e0"
+        },
+        {
+          "end_tick": 5003,
+          "error_kind": "PermissionError",
+          "operation": "verify_scope",
+          "parent_id": "0000000000000001",
+          "service": "identity",
+          "span_id": "0000000000000002",
+          "start_tick": 5001,
+          "status": "ERROR",
+          "trace_id": "0f8eb4b72b6e0c9e88b388eb967b49e0"
+        },
+        {
+          "end_tick": 5008,
+          "error_kind": "dependency",
+          "operation": "order",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000003",
+          "start_tick": 5004,
+          "status": "ERROR",
+          "trace_id": "adb019dcde61d092941e0fec4e89b405"
+        },
+        {
+          "end_tick": 5007,
+          "error_kind": "PermissionError",
+          "operation": "verify_scope",
+          "parent_id": "0000000000000003",
+          "service": "identity",
+          "span_id": "0000000000000004",
+          "start_tick": 5005,
+          "status": "ERROR",
+          "trace_id": "adb019dcde61d092941e0fec4e89b405"
+        },
+        {
+          "end_tick": 5012,
+          "error_kind": "dependency",
+          "operation": "invoice",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000005",
+          "start_tick": 5008,
+          "status": "ERROR",
+          "trace_id": "0a5c81430ef4b9a449c4b94b8df61699"
+        },
+        {
+          "end_tick": 5011,
+          "error_kind": "PermissionError",
+          "operation": "verify_scope",
+          "parent_id": "0000000000000005",
+          "service": "identity",
+          "span_id": "0000000000000006",
+          "start_tick": 5009,
+          "status": "ERROR",
+          "trace_id": "0a5c81430ef4b9a449c4b94b8df61699"
+        },
+        {
+          "end_tick": 5016,
+          "error_kind": "dependency",
+          "operation": "order",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000007",
+          "start_tick": 5012,
+          "status": "ERROR",
+          "trace_id": "5ca452a03e3d5c2d4ecfc44a5d2cdec6"
+        },
+        {
+          "end_tick": 5015,
+          "error_kind": "PermissionError",
+          "operation": "verify_scope",
+          "parent_id": "0000000000000007",
+          "service": "identity",
+          "span_id": "0000000000000008",
+          "start_tick": 5013,
+          "status": "ERROR",
+          "trace_id": "5ca452a03e3d5c2d4ecfc44a5d2cdec6"
+        }
+      ],
+      "split": "holdout",
+      "truth": "identity"
+    },
+    {
+      "id": "holdout-catalog",
+      "injected_fault": "catalog_parse",
+      "mask": [],
+      "result": {
+        "baseline_top": "gateway",
+        "coverage_note": "Structural completeness only; absent unobserved spans cannot be proven complete without a trusted collection manifest.",
+        "edges": [
+          {
+            "callee": "ledger-db",
+            "caller": "billing",
+            "calls": 1,
+            "errors": 0,
+            "first_tick": 6004,
+            "last_tick": 6006
+          },
+          {
+            "callee": "billing",
+            "caller": "gateway",
+            "calls": 1,
+            "errors": 0,
+            "first_tick": 6003,
+            "last_tick": 6007
+          },
+          {
+            "callee": "identity",
+            "caller": "gateway",
+            "calls": 4,
+            "errors": 0,
+            "first_tick": 6001,
+            "last_tick": 6031
+          },
+          {
+            "callee": "orders",
+            "caller": "gateway",
+            "calls": 3,
+            "errors": 3,
+            "first_tick": 6011,
+            "last_tick": 6037
+          },
+          {
+            "callee": "pricing",
+            "caller": "orders",
+            "calls": 3,
+            "errors": 3,
+            "first_tick": 6012,
+            "last_tick": 6036
+          },
+          {
+            "callee": "catalog",
+            "caller": "pricing",
+            "calls": 3,
+            "errors": 3,
+            "first_tick": 6013,
+            "last_tick": 6035
+          }
+        ],
+        "hypotheses": [
+          {
+            "affected_traces": 3,
+            "first_local_tick": 6013,
+            "local_errors": 3,
+            "propagated_errors": 0,
+            "reference_local_errors": 0,
+            "score": 18,
+            "service": "catalog",
+            "witnesses": [
+              {
+                "error_kind": "ValueError",
+                "span_id": "0000000000000009",
+                "tick": 6013,
+                "trace_id": "f4e99211184a248ac2b1bb736b2f2419"
+              },
+              {
+                "error_kind": "ValueError",
+                "span_id": "000000000000000e",
+                "tick": 6023,
+                "trace_id": "00431bea7c112c6c03ed10860af49e6e"
+              },
+              {
+                "error_kind": "ValueError",
+                "span_id": "0000000000000013",
+                "tick": 6033,
+                "trace_id": "2bf20587c827f0aee1a5af82e10a387b"
+              }
+            ]
+          },
+          {
+            "affected_traces": 0,
+            "first_local_tick": null,
+            "local_errors": 0,
+            "propagated_errors": 3,
+            "reference_local_errors": 0,
+            "score": -3,
+            "service": "gateway",
+            "witnesses": []
+          },
+          {
+            "affected_traces": 0,
+            "first_local_tick": null,
+            "local_errors": 0,
+            "propagated_errors": 3,
+            "reference_local_errors": 0,
+            "score": -3,
+            "service": "orders",
+            "witnesses": []
+          },
+          {
+            "affected_traces": 0,
+            "first_local_tick": null,
+            "local_errors": 0,
+            "propagated_errors": 3,
+            "reference_local_errors": 0,
+            "score": -3,
+            "service": "pricing",
+            "witnesses": []
+          }
+        ],
+        "leaf_baseline_top": "catalog",
+        "missing_parents": [],
+        "nodes": [
+          {
+            "calls": 1,
+            "errors": 0,
+            "service": "billing"
+          },
+          {
+            "calls": 3,
+            "errors": 3,
+            "service": "catalog"
+          },
+          {
+            "calls": 4,
+            "errors": 3,
+            "service": "gateway"
+          },
+          {
+            "calls": 4,
+            "errors": 0,
+            "service": "identity"
+          },
+          {
+            "calls": 1,
+            "errors": 0,
+            "service": "ledger-db"
+          },
+          {
+            "calls": 3,
+            "errors": 3,
+            "service": "orders"
+          },
+          {
+            "calls": 3,
+            "errors": 3,
+            "service": "pricing"
+          }
+        ],
+        "rootless_traces": [],
+        "selected": "catalog",
+        "span_count": 19,
+        "status": "HYPOTHESIS",
+        "timeline": [
+          {
+            "end_tick": 6008,
+            "local_error_services": [],
+            "route": "invoice",
+            "start_tick": 6000,
+            "status": "OK",
+            "trace_id": "8d284220975da66c6cba4a32aaedfa0b"
+          },
+          {
+            "end_tick": 6018,
+            "local_error_services": [
+              "catalog"
+            ],
+            "route": "order",
+            "start_tick": 6008,
+            "status": "ERROR",
+            "trace_id": "f4e99211184a248ac2b1bb736b2f2419"
+          },
+          {
+            "end_tick": 6028,
+            "local_error_services": [
+              "catalog"
+            ],
+            "route": "order",
+            "start_tick": 6018,
+            "status": "ERROR",
+            "trace_id": "00431bea7c112c6c03ed10860af49e6e"
+          },
+          {
+            "end_tick": 6038,
+            "local_error_services": [
+              "catalog"
+            ],
+            "route": "order",
+            "start_tick": 6028,
+            "status": "ERROR",
+            "trace_id": "2bf20587c827f0aee1a5af82e10a387b"
+          }
+        ],
+        "trace_count": 4,
+        "trace_digest": "15d319c5d3aab3d9378a8e20bfd1e45f5687b7b6da1c1d72bee14d188b72ed6a",
+        "unresolved_dependency_errors": [],
+        "visibility_issues": []
+      },
+      "spans": [
+        {
+          "end_tick": 6008,
+          "error_kind": null,
+          "operation": "invoice",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000001",
+          "start_tick": 6000,
+          "status": "OK",
+          "trace_id": "8d284220975da66c6cba4a32aaedfa0b"
+        },
+        {
+          "end_tick": 6003,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "0000000000000001",
+          "service": "identity",
+          "span_id": "0000000000000002",
+          "start_tick": 6001,
+          "status": "OK",
+          "trace_id": "8d284220975da66c6cba4a32aaedfa0b"
+        },
+        {
+          "end_tick": 6007,
+          "error_kind": null,
+          "operation": "prepare_invoice",
+          "parent_id": "0000000000000001",
+          "service": "billing",
+          "span_id": "0000000000000003",
+          "start_tick": 6003,
+          "status": "OK",
+          "trace_id": "8d284220975da66c6cba4a32aaedfa0b"
+        },
+        {
+          "end_tick": 6006,
+          "error_kind": null,
+          "operation": "lookup_invoice",
+          "parent_id": "0000000000000003",
+          "service": "ledger-db",
+          "span_id": "0000000000000004",
+          "start_tick": 6004,
+          "status": "OK",
+          "trace_id": "8d284220975da66c6cba4a32aaedfa0b"
+        },
+        {
+          "end_tick": 6018,
+          "error_kind": "dependency",
+          "operation": "order",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000005",
+          "start_tick": 6008,
+          "status": "ERROR",
+          "trace_id": "f4e99211184a248ac2b1bb736b2f2419"
+        },
+        {
+          "end_tick": 6011,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "0000000000000005",
+          "service": "identity",
+          "span_id": "0000000000000006",
+          "start_tick": 6009,
+          "status": "OK",
+          "trace_id": "f4e99211184a248ac2b1bb736b2f2419"
+        },
+        {
+          "end_tick": 6017,
+          "error_kind": "dependency",
+          "operation": "quote_and_reserve",
+          "parent_id": "0000000000000005",
+          "service": "orders",
+          "span_id": "0000000000000007",
+          "start_tick": 6011,
+          "status": "ERROR",
+          "trace_id": "f4e99211184a248ac2b1bb736b2f2419"
+        },
+        {
+          "end_tick": 6016,
+          "error_kind": "dependency",
+          "operation": "calculate",
+          "parent_id": "0000000000000007",
+          "service": "pricing",
+          "span_id": "0000000000000008",
+          "start_tick": 6012,
+          "status": "ERROR",
+          "trace_id": "f4e99211184a248ac2b1bb736b2f2419"
+        },
+        {
+          "end_tick": 6015,
+          "error_kind": "ValueError",
+          "operation": "parse_price",
+          "parent_id": "0000000000000008",
+          "service": "catalog",
+          "span_id": "0000000000000009",
+          "start_tick": 6013,
+          "status": "ERROR",
+          "trace_id": "f4e99211184a248ac2b1bb736b2f2419"
+        },
+        {
+          "end_tick": 6028,
+          "error_kind": "dependency",
+          "operation": "order",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "000000000000000a",
+          "start_tick": 6018,
+          "status": "ERROR",
+          "trace_id": "00431bea7c112c6c03ed10860af49e6e"
+        },
+        {
+          "end_tick": 6021,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "000000000000000a",
+          "service": "identity",
+          "span_id": "000000000000000b",
+          "start_tick": 6019,
+          "status": "OK",
+          "trace_id": "00431bea7c112c6c03ed10860af49e6e"
+        },
+        {
+          "end_tick": 6027,
+          "error_kind": "dependency",
+          "operation": "quote_and_reserve",
+          "parent_id": "000000000000000a",
+          "service": "orders",
+          "span_id": "000000000000000c",
+          "start_tick": 6021,
+          "status": "ERROR",
+          "trace_id": "00431bea7c112c6c03ed10860af49e6e"
+        },
+        {
+          "end_tick": 6026,
+          "error_kind": "dependency",
+          "operation": "calculate",
+          "parent_id": "000000000000000c",
+          "service": "pricing",
+          "span_id": "000000000000000d",
+          "start_tick": 6022,
+          "status": "ERROR",
+          "trace_id": "00431bea7c112c6c03ed10860af49e6e"
+        },
+        {
+          "end_tick": 6025,
+          "error_kind": "ValueError",
+          "operation": "parse_price",
+          "parent_id": "000000000000000d",
+          "service": "catalog",
+          "span_id": "000000000000000e",
+          "start_tick": 6023,
+          "status": "ERROR",
+          "trace_id": "00431bea7c112c6c03ed10860af49e6e"
+        },
+        {
+          "end_tick": 6038,
+          "error_kind": "dependency",
+          "operation": "order",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "000000000000000f",
+          "start_tick": 6028,
+          "status": "ERROR",
+          "trace_id": "2bf20587c827f0aee1a5af82e10a387b"
+        },
+        {
+          "end_tick": 6031,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "000000000000000f",
+          "service": "identity",
+          "span_id": "0000000000000010",
+          "start_tick": 6029,
+          "status": "OK",
+          "trace_id": "2bf20587c827f0aee1a5af82e10a387b"
+        },
+        {
+          "end_tick": 6037,
+          "error_kind": "dependency",
+          "operation": "quote_and_reserve",
+          "parent_id": "000000000000000f",
+          "service": "orders",
+          "span_id": "0000000000000011",
+          "start_tick": 6031,
+          "status": "ERROR",
+          "trace_id": "2bf20587c827f0aee1a5af82e10a387b"
+        },
+        {
+          "end_tick": 6036,
+          "error_kind": "dependency",
+          "operation": "calculate",
+          "parent_id": "0000000000000011",
+          "service": "pricing",
+          "span_id": "0000000000000012",
+          "start_tick": 6032,
+          "status": "ERROR",
+          "trace_id": "2bf20587c827f0aee1a5af82e10a387b"
+        },
+        {
+          "end_tick": 6035,
+          "error_kind": "ValueError",
+          "operation": "parse_price",
+          "parent_id": "0000000000000012",
+          "service": "catalog",
+          "span_id": "0000000000000013",
+          "start_tick": 6033,
+          "status": "ERROR",
+          "trace_id": "2bf20587c827f0aee1a5af82e10a387b"
+        }
+      ],
+      "split": "holdout",
+      "truth": "catalog"
+    },
+    {
+      "id": "holdout-stock",
+      "injected_fault": "stock_missing",
+      "mask": [],
+      "result": {
+        "baseline_top": "gateway",
+        "coverage_note": "Structural completeness only; absent unobserved spans cannot be proven complete without a trusted collection manifest.",
+        "edges": [
+          {
+            "callee": "ledger-db",
+            "caller": "billing",
+            "calls": 2,
+            "errors": 0,
+            "first_tick": 7016,
+            "last_tick": 7038
+          },
+          {
+            "callee": "billing",
+            "caller": "gateway",
+            "calls": 2,
+            "errors": 0,
+            "first_tick": 7015,
+            "last_tick": 7039
+          },
+          {
+            "callee": "identity",
+            "caller": "gateway",
+            "calls": 4,
+            "errors": 0,
+            "first_tick": 7001,
+            "last_tick": 7035
+          },
+          {
+            "callee": "orders",
+            "caller": "gateway",
+            "calls": 2,
+            "errors": 2,
+            "first_tick": 7003,
+            "last_tick": 7031
+          },
+          {
+            "callee": "inventory",
+            "caller": "orders",
+            "calls": 2,
+            "errors": 2,
+            "first_tick": 7008,
+            "last_tick": 7030
+          },
+          {
+            "callee": "pricing",
+            "caller": "orders",
+            "calls": 2,
+            "errors": 0,
+            "first_tick": 7004,
+            "last_tick": 7028
+          },
+          {
+            "callee": "catalog",
+            "caller": "pricing",
+            "calls": 2,
+            "errors": 0,
+            "first_tick": 7005,
+            "last_tick": 7027
+          }
+        ],
+        "hypotheses": [
+          {
+            "affected_traces": 2,
+            "first_local_tick": 7008,
+            "local_errors": 2,
+            "propagated_errors": 0,
+            "reference_local_errors": 0,
+            "score": 12,
+            "service": "inventory",
+            "witnesses": [
+              {
+                "error_kind": "TypeError",
+                "span_id": "0000000000000006",
+                "tick": 7008,
+                "trace_id": "b698d86c67a2cff80405bd47af322216"
+              },
+              {
+                "error_kind": "TypeError",
+                "span_id": "0000000000000010",
+                "tick": 7028,
+                "trace_id": "2378926a9bcc79f385034655e9f4e102"
+              }
+            ]
+          },
+          {
+            "affected_traces": 0,
+            "first_local_tick": null,
+            "local_errors": 0,
+            "propagated_errors": 2,
+            "reference_local_errors": 0,
+            "score": -2,
+            "service": "gateway",
+            "witnesses": []
+          },
+          {
+            "affected_traces": 0,
+            "first_local_tick": null,
+            "local_errors": 0,
+            "propagated_errors": 2,
+            "reference_local_errors": 0,
+            "score": -2,
+            "service": "orders",
+            "witnesses": []
+          }
+        ],
+        "leaf_baseline_top": "inventory",
+        "missing_parents": [],
+        "nodes": [
+          {
+            "calls": 2,
+            "errors": 0,
+            "service": "billing"
+          },
+          {
+            "calls": 2,
+            "errors": 0,
+            "service": "catalog"
+          },
+          {
+            "calls": 4,
+            "errors": 2,
+            "service": "gateway"
+          },
+          {
+            "calls": 4,
+            "errors": 0,
+            "service": "identity"
+          },
+          {
+            "calls": 2,
+            "errors": 2,
+            "service": "inventory"
+          },
+          {
+            "calls": 2,
+            "errors": 0,
+            "service": "ledger-db"
+          },
+          {
+            "calls": 2,
+            "errors": 2,
+            "service": "orders"
+          },
+          {
+            "calls": 2,
+            "errors": 0,
+            "service": "pricing"
+          }
+        ],
+        "rootless_traces": [],
+        "selected": "inventory",
+        "span_count": 20,
+        "status": "HYPOTHESIS",
+        "timeline": [
+          {
+            "end_tick": 7012,
+            "local_error_services": [
+              "inventory"
+            ],
+            "route": "order",
+            "start_tick": 7000,
+            "status": "ERROR",
+            "trace_id": "b698d86c67a2cff80405bd47af322216"
+          },
+          {
+            "end_tick": 7020,
+            "local_error_services": [],
+            "route": "invoice",
+            "start_tick": 7012,
+            "status": "OK",
+            "trace_id": "931a4ddcbb47a6b7f558cd19c1405582"
+          },
+          {
+            "end_tick": 7032,
+            "local_error_services": [
+              "inventory"
+            ],
+            "route": "order",
+            "start_tick": 7020,
+            "status": "ERROR",
+            "trace_id": "2378926a9bcc79f385034655e9f4e102"
+          },
+          {
+            "end_tick": 7040,
+            "local_error_services": [],
+            "route": "invoice",
+            "start_tick": 7032,
+            "status": "OK",
+            "trace_id": "46ece05546fb2626da88a216af6aa066"
+          }
+        ],
+        "trace_count": 4,
+        "trace_digest": "06fc80257260236579c0b4f405a45f141f6ff19a3c7d5a664451462263a4d3b2",
+        "unresolved_dependency_errors": [],
+        "visibility_issues": []
+      },
+      "spans": [
+        {
+          "end_tick": 7012,
+          "error_kind": "dependency",
+          "operation": "order",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000001",
+          "start_tick": 7000,
+          "status": "ERROR",
+          "trace_id": "b698d86c67a2cff80405bd47af322216"
+        },
+        {
+          "end_tick": 7003,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "0000000000000001",
+          "service": "identity",
+          "span_id": "0000000000000002",
+          "start_tick": 7001,
+          "status": "OK",
+          "trace_id": "b698d86c67a2cff80405bd47af322216"
+        },
+        {
+          "end_tick": 7011,
+          "error_kind": "dependency",
+          "operation": "quote_and_reserve",
+          "parent_id": "0000000000000001",
+          "service": "orders",
+          "span_id": "0000000000000003",
+          "start_tick": 7003,
+          "status": "ERROR",
+          "trace_id": "b698d86c67a2cff80405bd47af322216"
+        },
+        {
+          "end_tick": 7008,
+          "error_kind": null,
+          "operation": "calculate",
+          "parent_id": "0000000000000003",
+          "service": "pricing",
+          "span_id": "0000000000000004",
+          "start_tick": 7004,
+          "status": "OK",
+          "trace_id": "b698d86c67a2cff80405bd47af322216"
+        },
+        {
+          "end_tick": 7007,
+          "error_kind": null,
+          "operation": "parse_price",
+          "parent_id": "0000000000000004",
+          "service": "catalog",
+          "span_id": "0000000000000005",
+          "start_tick": 7005,
+          "status": "OK",
+          "trace_id": "b698d86c67a2cff80405bd47af322216"
+        },
+        {
+          "end_tick": 7010,
+          "error_kind": "TypeError",
+          "operation": "lookup_stock",
+          "parent_id": "0000000000000003",
+          "service": "inventory",
+          "span_id": "0000000000000006",
+          "start_tick": 7008,
+          "status": "ERROR",
+          "trace_id": "b698d86c67a2cff80405bd47af322216"
+        },
+        {
+          "end_tick": 7020,
+          "error_kind": null,
+          "operation": "invoice",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000007",
+          "start_tick": 7012,
+          "status": "OK",
+          "trace_id": "931a4ddcbb47a6b7f558cd19c1405582"
+        },
+        {
+          "end_tick": 7015,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "0000000000000007",
+          "service": "identity",
+          "span_id": "0000000000000008",
+          "start_tick": 7013,
+          "status": "OK",
+          "trace_id": "931a4ddcbb47a6b7f558cd19c1405582"
+        },
+        {
+          "end_tick": 7019,
+          "error_kind": null,
+          "operation": "prepare_invoice",
+          "parent_id": "0000000000000007",
+          "service": "billing",
+          "span_id": "0000000000000009",
+          "start_tick": 7015,
+          "status": "OK",
+          "trace_id": "931a4ddcbb47a6b7f558cd19c1405582"
+        },
+        {
+          "end_tick": 7018,
+          "error_kind": null,
+          "operation": "lookup_invoice",
+          "parent_id": "0000000000000009",
+          "service": "ledger-db",
+          "span_id": "000000000000000a",
+          "start_tick": 7016,
+          "status": "OK",
+          "trace_id": "931a4ddcbb47a6b7f558cd19c1405582"
+        },
+        {
+          "end_tick": 7032,
+          "error_kind": "dependency",
+          "operation": "order",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "000000000000000b",
+          "start_tick": 7020,
+          "status": "ERROR",
+          "trace_id": "2378926a9bcc79f385034655e9f4e102"
+        },
+        {
+          "end_tick": 7023,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "000000000000000b",
+          "service": "identity",
+          "span_id": "000000000000000c",
+          "start_tick": 7021,
+          "status": "OK",
+          "trace_id": "2378926a9bcc79f385034655e9f4e102"
+        },
+        {
+          "end_tick": 7031,
+          "error_kind": "dependency",
+          "operation": "quote_and_reserve",
+          "parent_id": "000000000000000b",
+          "service": "orders",
+          "span_id": "000000000000000d",
+          "start_tick": 7023,
+          "status": "ERROR",
+          "trace_id": "2378926a9bcc79f385034655e9f4e102"
+        },
+        {
+          "end_tick": 7028,
+          "error_kind": null,
+          "operation": "calculate",
+          "parent_id": "000000000000000d",
+          "service": "pricing",
+          "span_id": "000000000000000e",
+          "start_tick": 7024,
+          "status": "OK",
+          "trace_id": "2378926a9bcc79f385034655e9f4e102"
+        },
+        {
+          "end_tick": 7027,
+          "error_kind": null,
+          "operation": "parse_price",
+          "parent_id": "000000000000000e",
+          "service": "catalog",
+          "span_id": "000000000000000f",
+          "start_tick": 7025,
+          "status": "OK",
+          "trace_id": "2378926a9bcc79f385034655e9f4e102"
+        },
+        {
+          "end_tick": 7030,
+          "error_kind": "TypeError",
+          "operation": "lookup_stock",
+          "parent_id": "000000000000000d",
+          "service": "inventory",
+          "span_id": "0000000000000010",
+          "start_tick": 7028,
+          "status": "ERROR",
+          "trace_id": "2378926a9bcc79f385034655e9f4e102"
+        },
+        {
+          "end_tick": 7040,
+          "error_kind": null,
+          "operation": "invoice",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000011",
+          "start_tick": 7032,
+          "status": "OK",
+          "trace_id": "46ece05546fb2626da88a216af6aa066"
+        },
+        {
+          "end_tick": 7035,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "0000000000000011",
+          "service": "identity",
+          "span_id": "0000000000000012",
+          "start_tick": 7033,
+          "status": "OK",
+          "trace_id": "46ece05546fb2626da88a216af6aa066"
+        },
+        {
+          "end_tick": 7039,
+          "error_kind": null,
+          "operation": "prepare_invoice",
+          "parent_id": "0000000000000011",
+          "service": "billing",
+          "span_id": "0000000000000013",
+          "start_tick": 7035,
+          "status": "OK",
+          "trace_id": "46ece05546fb2626da88a216af6aa066"
+        },
+        {
+          "end_tick": 7038,
+          "error_kind": null,
+          "operation": "lookup_invoice",
+          "parent_id": "0000000000000013",
+          "service": "ledger-db",
+          "span_id": "0000000000000014",
+          "start_tick": 7036,
+          "status": "OK",
+          "trace_id": "46ece05546fb2626da88a216af6aa066"
+        }
+      ],
+      "split": "holdout",
+      "truth": "inventory"
+    },
+    {
+      "id": "holdout-pricing",
+      "injected_fault": "pricing_zero",
+      "mask": [],
+      "result": {
+        "baseline_top": "gateway",
+        "coverage_note": "Structural completeness only; absent unobserved spans cannot be proven complete without a trusted collection manifest.",
+        "edges": [
+          {
+            "callee": "ledger-db",
+            "caller": "billing",
+            "calls": 1,
+            "errors": 0,
+            "first_tick": 8004,
+            "last_tick": 8006
+          },
+          {
+            "callee": "billing",
+            "caller": "gateway",
+            "calls": 1,
+            "errors": 0,
+            "first_tick": 8003,
+            "last_tick": 8007
+          },
+          {
+            "callee": "identity",
+            "caller": "gateway",
+            "calls": 3,
+            "errors": 0,
+            "first_tick": 8001,
+            "last_tick": 8021
+          },
+          {
+            "callee": "orders",
+            "caller": "gateway",
+            "calls": 2,
+            "errors": 2,
+            "first_tick": 8011,
+            "last_tick": 8027
+          },
+          {
+            "callee": "pricing",
+            "caller": "orders",
+            "calls": 2,
+            "errors": 2,
+            "first_tick": 8012,
+            "last_tick": 8026
+          },
+          {
+            "callee": "catalog",
+            "caller": "pricing",
+            "calls": 2,
+            "errors": 0,
+            "first_tick": 8013,
+            "last_tick": 8025
+          }
+        ],
+        "hypotheses": [
+          {
+            "affected_traces": 2,
+            "first_local_tick": 8012,
+            "local_errors": 2,
+            "propagated_errors": 0,
+            "reference_local_errors": 0,
+            "score": 12,
+            "service": "pricing",
+            "witnesses": [
+              {
+                "error_kind": "ZeroDivisionError",
+                "span_id": "0000000000000008",
+                "tick": 8012,
+                "trace_id": "242d1f9ba9fbda48e877c20dd4de8e9a"
+              },
+              {
+                "error_kind": "ZeroDivisionError",
+                "span_id": "000000000000000d",
+                "tick": 8022,
+                "trace_id": "419487a66d85c8f86b54728fe123f2ae"
+              }
+            ]
+          },
+          {
+            "affected_traces": 0,
+            "first_local_tick": null,
+            "local_errors": 0,
+            "propagated_errors": 2,
+            "reference_local_errors": 0,
+            "score": -2,
+            "service": "gateway",
+            "witnesses": []
+          },
+          {
+            "affected_traces": 0,
+            "first_local_tick": null,
+            "local_errors": 0,
+            "propagated_errors": 2,
+            "reference_local_errors": 0,
+            "score": -2,
+            "service": "orders",
+            "witnesses": []
+          }
+        ],
+        "leaf_baseline_top": "pricing",
+        "missing_parents": [],
+        "nodes": [
+          {
+            "calls": 1,
+            "errors": 0,
+            "service": "billing"
+          },
+          {
+            "calls": 2,
+            "errors": 0,
+            "service": "catalog"
+          },
+          {
+            "calls": 3,
+            "errors": 2,
+            "service": "gateway"
+          },
+          {
+            "calls": 3,
+            "errors": 0,
+            "service": "identity"
+          },
+          {
+            "calls": 1,
+            "errors": 0,
+            "service": "ledger-db"
+          },
+          {
+            "calls": 2,
+            "errors": 2,
+            "service": "orders"
+          },
+          {
+            "calls": 2,
+            "errors": 2,
+            "service": "pricing"
+          }
+        ],
+        "rootless_traces": [],
+        "selected": "pricing",
+        "span_count": 14,
+        "status": "HYPOTHESIS",
+        "timeline": [
+          {
+            "end_tick": 8008,
+            "local_error_services": [],
+            "route": "invoice",
+            "start_tick": 8000,
+            "status": "OK",
+            "trace_id": "ad5f9478d603fe97eae2bbff07f76fe7"
+          },
+          {
+            "end_tick": 8018,
+            "local_error_services": [
+              "pricing"
+            ],
+            "route": "order",
+            "start_tick": 8008,
+            "status": "ERROR",
+            "trace_id": "242d1f9ba9fbda48e877c20dd4de8e9a"
+          },
+          {
+            "end_tick": 8028,
+            "local_error_services": [
+              "pricing"
+            ],
+            "route": "order",
+            "start_tick": 8018,
+            "status": "ERROR",
+            "trace_id": "419487a66d85c8f86b54728fe123f2ae"
+          }
+        ],
+        "trace_count": 3,
+        "trace_digest": "384ff384a75ed60e2fd4399f1475121b669c82910da8656d52534f85a1661098",
+        "unresolved_dependency_errors": [],
+        "visibility_issues": []
+      },
+      "spans": [
+        {
+          "end_tick": 8008,
+          "error_kind": null,
+          "operation": "invoice",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000001",
+          "start_tick": 8000,
+          "status": "OK",
+          "trace_id": "ad5f9478d603fe97eae2bbff07f76fe7"
+        },
+        {
+          "end_tick": 8003,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "0000000000000001",
+          "service": "identity",
+          "span_id": "0000000000000002",
+          "start_tick": 8001,
+          "status": "OK",
+          "trace_id": "ad5f9478d603fe97eae2bbff07f76fe7"
+        },
+        {
+          "end_tick": 8007,
+          "error_kind": null,
+          "operation": "prepare_invoice",
+          "parent_id": "0000000000000001",
+          "service": "billing",
+          "span_id": "0000000000000003",
+          "start_tick": 8003,
+          "status": "OK",
+          "trace_id": "ad5f9478d603fe97eae2bbff07f76fe7"
+        },
+        {
+          "end_tick": 8006,
+          "error_kind": null,
+          "operation": "lookup_invoice",
+          "parent_id": "0000000000000003",
+          "service": "ledger-db",
+          "span_id": "0000000000000004",
+          "start_tick": 8004,
+          "status": "OK",
+          "trace_id": "ad5f9478d603fe97eae2bbff07f76fe7"
+        },
+        {
+          "end_tick": 8018,
+          "error_kind": "dependency",
+          "operation": "order",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000005",
+          "start_tick": 8008,
+          "status": "ERROR",
+          "trace_id": "242d1f9ba9fbda48e877c20dd4de8e9a"
+        },
+        {
+          "end_tick": 8011,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "0000000000000005",
+          "service": "identity",
+          "span_id": "0000000000000006",
+          "start_tick": 8009,
+          "status": "OK",
+          "trace_id": "242d1f9ba9fbda48e877c20dd4de8e9a"
+        },
+        {
+          "end_tick": 8017,
+          "error_kind": "dependency",
+          "operation": "quote_and_reserve",
+          "parent_id": "0000000000000005",
+          "service": "orders",
+          "span_id": "0000000000000007",
+          "start_tick": 8011,
+          "status": "ERROR",
+          "trace_id": "242d1f9ba9fbda48e877c20dd4de8e9a"
+        },
+        {
+          "end_tick": 8016,
+          "error_kind": "ZeroDivisionError",
+          "operation": "calculate",
+          "parent_id": "0000000000000007",
+          "service": "pricing",
+          "span_id": "0000000000000008",
+          "start_tick": 8012,
+          "status": "ERROR",
+          "trace_id": "242d1f9ba9fbda48e877c20dd4de8e9a"
+        },
+        {
+          "end_tick": 8015,
+          "error_kind": null,
+          "operation": "parse_price",
+          "parent_id": "0000000000000008",
+          "service": "catalog",
+          "span_id": "0000000000000009",
+          "start_tick": 8013,
+          "status": "OK",
+          "trace_id": "242d1f9ba9fbda48e877c20dd4de8e9a"
+        },
+        {
+          "end_tick": 8028,
+          "error_kind": "dependency",
+          "operation": "order",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "000000000000000a",
+          "start_tick": 8018,
+          "status": "ERROR",
+          "trace_id": "419487a66d85c8f86b54728fe123f2ae"
+        },
+        {
+          "end_tick": 8021,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "000000000000000a",
+          "service": "identity",
+          "span_id": "000000000000000b",
+          "start_tick": 8019,
+          "status": "OK",
+          "trace_id": "419487a66d85c8f86b54728fe123f2ae"
+        },
+        {
+          "end_tick": 8027,
+          "error_kind": "dependency",
+          "operation": "quote_and_reserve",
+          "parent_id": "000000000000000a",
+          "service": "orders",
+          "span_id": "000000000000000c",
+          "start_tick": 8021,
+          "status": "ERROR",
+          "trace_id": "419487a66d85c8f86b54728fe123f2ae"
+        },
+        {
+          "end_tick": 8026,
+          "error_kind": "ZeroDivisionError",
+          "operation": "calculate",
+          "parent_id": "000000000000000c",
+          "service": "pricing",
+          "span_id": "000000000000000d",
+          "start_tick": 8022,
+          "status": "ERROR",
+          "trace_id": "419487a66d85c8f86b54728fe123f2ae"
+        },
+        {
+          "end_tick": 8025,
+          "error_kind": null,
+          "operation": "parse_price",
+          "parent_id": "000000000000000d",
+          "service": "catalog",
+          "span_id": "000000000000000e",
+          "start_tick": 8023,
+          "status": "OK",
+          "trace_id": "419487a66d85c8f86b54728fe123f2ae"
+        }
+      ],
+      "split": "holdout",
+      "truth": "pricing"
+    },
+    {
+      "id": "holdout-ack",
+      "injected_fault": "delivery_ack",
+      "mask": [],
+      "result": {
+        "baseline_top": "gateway",
+        "coverage_note": "Structural completeness only; absent unobserved spans cannot be proven complete without a trusted collection manifest.",
+        "edges": [
+          {
+            "callee": "ledger-db",
+            "caller": "billing",
+            "calls": 1,
+            "errors": 0,
+            "first_tick": 9032,
+            "last_tick": 9034
+          },
+          {
+            "callee": "billing",
+            "caller": "gateway",
+            "calls": 1,
+            "errors": 0,
+            "first_tick": 9031,
+            "last_tick": 9035
+          },
+          {
+            "callee": "dispatch",
+            "caller": "gateway",
+            "calls": 2,
+            "errors": 2,
+            "first_tick": 9011,
+            "last_tick": 9027
+          },
+          {
+            "callee": "identity",
+            "caller": "gateway",
+            "calls": 3,
+            "errors": 0,
+            "first_tick": 9001,
+            "last_tick": 9031
+          },
+          {
+            "callee": "orders",
+            "caller": "gateway",
+            "calls": 2,
+            "errors": 0,
+            "first_tick": 9003,
+            "last_tick": 9025
+          },
+          {
+            "callee": "inventory",
+            "caller": "orders",
+            "calls": 2,
+            "errors": 0,
+            "first_tick": 9008,
+            "last_tick": 9024
+          },
+          {
+            "callee": "pricing",
+            "caller": "orders",
+            "calls": 2,
+            "errors": 0,
+            "first_tick": 9004,
+            "last_tick": 9022
+          },
+          {
+            "callee": "catalog",
+            "caller": "pricing",
+            "calls": 2,
+            "errors": 0,
+            "first_tick": 9005,
+            "last_tick": 9021
+          }
+        ],
+        "hypotheses": [
+          {
+            "affected_traces": 2,
+            "first_local_tick": 9011,
+            "local_errors": 2,
+            "propagated_errors": 0,
+            "reference_local_errors": 0,
+            "score": 12,
+            "service": "dispatch",
+            "witnesses": [
+              {
+                "error_kind": "TimeoutError",
+                "span_id": "0000000000000007",
+                "tick": 9011,
+                "trace_id": "c4fe6b6dbe94790f232013154cb80fc5"
+              },
+              {
+                "error_kind": "TimeoutError",
+                "span_id": "000000000000000e",
+                "tick": 9025,
+                "trace_id": "13b7994fae9387c2e1b598524ba1204a"
+              }
+            ]
+          },
+          {
+            "affected_traces": 0,
+            "first_local_tick": null,
+            "local_errors": 0,
+            "propagated_errors": 2,
+            "reference_local_errors": 0,
+            "score": -2,
+            "service": "gateway",
+            "witnesses": []
+          }
+        ],
+        "leaf_baseline_top": "dispatch",
+        "missing_parents": [],
+        "nodes": [
+          {
+            "calls": 1,
+            "errors": 0,
+            "service": "billing"
+          },
+          {
+            "calls": 2,
+            "errors": 0,
+            "service": "catalog"
+          },
+          {
+            "calls": 2,
+            "errors": 2,
+            "service": "dispatch"
+          },
+          {
+            "calls": 3,
+            "errors": 2,
+            "service": "gateway"
+          },
+          {
+            "calls": 3,
+            "errors": 0,
+            "service": "identity"
+          },
+          {
+            "calls": 2,
+            "errors": 0,
+            "service": "inventory"
+          },
+          {
+            "calls": 1,
+            "errors": 0,
+            "service": "ledger-db"
+          },
+          {
+            "calls": 2,
+            "errors": 0,
+            "service": "orders"
+          },
+          {
+            "calls": 2,
+            "errors": 0,
+            "service": "pricing"
+          }
+        ],
+        "rootless_traces": [],
+        "selected": "dispatch",
+        "span_count": 18,
+        "status": "HYPOTHESIS",
+        "timeline": [
+          {
+            "end_tick": 9014,
+            "local_error_services": [
+              "dispatch"
+            ],
+            "route": "order",
+            "start_tick": 9000,
+            "status": "ERROR",
+            "trace_id": "c4fe6b6dbe94790f232013154cb80fc5"
+          },
+          {
+            "end_tick": 9028,
+            "local_error_services": [
+              "dispatch"
+            ],
+            "route": "order",
+            "start_tick": 9014,
+            "status": "ERROR",
+            "trace_id": "13b7994fae9387c2e1b598524ba1204a"
+          },
+          {
+            "end_tick": 9036,
+            "local_error_services": [],
+            "route": "invoice",
+            "start_tick": 9028,
+            "status": "OK",
+            "trace_id": "e609d533127c0ec82085faf4f164a295"
+          }
+        ],
+        "trace_count": 3,
+        "trace_digest": "201260149493845957d3e1cb068019bf6532adfc083c189d32bdab443de69aa1",
+        "unresolved_dependency_errors": [],
+        "visibility_issues": []
+      },
+      "spans": [
+        {
+          "end_tick": 9014,
+          "error_kind": "dependency",
+          "operation": "order",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000001",
+          "start_tick": 9000,
+          "status": "ERROR",
+          "trace_id": "c4fe6b6dbe94790f232013154cb80fc5"
+        },
+        {
+          "end_tick": 9003,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "0000000000000001",
+          "service": "identity",
+          "span_id": "0000000000000002",
+          "start_tick": 9001,
+          "status": "OK",
+          "trace_id": "c4fe6b6dbe94790f232013154cb80fc5"
+        },
+        {
+          "end_tick": 9011,
+          "error_kind": null,
+          "operation": "quote_and_reserve",
+          "parent_id": "0000000000000001",
+          "service": "orders",
+          "span_id": "0000000000000003",
+          "start_tick": 9003,
+          "status": "OK",
+          "trace_id": "c4fe6b6dbe94790f232013154cb80fc5"
+        },
+        {
+          "end_tick": 9008,
+          "error_kind": null,
+          "operation": "calculate",
+          "parent_id": "0000000000000003",
+          "service": "pricing",
+          "span_id": "0000000000000004",
+          "start_tick": 9004,
+          "status": "OK",
+          "trace_id": "c4fe6b6dbe94790f232013154cb80fc5"
+        },
+        {
+          "end_tick": 9007,
+          "error_kind": null,
+          "operation": "parse_price",
+          "parent_id": "0000000000000004",
+          "service": "catalog",
+          "span_id": "0000000000000005",
+          "start_tick": 9005,
+          "status": "OK",
+          "trace_id": "c4fe6b6dbe94790f232013154cb80fc5"
+        },
+        {
+          "end_tick": 9010,
+          "error_kind": null,
+          "operation": "lookup_stock",
+          "parent_id": "0000000000000003",
+          "service": "inventory",
+          "span_id": "0000000000000006",
+          "start_tick": 9008,
+          "status": "OK",
+          "trace_id": "c4fe6b6dbe94790f232013154cb80fc5"
+        },
+        {
+          "end_tick": 9013,
+          "error_kind": "TimeoutError",
+          "operation": "confirm_ack",
+          "parent_id": "0000000000000001",
+          "service": "dispatch",
+          "span_id": "0000000000000007",
+          "start_tick": 9011,
+          "status": "ERROR",
+          "trace_id": "c4fe6b6dbe94790f232013154cb80fc5"
+        },
+        {
+          "end_tick": 9028,
+          "error_kind": "dependency",
+          "operation": "order",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000008",
+          "start_tick": 9014,
+          "status": "ERROR",
+          "trace_id": "13b7994fae9387c2e1b598524ba1204a"
+        },
+        {
+          "end_tick": 9017,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "0000000000000008",
+          "service": "identity",
+          "span_id": "0000000000000009",
+          "start_tick": 9015,
+          "status": "OK",
+          "trace_id": "13b7994fae9387c2e1b598524ba1204a"
+        },
+        {
+          "end_tick": 9025,
+          "error_kind": null,
+          "operation": "quote_and_reserve",
+          "parent_id": "0000000000000008",
+          "service": "orders",
+          "span_id": "000000000000000a",
+          "start_tick": 9017,
+          "status": "OK",
+          "trace_id": "13b7994fae9387c2e1b598524ba1204a"
+        },
+        {
+          "end_tick": 9022,
+          "error_kind": null,
+          "operation": "calculate",
+          "parent_id": "000000000000000a",
+          "service": "pricing",
+          "span_id": "000000000000000b",
+          "start_tick": 9018,
+          "status": "OK",
+          "trace_id": "13b7994fae9387c2e1b598524ba1204a"
+        },
+        {
+          "end_tick": 9021,
+          "error_kind": null,
+          "operation": "parse_price",
+          "parent_id": "000000000000000b",
+          "service": "catalog",
+          "span_id": "000000000000000c",
+          "start_tick": 9019,
+          "status": "OK",
+          "trace_id": "13b7994fae9387c2e1b598524ba1204a"
+        },
+        {
+          "end_tick": 9024,
+          "error_kind": null,
+          "operation": "lookup_stock",
+          "parent_id": "000000000000000a",
+          "service": "inventory",
+          "span_id": "000000000000000d",
+          "start_tick": 9022,
+          "status": "OK",
+          "trace_id": "13b7994fae9387c2e1b598524ba1204a"
+        },
+        {
+          "end_tick": 9027,
+          "error_kind": "TimeoutError",
+          "operation": "confirm_ack",
+          "parent_id": "0000000000000008",
+          "service": "dispatch",
+          "span_id": "000000000000000e",
+          "start_tick": 9025,
+          "status": "ERROR",
+          "trace_id": "13b7994fae9387c2e1b598524ba1204a"
+        },
+        {
+          "end_tick": 9036,
+          "error_kind": null,
+          "operation": "invoice",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "000000000000000f",
+          "start_tick": 9028,
+          "status": "OK",
+          "trace_id": "e609d533127c0ec82085faf4f164a295"
+        },
+        {
+          "end_tick": 9031,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "000000000000000f",
+          "service": "identity",
+          "span_id": "0000000000000010",
+          "start_tick": 9029,
+          "status": "OK",
+          "trace_id": "e609d533127c0ec82085faf4f164a295"
+        },
+        {
+          "end_tick": 9035,
+          "error_kind": null,
+          "operation": "prepare_invoice",
+          "parent_id": "000000000000000f",
+          "service": "billing",
+          "span_id": "0000000000000011",
+          "start_tick": 9031,
+          "status": "OK",
+          "trace_id": "e609d533127c0ec82085faf4f164a295"
+        },
+        {
+          "end_tick": 9034,
+          "error_kind": null,
+          "operation": "lookup_invoice",
+          "parent_id": "0000000000000011",
+          "service": "ledger-db",
+          "span_id": "0000000000000012",
+          "start_tick": 9032,
+          "status": "OK",
+          "trace_id": "e609d533127c0ec82085faf4f164a295"
+        }
+      ],
+      "split": "holdout",
+      "truth": "dispatch"
+    },
+    {
+      "id": "holdout-missing",
+      "injected_fault": "catalog_parse",
+      "mask": [
+        "catalog"
+      ],
+      "result": {
+        "baseline_top": "gateway",
+        "coverage_note": "Structural completeness only; absent unobserved spans cannot be proven complete without a trusted collection manifest.",
+        "edges": [
+          {
+            "callee": "ledger-db",
+            "caller": "billing",
+            "calls": 1,
+            "errors": 0,
+            "first_tick": 10014,
+            "last_tick": 10016
+          },
+          {
+            "callee": "billing",
+            "caller": "gateway",
+            "calls": 1,
+            "errors": 0,
+            "first_tick": 10013,
+            "last_tick": 10017
+          },
+          {
+            "callee": "identity",
+            "caller": "gateway",
+            "calls": 3,
+            "errors": 0,
+            "first_tick": 10001,
+            "last_tick": 10021
+          },
+          {
+            "callee": "orders",
+            "caller": "gateway",
+            "calls": 2,
+            "errors": 2,
+            "first_tick": 10003,
+            "last_tick": 10027
+          },
+          {
+            "callee": "pricing",
+            "caller": "orders",
+            "calls": 2,
+            "errors": 2,
+            "first_tick": 10004,
+            "last_tick": 10026
+          }
+        ],
+        "hypotheses": [
+          {
+            "affected_traces": 0,
+            "first_local_tick": null,
+            "local_errors": 0,
+            "propagated_errors": 2,
+            "reference_local_errors": 0,
+            "score": -2,
+            "service": "gateway",
+            "witnesses": []
+          },
+          {
+            "affected_traces": 0,
+            "first_local_tick": null,
+            "local_errors": 0,
+            "propagated_errors": 2,
+            "reference_local_errors": 0,
+            "score": -2,
+            "service": "orders",
+            "witnesses": []
+          },
+          {
+            "affected_traces": 0,
+            "first_local_tick": null,
+            "local_errors": 0,
+            "propagated_errors": 2,
+            "reference_local_errors": 0,
+            "score": -2,
+            "service": "pricing",
+            "witnesses": []
+          }
+        ],
+        "leaf_baseline_top": "pricing",
+        "missing_parents": [],
+        "nodes": [
+          {
+            "calls": 1,
+            "errors": 0,
+            "service": "billing"
+          },
+          {
+            "calls": 3,
+            "errors": 2,
+            "service": "gateway"
+          },
+          {
+            "calls": 3,
+            "errors": 0,
+            "service": "identity"
+          },
+          {
+            "calls": 1,
+            "errors": 0,
+            "service": "ledger-db"
+          },
+          {
+            "calls": 2,
+            "errors": 2,
+            "service": "orders"
+          },
+          {
+            "calls": 2,
+            "errors": 2,
+            "service": "pricing"
+          }
+        ],
+        "rootless_traces": [],
+        "selected": null,
+        "span_count": 12,
+        "status": "INSUFFICIENT_OR_AMBIGUOUS",
+        "timeline": [
+          {
+            "end_tick": 10010,
+            "local_error_services": [],
+            "route": "order",
+            "start_tick": 10000,
+            "status": "ERROR",
+            "trace_id": "39e5b4830d4d9c14db7368a95b65d546"
+          },
+          {
+            "end_tick": 10018,
+            "local_error_services": [],
+            "route": "invoice",
+            "start_tick": 10010,
+            "status": "OK",
+            "trace_id": "e443169117a184f91186b401133b20be"
+          },
+          {
+            "end_tick": 10028,
+            "local_error_services": [],
+            "route": "order",
+            "start_tick": 10018,
+            "status": "ERROR",
+            "trace_id": "56acd2f85500d246e0851f77035f8b44"
+          }
+        ],
+        "trace_count": 3,
+        "trace_digest": "953a9be34e62bda41b71505c70ded945fc32f1959ba694fe08db9ae6603d0a56",
+        "unresolved_dependency_errors": [
+          {
+            "service": "pricing",
+            "span_id": "0000000000000004",
+            "trace_id": "39e5b4830d4d9c14db7368a95b65d546"
+          },
+          {
+            "service": "pricing",
+            "span_id": "000000000000000d",
+            "trace_id": "56acd2f85500d246e0851f77035f8b44"
+          }
+        ],
+        "visibility_issues": []
+      },
+      "spans": [
+        {
+          "end_tick": 10010,
+          "error_kind": "dependency",
+          "operation": "order",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000001",
+          "start_tick": 10000,
+          "status": "ERROR",
+          "trace_id": "39e5b4830d4d9c14db7368a95b65d546"
+        },
+        {
+          "end_tick": 10003,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "0000000000000001",
+          "service": "identity",
+          "span_id": "0000000000000002",
+          "start_tick": 10001,
+          "status": "OK",
+          "trace_id": "39e5b4830d4d9c14db7368a95b65d546"
+        },
+        {
+          "end_tick": 10009,
+          "error_kind": "dependency",
+          "operation": "quote_and_reserve",
+          "parent_id": "0000000000000001",
+          "service": "orders",
+          "span_id": "0000000000000003",
+          "start_tick": 10003,
+          "status": "ERROR",
+          "trace_id": "39e5b4830d4d9c14db7368a95b65d546"
+        },
+        {
+          "end_tick": 10008,
+          "error_kind": "dependency",
+          "operation": "calculate",
+          "parent_id": "0000000000000003",
+          "service": "pricing",
+          "span_id": "0000000000000004",
+          "start_tick": 10004,
+          "status": "ERROR",
+          "trace_id": "39e5b4830d4d9c14db7368a95b65d546"
+        },
+        {
+          "end_tick": 10018,
+          "error_kind": null,
+          "operation": "invoice",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000006",
+          "start_tick": 10010,
+          "status": "OK",
+          "trace_id": "e443169117a184f91186b401133b20be"
+        },
+        {
+          "end_tick": 10013,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "0000000000000006",
+          "service": "identity",
+          "span_id": "0000000000000007",
+          "start_tick": 10011,
+          "status": "OK",
+          "trace_id": "e443169117a184f91186b401133b20be"
+        },
+        {
+          "end_tick": 10017,
+          "error_kind": null,
+          "operation": "prepare_invoice",
+          "parent_id": "0000000000000006",
+          "service": "billing",
+          "span_id": "0000000000000008",
+          "start_tick": 10013,
+          "status": "OK",
+          "trace_id": "e443169117a184f91186b401133b20be"
+        },
+        {
+          "end_tick": 10016,
+          "error_kind": null,
+          "operation": "lookup_invoice",
+          "parent_id": "0000000000000008",
+          "service": "ledger-db",
+          "span_id": "0000000000000009",
+          "start_tick": 10014,
+          "status": "OK",
+          "trace_id": "e443169117a184f91186b401133b20be"
+        },
+        {
+          "end_tick": 10028,
+          "error_kind": "dependency",
+          "operation": "order",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "000000000000000a",
+          "start_tick": 10018,
+          "status": "ERROR",
+          "trace_id": "56acd2f85500d246e0851f77035f8b44"
+        },
+        {
+          "end_tick": 10021,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "000000000000000a",
+          "service": "identity",
+          "span_id": "000000000000000b",
+          "start_tick": 10019,
+          "status": "OK",
+          "trace_id": "56acd2f85500d246e0851f77035f8b44"
+        },
+        {
+          "end_tick": 10027,
+          "error_kind": "dependency",
+          "operation": "quote_and_reserve",
+          "parent_id": "000000000000000a",
+          "service": "orders",
+          "span_id": "000000000000000c",
+          "start_tick": 10021,
+          "status": "ERROR",
+          "trace_id": "56acd2f85500d246e0851f77035f8b44"
+        },
+        {
+          "end_tick": 10026,
+          "error_kind": "dependency",
+          "operation": "calculate",
+          "parent_id": "000000000000000c",
+          "service": "pricing",
+          "span_id": "000000000000000d",
+          "start_tick": 10022,
+          "status": "ERROR",
+          "trace_id": "56acd2f85500d246e0851f77035f8b44"
+        }
+      ],
+      "split": "holdout",
+      "truth": null
+    },
+    {
+      "id": "holdout-multiple",
+      "injected_fault": [
+        "catalog_parse",
+        "db_schema"
+      ],
+      "mask": [],
+      "result": {
+        "baseline_top": "gateway",
+        "coverage_note": "Structural completeness only; absent unobserved spans cannot be proven complete without a trusted collection manifest.",
+        "edges": [
+          {
+            "callee": "ledger-db",
+            "caller": "billing",
+            "calls": 1,
+            "errors": 1,
+            "first_tick": 11014,
+            "last_tick": 11016
+          },
+          {
+            "callee": "billing",
+            "caller": "gateway",
+            "calls": 1,
+            "errors": 1,
+            "first_tick": 11013,
+            "last_tick": 11017
+          },
+          {
+            "callee": "identity",
+            "caller": "gateway",
+            "calls": 2,
+            "errors": 0,
+            "first_tick": 11001,
+            "last_tick": 11013
+          },
+          {
+            "callee": "orders",
+            "caller": "gateway",
+            "calls": 1,
+            "errors": 1,
+            "first_tick": 11003,
+            "last_tick": 11009
+          },
+          {
+            "callee": "pricing",
+            "caller": "orders",
+            "calls": 1,
+            "errors": 1,
+            "first_tick": 11004,
+            "last_tick": 11008
+          },
+          {
+            "callee": "catalog",
+            "caller": "pricing",
+            "calls": 1,
+            "errors": 1,
+            "first_tick": 11005,
+            "last_tick": 11007
+          }
+        ],
+        "hypotheses": [
+          {
+            "affected_traces": 1,
+            "first_local_tick": 11005,
+            "local_errors": 1,
+            "propagated_errors": 0,
+            "reference_local_errors": 0,
+            "score": 6,
+            "service": "catalog",
+            "witnesses": [
+              {
+                "error_kind": "ValueError",
+                "span_id": "0000000000000005",
+                "tick": 11005,
+                "trace_id": "8597f1e3043654da36e26467d59c6c6b"
+              }
+            ]
+          },
+          {
+            "affected_traces": 1,
+            "first_local_tick": 11014,
+            "local_errors": 1,
+            "propagated_errors": 0,
+            "reference_local_errors": 0,
+            "score": 6,
+            "service": "ledger-db",
+            "witnesses": [
+              {
+                "error_kind": "OperationalError",
+                "span_id": "0000000000000009",
+                "tick": 11014,
+                "trace_id": "72b209306c1a1031b9b3dbec63cf58b0"
+              }
+            ]
+          },
+          {
+            "affected_traces": 0,
+            "first_local_tick": null,
+            "local_errors": 0,
+            "propagated_errors": 1,
+            "reference_local_errors": 0,
+            "score": -1,
+            "service": "billing",
+            "witnesses": []
+          },
+          {
+            "affected_traces": 0,
+            "first_local_tick": null,
+            "local_errors": 0,
+            "propagated_errors": 1,
+            "reference_local_errors": 0,
+            "score": -1,
+            "service": "orders",
+            "witnesses": []
+          },
+          {
+            "affected_traces": 0,
+            "first_local_tick": null,
+            "local_errors": 0,
+            "propagated_errors": 1,
+            "reference_local_errors": 0,
+            "score": -1,
+            "service": "pricing",
+            "witnesses": []
+          },
+          {
+            "affected_traces": 0,
+            "first_local_tick": null,
+            "local_errors": 0,
+            "propagated_errors": 2,
+            "reference_local_errors": 0,
+            "score": -2,
+            "service": "gateway",
+            "witnesses": []
+          }
+        ],
+        "leaf_baseline_top": "catalog",
+        "missing_parents": [],
+        "nodes": [
+          {
+            "calls": 1,
+            "errors": 1,
+            "service": "billing"
+          },
+          {
+            "calls": 1,
+            "errors": 1,
+            "service": "catalog"
+          },
+          {
+            "calls": 2,
+            "errors": 2,
+            "service": "gateway"
+          },
+          {
+            "calls": 2,
+            "errors": 0,
+            "service": "identity"
+          },
+          {
+            "calls": 1,
+            "errors": 1,
+            "service": "ledger-db"
+          },
+          {
+            "calls": 1,
+            "errors": 1,
+            "service": "orders"
+          },
+          {
+            "calls": 1,
+            "errors": 1,
+            "service": "pricing"
+          }
+        ],
+        "rootless_traces": [],
+        "selected": null,
+        "span_count": 9,
+        "status": "INSUFFICIENT_OR_AMBIGUOUS",
+        "timeline": [
+          {
+            "end_tick": 11010,
+            "local_error_services": [
+              "catalog"
+            ],
+            "route": "order",
+            "start_tick": 11000,
+            "status": "ERROR",
+            "trace_id": "8597f1e3043654da36e26467d59c6c6b"
+          },
+          {
+            "end_tick": 11018,
+            "local_error_services": [
+              "ledger-db"
+            ],
+            "route": "invoice",
+            "start_tick": 11010,
+            "status": "ERROR",
+            "trace_id": "72b209306c1a1031b9b3dbec63cf58b0"
+          }
+        ],
+        "trace_count": 2,
+        "trace_digest": "dbe2d7dbd94e99f609d03e35d3345dc6c0176fe159eeb76e353a0b94d111b881",
+        "unresolved_dependency_errors": [],
+        "visibility_issues": []
+      },
+      "spans": [
+        {
+          "end_tick": 11010,
+          "error_kind": "dependency",
+          "operation": "order",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000001",
+          "start_tick": 11000,
+          "status": "ERROR",
+          "trace_id": "8597f1e3043654da36e26467d59c6c6b"
+        },
+        {
+          "end_tick": 11003,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "0000000000000001",
+          "service": "identity",
+          "span_id": "0000000000000002",
+          "start_tick": 11001,
+          "status": "OK",
+          "trace_id": "8597f1e3043654da36e26467d59c6c6b"
+        },
+        {
+          "end_tick": 11009,
+          "error_kind": "dependency",
+          "operation": "quote_and_reserve",
+          "parent_id": "0000000000000001",
+          "service": "orders",
+          "span_id": "0000000000000003",
+          "start_tick": 11003,
+          "status": "ERROR",
+          "trace_id": "8597f1e3043654da36e26467d59c6c6b"
+        },
+        {
+          "end_tick": 11008,
+          "error_kind": "dependency",
+          "operation": "calculate",
+          "parent_id": "0000000000000003",
+          "service": "pricing",
+          "span_id": "0000000000000004",
+          "start_tick": 11004,
+          "status": "ERROR",
+          "trace_id": "8597f1e3043654da36e26467d59c6c6b"
+        },
+        {
+          "end_tick": 11007,
+          "error_kind": "ValueError",
+          "operation": "parse_price",
+          "parent_id": "0000000000000004",
+          "service": "catalog",
+          "span_id": "0000000000000005",
+          "start_tick": 11005,
+          "status": "ERROR",
+          "trace_id": "8597f1e3043654da36e26467d59c6c6b"
+        },
+        {
+          "end_tick": 11018,
+          "error_kind": "dependency",
+          "operation": "invoice",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000006",
+          "start_tick": 11010,
+          "status": "ERROR",
+          "trace_id": "72b209306c1a1031b9b3dbec63cf58b0"
+        },
+        {
+          "end_tick": 11013,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "0000000000000006",
+          "service": "identity",
+          "span_id": "0000000000000007",
+          "start_tick": 11011,
+          "status": "OK",
+          "trace_id": "72b209306c1a1031b9b3dbec63cf58b0"
+        },
+        {
+          "end_tick": 11017,
+          "error_kind": "dependency",
+          "operation": "prepare_invoice",
+          "parent_id": "0000000000000006",
+          "service": "billing",
+          "span_id": "0000000000000008",
+          "start_tick": 11013,
+          "status": "ERROR",
+          "trace_id": "72b209306c1a1031b9b3dbec63cf58b0"
+        },
+        {
+          "end_tick": 11016,
+          "error_kind": "OperationalError",
+          "operation": "lookup_invoice",
+          "parent_id": "0000000000000008",
+          "service": "ledger-db",
+          "span_id": "0000000000000009",
+          "start_tick": 11014,
+          "status": "ERROR",
+          "trace_id": "72b209306c1a1031b9b3dbec63cf58b0"
+        }
+      ],
+      "split": "holdout",
+      "truth": null
+    },
+    {
+      "id": "holdout-healthy",
+      "injected_fault": "healthy",
+      "mask": [],
+      "result": {
+        "baseline_top": null,
+        "coverage_note": "Structural completeness only; absent unobserved spans cannot be proven complete without a trusted collection manifest.",
+        "edges": [
+          {
+            "callee": "ledger-db",
+            "caller": "billing",
+            "calls": 1,
+            "errors": 0,
+            "first_tick": 12018,
+            "last_tick": 12020
+          },
+          {
+            "callee": "billing",
+            "caller": "gateway",
+            "calls": 1,
+            "errors": 0,
+            "first_tick": 12017,
+            "last_tick": 12021
+          },
+          {
+            "callee": "dispatch",
+            "caller": "gateway",
+            "calls": 2,
+            "errors": 0,
+            "first_tick": 12011,
+            "last_tick": 12035
+          },
+          {
+            "callee": "identity",
+            "caller": "gateway",
+            "calls": 3,
+            "errors": 0,
+            "first_tick": 12001,
+            "last_tick": 12025
+          },
+          {
+            "callee": "orders",
+            "caller": "gateway",
+            "calls": 2,
+            "errors": 0,
+            "first_tick": 12003,
+            "last_tick": 12033
+          },
+          {
+            "callee": "inventory",
+            "caller": "orders",
+            "calls": 2,
+            "errors": 0,
+            "first_tick": 12008,
+            "last_tick": 12032
+          },
+          {
+            "callee": "pricing",
+            "caller": "orders",
+            "calls": 2,
+            "errors": 0,
+            "first_tick": 12004,
+            "last_tick": 12030
+          },
+          {
+            "callee": "catalog",
+            "caller": "pricing",
+            "calls": 2,
+            "errors": 0,
+            "first_tick": 12005,
+            "last_tick": 12029
+          }
+        ],
+        "hypotheses": [],
+        "leaf_baseline_top": null,
+        "missing_parents": [],
+        "nodes": [
+          {
+            "calls": 1,
+            "errors": 0,
+            "service": "billing"
+          },
+          {
+            "calls": 2,
+            "errors": 0,
+            "service": "catalog"
+          },
+          {
+            "calls": 2,
+            "errors": 0,
+            "service": "dispatch"
+          },
+          {
+            "calls": 3,
+            "errors": 0,
+            "service": "gateway"
+          },
+          {
+            "calls": 3,
+            "errors": 0,
+            "service": "identity"
+          },
+          {
+            "calls": 2,
+            "errors": 0,
+            "service": "inventory"
+          },
+          {
+            "calls": 1,
+            "errors": 0,
+            "service": "ledger-db"
+          },
+          {
+            "calls": 2,
+            "errors": 0,
+            "service": "orders"
+          },
+          {
+            "calls": 2,
+            "errors": 0,
+            "service": "pricing"
+          }
+        ],
+        "rootless_traces": [],
+        "selected": null,
+        "span_count": 18,
+        "status": "NO_ERROR_OBSERVED",
+        "timeline": [
+          {
+            "end_tick": 12014,
+            "local_error_services": [],
+            "route": "order",
+            "start_tick": 12000,
+            "status": "OK",
+            "trace_id": "c5d1866aabc15dda07995e73b08c4ccb"
+          },
+          {
+            "end_tick": 12022,
+            "local_error_services": [],
+            "route": "invoice",
+            "start_tick": 12014,
+            "status": "OK",
+            "trace_id": "cd2f9592dc3efbbc148f88843b421cbc"
+          },
+          {
+            "end_tick": 12036,
+            "local_error_services": [],
+            "route": "order",
+            "start_tick": 12022,
+            "status": "OK",
+            "trace_id": "b4ddf96603ae643705e3b9a86d4db2d8"
+          }
+        ],
+        "trace_count": 3,
+        "trace_digest": "7fb9e2b85302969bbebc5cdd1718c239ce6bdfc5279b3ca2cb6774a7c9d89239",
+        "unresolved_dependency_errors": [],
+        "visibility_issues": []
+      },
+      "spans": [
+        {
+          "end_tick": 12014,
+          "error_kind": null,
+          "operation": "order",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000001",
+          "start_tick": 12000,
+          "status": "OK",
+          "trace_id": "c5d1866aabc15dda07995e73b08c4ccb"
+        },
+        {
+          "end_tick": 12003,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "0000000000000001",
+          "service": "identity",
+          "span_id": "0000000000000002",
+          "start_tick": 12001,
+          "status": "OK",
+          "trace_id": "c5d1866aabc15dda07995e73b08c4ccb"
+        },
+        {
+          "end_tick": 12011,
+          "error_kind": null,
+          "operation": "quote_and_reserve",
+          "parent_id": "0000000000000001",
+          "service": "orders",
+          "span_id": "0000000000000003",
+          "start_tick": 12003,
+          "status": "OK",
+          "trace_id": "c5d1866aabc15dda07995e73b08c4ccb"
+        },
+        {
+          "end_tick": 12008,
+          "error_kind": null,
+          "operation": "calculate",
+          "parent_id": "0000000000000003",
+          "service": "pricing",
+          "span_id": "0000000000000004",
+          "start_tick": 12004,
+          "status": "OK",
+          "trace_id": "c5d1866aabc15dda07995e73b08c4ccb"
+        },
+        {
+          "end_tick": 12007,
+          "error_kind": null,
+          "operation": "parse_price",
+          "parent_id": "0000000000000004",
+          "service": "catalog",
+          "span_id": "0000000000000005",
+          "start_tick": 12005,
+          "status": "OK",
+          "trace_id": "c5d1866aabc15dda07995e73b08c4ccb"
+        },
+        {
+          "end_tick": 12010,
+          "error_kind": null,
+          "operation": "lookup_stock",
+          "parent_id": "0000000000000003",
+          "service": "inventory",
+          "span_id": "0000000000000006",
+          "start_tick": 12008,
+          "status": "OK",
+          "trace_id": "c5d1866aabc15dda07995e73b08c4ccb"
+        },
+        {
+          "end_tick": 12013,
+          "error_kind": null,
+          "operation": "confirm_ack",
+          "parent_id": "0000000000000001",
+          "service": "dispatch",
+          "span_id": "0000000000000007",
+          "start_tick": 12011,
+          "status": "OK",
+          "trace_id": "c5d1866aabc15dda07995e73b08c4ccb"
+        },
+        {
+          "end_tick": 12022,
+          "error_kind": null,
+          "operation": "invoice",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "0000000000000008",
+          "start_tick": 12014,
+          "status": "OK",
+          "trace_id": "cd2f9592dc3efbbc148f88843b421cbc"
+        },
+        {
+          "end_tick": 12017,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "0000000000000008",
+          "service": "identity",
+          "span_id": "0000000000000009",
+          "start_tick": 12015,
+          "status": "OK",
+          "trace_id": "cd2f9592dc3efbbc148f88843b421cbc"
+        },
+        {
+          "end_tick": 12021,
+          "error_kind": null,
+          "operation": "prepare_invoice",
+          "parent_id": "0000000000000008",
+          "service": "billing",
+          "span_id": "000000000000000a",
+          "start_tick": 12017,
+          "status": "OK",
+          "trace_id": "cd2f9592dc3efbbc148f88843b421cbc"
+        },
+        {
+          "end_tick": 12020,
+          "error_kind": null,
+          "operation": "lookup_invoice",
+          "parent_id": "000000000000000a",
+          "service": "ledger-db",
+          "span_id": "000000000000000b",
+          "start_tick": 12018,
+          "status": "OK",
+          "trace_id": "cd2f9592dc3efbbc148f88843b421cbc"
+        },
+        {
+          "end_tick": 12036,
+          "error_kind": null,
+          "operation": "order",
+          "parent_id": null,
+          "service": "gateway",
+          "span_id": "000000000000000c",
+          "start_tick": 12022,
+          "status": "OK",
+          "trace_id": "b4ddf96603ae643705e3b9a86d4db2d8"
+        },
+        {
+          "end_tick": 12025,
+          "error_kind": null,
+          "operation": "verify_scope",
+          "parent_id": "000000000000000c",
+          "service": "identity",
+          "span_id": "000000000000000d",
+          "start_tick": 12023,
+          "status": "OK",
+          "trace_id": "b4ddf96603ae643705e3b9a86d4db2d8"
+        },
+        {
+          "end_tick": 12033,
+          "error_kind": null,
+          "operation": "quote_and_reserve",
+          "parent_id": "000000000000000c",
+          "service": "orders",
+          "span_id": "000000000000000e",
+          "start_tick": 12025,
+          "status": "OK",
+          "trace_id": "b4ddf96603ae643705e3b9a86d4db2d8"
+        },
+        {
+          "end_tick": 12030,
+          "error_kind": null,
+          "operation": "calculate",
+          "parent_id": "000000000000000e",
+          "service": "pricing",
+          "span_id": "000000000000000f",
+          "start_tick": 12026,
+          "status": "OK",
+          "trace_id": "b4ddf96603ae643705e3b9a86d4db2d8"
+        },
+        {
+          "end_tick": 12029,
+          "error_kind": null,
+          "operation": "parse_price",
+          "parent_id": "000000000000000f",
+          "service": "catalog",
+          "span_id": "0000000000000010",
+          "start_tick": 12027,
+          "status": "OK",
+          "trace_id": "b4ddf96603ae643705e3b9a86d4db2d8"
+        },
+        {
+          "end_tick": 12032,
+          "error_kind": null,
+          "operation": "lookup_stock",
+          "parent_id": "000000000000000e",
+          "service": "inventory",
+          "span_id": "0000000000000011",
+          "start_tick": 12030,
+          "status": "OK",
+          "trace_id": "b4ddf96603ae643705e3b9a86d4db2d8"
+        },
+        {
+          "end_tick": 12035,
+          "error_kind": null,
+          "operation": "confirm_ack",
+          "parent_id": "000000000000000c",
+          "service": "dispatch",
+          "span_id": "0000000000000012",
+          "start_tick": 12033,
+          "status": "OK",
+          "trace_id": "b4ddf96603ae643705e3b9a86d4db2d8"
+        }
+      ],
+      "split": "holdout",
+      "truth": null
+    },
+    {
+      "id": "audit-rootless-ok",
+      "injected_fault": "missing ancestry",
+      "mask": [],
+      "result": {
+        "baseline_top": null,
+        "coverage_note": "Structural completeness only; absent unobserved spans cannot be proven complete without a trusted collection manifest.",
+        "edges": [],
+        "hypotheses": [],
+        "leaf_baseline_top": null,
+        "missing_parents": [
+          [
+            "11111111111111111111111111111111",
+            "1111111111111111"
+          ]
+        ],
+        "nodes": [
+          {
+            "calls": 1,
+            "errors": 0,
+            "service": "api"
+          }
+        ],
+        "rootless_traces": [
+          "11111111111111111111111111111111"
+        ],
+        "selected": null,
+        "span_count": 1,
+        "status": "INSUFFICIENT_OR_AMBIGUOUS",
+        "timeline": [
+          {
+            "end_tick": 10,
+            "local_error_services": [],
+            "route": null,
+            "start_tick": 1,
+            "status": "UNKNOWN",
+            "trace_id": "11111111111111111111111111111111"
+          }
+        ],
+        "trace_count": 1,
+        "trace_digest": "7cbfaaff26e22751f7f1d0e855902cfcb541242c43cde0f4cce25901bec59d79",
+        "unresolved_dependency_errors": [],
+        "visibility_issues": [
+          "missing_parent",
+          "rootless_trace"
+        ]
+      },
+      "spans": [
+        {
+          "end_tick": 10,
+          "error_kind": null,
+          "operation": "request",
+          "parent_id": "2222222222222222",
+          "service": "api",
+          "span_id": "1111111111111111",
+          "start_tick": 1,
+          "status": "OK",
+          "trace_id": "11111111111111111111111111111111"
+        }
+      ],
+      "split": "audit",
+      "truth": null
+    }
+  ],
+  "digest": "7273a5e373376226163efef2b39078af23d17aedca899a5eb4d6757b0577da86",
+  "metrics": {
+    "atlas_top1": 6,
+    "baseline_top1": 0,
+    "correct_no_hypothesis": 3,
+    "holdout_faults": 6,
+    "leaf_baseline_top1": 6,
+    "negative_cases": 3
+  },
+  "scope": "Actual instrumented local Python and SQLite operations; logical ticks, not elapsed time; synthetic controlled faults; no external traffic or independent holdout author."
+}

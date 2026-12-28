@@ -1,0 +1,142 @@
+{
+  "method": "ridge least squares, candidate build+write wall time, fixed lambda=.03",
+  "coefficients": {
+    "incremental": [
+      -32.2935294228552,
+      161.86416777803535,
+      255.8853922920921,
+      9.160350088053093,
+      40.38559508226013
+    ],
+    "full": [
+      94.51327256719581,
+      38.277987008549005,
+      51.697146526899736,
+      1.4819584106535453,
+      64.52503452503491
+    ]
+  },
+  "features": [
+    "intercept",
+    "affected_features/10800",
+    "accounts/120",
+    "direct_keys/10800",
+    "initial_events/100000"
+  ],
+  "training": [
+    {
+      "events": 10000,
+      "seed": 19,
+      "batch": 1,
+      "scope": {
+        "direct_keys": 2,
+        "affected_features": 60,
+        "accounts": 2,
+        "change_count": 1,
+        "initial_events": 10000
+      },
+      "incremental_ms": 3.831,
+      "full_ms": 104.693
+    },
+    {
+      "events": 10000,
+      "seed": 20,
+      "batch": 20,
+      "scope": {
+        "direct_keys": 40,
+        "affected_features": 918,
+        "accounts": 36,
+        "change_count": 20,
+        "initial_events": 10000
+      },
+      "incremental_ms": 48.033,
+      "full_ms": 110.463
+    },
+    {
+      "events": 10000,
+      "seed": 21,
+      "batch": 80,
+      "scope": {
+        "direct_keys": 159,
+        "affected_features": 3383,
+        "accounts": 88,
+        "change_count": 80,
+        "initial_events": 10000
+      },
+      "incremental_ms": 189.564,
+      "full_ms": 133.556
+    },
+    {
+      "events": 10000,
+      "seed": 22,
+      "batch": 180,
+      "scope": {
+        "direct_keys": 355,
+        "affected_features": 6279,
+        "accounts": 118,
+        "change_count": 180,
+        "initial_events": 10000
+      },
+      "incremental_ms": 324.444,
+      "full_ms": 195.905
+    },
+    {
+      "events": 100000,
+      "seed": 23,
+      "batch": 1,
+      "scope": {
+        "direct_keys": 2,
+        "affected_features": 45,
+        "accounts": 2,
+        "change_count": 1,
+        "initial_events": 100000
+      },
+      "incremental_ms": 2.25,
+      "full_ms": 171.717
+    },
+    {
+      "events": 100000,
+      "seed": 24,
+      "batch": 20,
+      "scope": {
+        "direct_keys": 40,
+        "affected_features": 996,
+        "accounts": 33,
+        "change_count": 20,
+        "initial_events": 100000
+      },
+      "incremental_ms": 66.303,
+      "full_ms": 159.767
+    },
+    {
+      "events": 100000,
+      "seed": 25,
+      "batch": 80,
+      "scope": {
+        "direct_keys": 156,
+        "affected_features": 3264,
+        "accounts": 87,
+        "change_count": 80,
+        "initial_events": 100000
+      },
+      "incremental_ms": 284.961,
+      "full_ms": 238.773
+    },
+    {
+      "events": 100000,
+      "seed": 26,
+      "batch": 180,
+      "scope": {
+        "direct_keys": 357,
+        "affected_features": 6098,
+        "accounts": 115,
+        "change_count": 180,
+        "initial_events": 100000
+      },
+      "incremental_ms": 341.959,
+      "full_ms": 207.096
+    }
+  ],
+  "static_threshold": 3000,
+  "holdout_used": false
+}

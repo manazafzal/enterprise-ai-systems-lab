@@ -1,0 +1,19 @@
+{
+  "invalid": 400,
+  "too_large": 400,
+  "wrong_type": 400,
+  "desktop": {
+    "state": "EXACT EQUALITY VERIFIED",
+    "versions": 6,
+    "result": "Version 6 \u00b7 batch\nExact oracle equality\nPASS\nImpacted feature rows\n4,616\nChanged source rows\n120\n\nDaily keys \u2192 trailing 7-day count \u2192 trailing 30-day amount. Snapshot 5 remains queryable. Original snapshot digest unchanged.\n\nMEASURE\nINCREMENTAL\nFULL ORACLE\nSource rows\n2,385\n100,001\nPrior rows / full output\n10,800\n10,800\nWall ms\n254.282\n54.643\nPython peak bytes\n2,461,908\n1,562,161\n\nEnd-to-end incl. full validation/hash: 546.96 ms. Recomputed 7-day: 1557 \u00b7 30-day: 4616.\n\nFirst impacted account 0 \u00b7 day 0 \u00b7 30-day forward window (bounded at day 89)\nInspect exact lineage and measurements",
+    "overflow": 0,
+    "errors": []
+  },
+  "mobile": {
+    "state": "EXACT EQUALITY VERIFIED",
+    "versions": 6,
+    "result": "Version 6 \u00b7 batch\nExact oracle equality\nPASS\nImpacted feature rows\n4,616\nChanged source rows\n120\n\nDaily keys \u2192 trailing 7-day count \u2192 trailing 30-day amount. Snapshot 5 remains queryable. Original snapshot digest unchanged.\n\nMEASURE\nINCREMENTAL\nFULL ORACLE\nSource rows\n358\n10,001\nPrior rows / full output\n10,800\n10,800\nWall ms\n273.895\n30.325\nPython peak bytes\n2,188,592\n1,596,953\n\nEnd-to-end incl. full validation/hash: 382.744 ms. Recomputed 7-day: 1557 \u00b7 30-day: 4616.\n\nFirst impacted account 0 \u00b7 day 0 \u00b7 30-day forward window (bounded at day 89)\nInspect exact lineage and measurements",
+    "overflow": 0,
+    "errors": []
+  }
+}

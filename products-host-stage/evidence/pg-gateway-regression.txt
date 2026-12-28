@@ -1,0 +1,13 @@
+PASS issued exact dual binding
+PASS forged/expired/foreign token, strict schema, 2 reviewers, same-key replay, different-key conflict, signed artifact tampering
+✔ AgentProof working API with verified local cryptographic token and actual PostgreSQL transaction (2315.848399ms)
+PASS local HTTP UI and actual issue/approve/execute API integration
+✔ loopback browser entry and actual HTTP issue, 2 approvals, execute (2097.479897ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2503.714426

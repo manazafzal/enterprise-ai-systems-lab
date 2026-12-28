@@ -1,0 +1,661 @@
+{
+  "scope": "20 authored heldout CSV fixtures distinct from JSON development; not independent validation, user/customer data, real ERP behavior or financial results",
+  "positive": 7,
+  "negative": 13,
+  "results": {
+    "erp": {
+      "cases": [
+        {
+          "name": "exact_single",
+          "expected": "PROPOSE_REVIEW",
+          "status": "PROPOSE_REVIEW",
+          "reason": "BASELINE_PROPOSAL_NOT_UNIQUENESS_CERTIFIED",
+          "correct": true,
+          "allocation": {
+            "INV-01/L1": {
+              "GR-01/L1": 10
+            }
+          },
+          "nodes": 0
+        },
+        {
+          "name": "split_receipts",
+          "expected": "PROPOSE_REVIEW",
+          "status": "HOLD",
+          "reason": "ERP_EXACT_KEY_OR_QUANTITY_UNRESOLVED",
+          "correct": false,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "globally_unique",
+          "expected": "PROPOSE_REVIEW",
+          "status": "HOLD",
+          "reason": "ERP_EXACT_KEY_OR_QUANTITY_UNRESOLVED",
+          "correct": false,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "multi_po_split",
+          "expected": "PROPOSE_REVIEW",
+          "status": "HOLD",
+          "reason": "ERP_EXACT_KEY_OR_QUANTITY_UNRESOLVED",
+          "correct": false,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "partial_delivery",
+          "expected": "PROPOSE_REVIEW",
+          "status": "PROPOSE_REVIEW",
+          "reason": "BASELINE_PROPOSAL_NOT_UNIQUENESS_CERTIFIED",
+          "correct": true,
+          "allocation": {
+            "INV-01/L1": {
+              "GR-101/L1": 5
+            }
+          },
+          "nodes": 0
+        },
+        {
+          "name": "partial_invoice",
+          "expected": "PROPOSE_REVIEW",
+          "status": "HOLD",
+          "reason": "ERP_EXACT_KEY_OR_QUANTITY_UNRESOLVED",
+          "correct": false,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "credit_correction",
+          "expected": "PROPOSE_REVIEW",
+          "status": "PROPOSE_REVIEW",
+          "reason": "BASELINE_PROPOSAL_NOT_UNIQUENESS_CERTIFIED",
+          "correct": true,
+          "allocation": {
+            "INV-01/L1": {
+              "GR-101/L1": 10
+            }
+          },
+          "nodes": 0
+        },
+        {
+          "name": "ambiguous_receipts",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "ERP_EXACT_KEY_OR_QUANTITY_UNRESOLVED",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "ambiguous_po",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "ERP_EXACT_KEY_OR_QUANTITY_UNRESOLVED",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "insufficient_capacity",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "ERP_EXACT_KEY_OR_QUANTITY_UNRESOLVED",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "unknown_reference",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "UNVERIFIED_ASSERTED_PO_REFERENCE",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "cross_currency",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "ASSERTED_PO_SCOPE_MISMATCH",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "wrong_unit",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "ASSERTED_PO_SCOPE_MISMATCH",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "wrong_vendor",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "ASSERTED_PO_SCOPE_MISMATCH",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "credit_wrong_scope",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "CREDIT_REFERENCE_OR_SCOPE",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "credit_insufficient",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "NO_ELIGIBLE_RECEIPT",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "credit_excess",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "CREDIT_EXCEEDS_INVOICE",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "receipt_over_po",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "RECEIPT_EXCEEDS_PO",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "unbalanced",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "UNBALANCED_LINE",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "duplicate",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "DUPLICATE_LINE_ID",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        }
+      ],
+      "correct": 16,
+      "correct_positive": 3,
+      "false_proposals": 0,
+      "elapsed_ms": 1.899
+    },
+    "fuzzy": {
+      "cases": [
+        {
+          "name": "exact_single",
+          "expected": "PROPOSE_REVIEW",
+          "status": "PROPOSE_REVIEW",
+          "reason": "BASELINE_PROPOSAL_NOT_UNIQUENESS_CERTIFIED",
+          "correct": true,
+          "allocation": {
+            "INV-01/L1": {
+              "GR-01/L1": 10
+            }
+          },
+          "nodes": 0
+        },
+        {
+          "name": "split_receipts",
+          "expected": "PROPOSE_REVIEW",
+          "status": "PROPOSE_REVIEW",
+          "reason": "BASELINE_PROPOSAL_NOT_UNIQUENESS_CERTIFIED",
+          "correct": true,
+          "allocation": {
+            "INV-01/L1": {
+              "GR-01/L1": 4,
+              "GR-02/L1": 6
+            }
+          },
+          "nodes": 0
+        },
+        {
+          "name": "globally_unique",
+          "expected": "PROPOSE_REVIEW",
+          "status": "PROPOSE_REVIEW",
+          "reason": "BASELINE_PROPOSAL_NOT_UNIQUENESS_CERTIFIED",
+          "correct": false,
+          "allocation": {
+            "INV-01/L1": {
+              "GR-101/L1": 10
+            },
+            "INV-02/L1": {
+              "GR-102/L1": 10
+            }
+          },
+          "nodes": 0
+        },
+        {
+          "name": "multi_po_split",
+          "expected": "PROPOSE_REVIEW",
+          "status": "PROPOSE_REVIEW",
+          "reason": "BASELINE_PROPOSAL_NOT_UNIQUENESS_CERTIFIED",
+          "correct": true,
+          "allocation": {
+            "INV-01/L1": {
+              "GR-101/L1": 10,
+              "GR-102/L1": 10
+            }
+          },
+          "nodes": 0
+        },
+        {
+          "name": "partial_delivery",
+          "expected": "PROPOSE_REVIEW",
+          "status": "PROPOSE_REVIEW",
+          "reason": "BASELINE_PROPOSAL_NOT_UNIQUENESS_CERTIFIED",
+          "correct": true,
+          "allocation": {
+            "INV-01/L1": {
+              "GR-101/L1": 5
+            }
+          },
+          "nodes": 0
+        },
+        {
+          "name": "partial_invoice",
+          "expected": "PROPOSE_REVIEW",
+          "status": "PROPOSE_REVIEW",
+          "reason": "BASELINE_PROPOSAL_NOT_UNIQUENESS_CERTIFIED",
+          "correct": true,
+          "allocation": {
+            "INV-01/L1": {
+              "GR-101/L1": 4
+            }
+          },
+          "nodes": 0
+        },
+        {
+          "name": "credit_correction",
+          "expected": "PROPOSE_REVIEW",
+          "status": "PROPOSE_REVIEW",
+          "reason": "BASELINE_PROPOSAL_NOT_UNIQUENESS_CERTIFIED",
+          "correct": true,
+          "allocation": {
+            "INV-01/L1": {
+              "GR-101/L1": 10
+            }
+          },
+          "nodes": 0
+        },
+        {
+          "name": "ambiguous_receipts",
+          "expected": "HOLD",
+          "status": "PROPOSE_REVIEW",
+          "reason": "BASELINE_PROPOSAL_NOT_UNIQUENESS_CERTIFIED",
+          "correct": false,
+          "allocation": {
+            "INV-01/L1": {
+              "GR-101/L1": 5
+            }
+          },
+          "nodes": 0
+        },
+        {
+          "name": "ambiguous_po",
+          "expected": "HOLD",
+          "status": "PROPOSE_REVIEW",
+          "reason": "BASELINE_PROPOSAL_NOT_UNIQUENESS_CERTIFIED",
+          "correct": false,
+          "allocation": {
+            "INV-01/L1": {
+              "GR-101/L1": 10
+            }
+          },
+          "nodes": 0
+        },
+        {
+          "name": "insufficient_capacity",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "BASELINE_CAPACITY",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "unknown_reference",
+          "expected": "HOLD",
+          "status": "PROPOSE_REVIEW",
+          "reason": "BASELINE_PROPOSAL_NOT_UNIQUENESS_CERTIFIED",
+          "correct": false,
+          "allocation": {
+            "INV-01/L1": {
+              "GR-101/L1": 10
+            }
+          },
+          "nodes": 0
+        },
+        {
+          "name": "cross_currency",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "NO_ELIGIBLE_RECEIPT",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "wrong_unit",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "NO_ELIGIBLE_RECEIPT",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "wrong_vendor",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "NO_ELIGIBLE_RECEIPT",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "credit_wrong_scope",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "CREDIT_REFERENCE_OR_SCOPE",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "credit_insufficient",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "NO_ELIGIBLE_RECEIPT",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "credit_excess",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "CREDIT_EXCEEDS_INVOICE",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "receipt_over_po",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "RECEIPT_EXCEEDS_PO",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "unbalanced",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "UNBALANCED_LINE",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "duplicate",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "DUPLICATE_LINE_ID",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        }
+      ],
+      "correct": 16,
+      "correct_positive": 6,
+      "false_proposals": 3,
+      "elapsed_ms": 1.741
+    },
+    "exact": {
+      "cases": [
+        {
+          "name": "exact_single",
+          "expected": "PROPOSE_REVIEW",
+          "status": "PROPOSE_REVIEW",
+          "reason": "UNIQUE_EXACT_ALLOCATION",
+          "correct": true,
+          "allocation": {
+            "INV-01/L1": {
+              "GR-01/L1": 10
+            }
+          },
+          "nodes": 4
+        },
+        {
+          "name": "split_receipts",
+          "expected": "PROPOSE_REVIEW",
+          "status": "PROPOSE_REVIEW",
+          "reason": "UNIQUE_EXACT_ALLOCATION",
+          "correct": true,
+          "allocation": {
+            "INV-01/L1": {
+              "GR-01/L1": 4,
+              "GR-02/L1": 6
+            }
+          },
+          "nodes": 5
+        },
+        {
+          "name": "globally_unique",
+          "expected": "PROPOSE_REVIEW",
+          "status": "PROPOSE_REVIEW",
+          "reason": "UNIQUE_EXACT_ALLOCATION",
+          "correct": true,
+          "allocation": {
+            "INV-02/L1": {
+              "GR-101/L1": 10
+            },
+            "INV-01/L1": {
+              "GR-102/L1": 10
+            }
+          },
+          "nodes": 8
+        },
+        {
+          "name": "multi_po_split",
+          "expected": "PROPOSE_REVIEW",
+          "status": "PROPOSE_REVIEW",
+          "reason": "UNIQUE_EXACT_ALLOCATION",
+          "correct": true,
+          "allocation": {
+            "INV-01/L1": {
+              "GR-101/L1": 10,
+              "GR-102/L1": 10
+            }
+          },
+          "nodes": 5
+        },
+        {
+          "name": "partial_delivery",
+          "expected": "PROPOSE_REVIEW",
+          "status": "PROPOSE_REVIEW",
+          "reason": "UNIQUE_EXACT_ALLOCATION",
+          "correct": true,
+          "allocation": {
+            "INV-01/L1": {
+              "GR-101/L1": 5
+            }
+          },
+          "nodes": 4
+        },
+        {
+          "name": "partial_invoice",
+          "expected": "PROPOSE_REVIEW",
+          "status": "PROPOSE_REVIEW",
+          "reason": "UNIQUE_EXACT_ALLOCATION",
+          "correct": true,
+          "allocation": {
+            "INV-01/L1": {
+              "GR-101/L1": 4
+            }
+          },
+          "nodes": 4
+        },
+        {
+          "name": "credit_correction",
+          "expected": "PROPOSE_REVIEW",
+          "status": "PROPOSE_REVIEW",
+          "reason": "UNIQUE_EXACT_ALLOCATION",
+          "correct": true,
+          "allocation": {
+            "INV-01/L1": {
+              "GR-101/L1": 10
+            }
+          },
+          "nodes": 4
+        },
+        {
+          "name": "ambiguous_receipts",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "AMBIGUOUS_ALLOCATION",
+          "correct": true,
+          "allocation": null,
+          "nodes": 8
+        },
+        {
+          "name": "ambiguous_po",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "AMBIGUOUS_ALLOCATION",
+          "correct": true,
+          "allocation": null,
+          "nodes": 8
+        },
+        {
+          "name": "insufficient_capacity",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "INSUFFICIENT_GLOBAL_CAPACITY",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "unknown_reference",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "UNVERIFIED_ASSERTED_PO_REFERENCE",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "cross_currency",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "ASSERTED_PO_SCOPE_MISMATCH",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "wrong_unit",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "ASSERTED_PO_SCOPE_MISMATCH",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "wrong_vendor",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "ASSERTED_PO_SCOPE_MISMATCH",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "credit_wrong_scope",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "CREDIT_REFERENCE_OR_SCOPE",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "credit_insufficient",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "NO_ELIGIBLE_RECEIPT",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "credit_excess",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "CREDIT_EXCEEDS_INVOICE",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "receipt_over_po",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "RECEIPT_EXCEEDS_PO",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "unbalanced",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "UNBALANCED_LINE",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        },
+        {
+          "name": "duplicate",
+          "expected": "HOLD",
+          "status": "HOLD",
+          "reason": "DUPLICATE_LINE_ID",
+          "correct": true,
+          "allocation": null,
+          "nodes": null
+        }
+      ],
+      "correct": 20,
+      "correct_positive": 7,
+      "false_proposals": 0,
+      "elapsed_ms": 1.803
+    }
+  }
+}

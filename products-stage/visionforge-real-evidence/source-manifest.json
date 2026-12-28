@@ -1,0 +1,729 @@
+{
+  "source": "AmazonScience/RobustAD",
+  "revision": "82c642b2d18be60f2dab104f8dd4dea1f4ccfacb",
+  "license": "CC BY 4.0",
+  "sample_seed": 92637,
+  "entries": [
+    {
+      "path": "MetalParts/metal_parts_data_dir_train/normal/Live_Normal_None_None_122.jpg",
+      "size": 376116,
+      "sha256": "9f2004c411a344efaf402025a84795724b79b5ac8df3242adc97cd52eb39955c",
+      "file": "train-normal-00.jpg",
+      "split": "train",
+      "label": 0,
+      "role": "train",
+      "listing_count": 180
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_train/normal/Live_Normal_None_None_123.jpg",
+      "size": 318517,
+      "sha256": "ce0902483e7342e1724468b0ee2f75b905ba72f1c6cf0a6cd2e6e01e03f66309",
+      "file": "train-normal-01.jpg",
+      "split": "train",
+      "label": 0,
+      "role": "train",
+      "listing_count": 180
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_train/normal/Live_Normal_None_None_17.jpg",
+      "size": 348454,
+      "sha256": "d77f96eae6e7e3852b6b9acfe7901571a9577acca157c7dd1855123b41015594",
+      "file": "train-normal-02.jpg",
+      "split": "train",
+      "label": 0,
+      "role": "train",
+      "listing_count": 180
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_train/normal/Live_Normal_None_None_45.jpg",
+      "size": 354697,
+      "sha256": "f387073f3470d59622d7b57fd209023eb6e924db89e9c17b61cf34214d77914f",
+      "file": "train-normal-03.jpg",
+      "split": "train",
+      "label": 0,
+      "role": "train",
+      "listing_count": 180
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_train/normal/Live_Normal_None_None_98.jpg",
+      "size": 355043,
+      "sha256": "ad1da4ffbcec26ad621dfb1a48db102d93ca6bd8461038ffc5afbe1df1a63791",
+      "file": "train-normal-04.jpg",
+      "split": "train",
+      "label": 0,
+      "role": "train",
+      "listing_count": 180
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_train/normal/Live_Normal_None_None_200.jpg",
+      "size": 385053,
+      "sha256": "45421f444fc8ce76d97d2e8a926371fc063f28fb9a0d0090a72d52ab1b2adeda",
+      "file": "train-normal-05.jpg",
+      "split": "train",
+      "label": 0,
+      "role": "train",
+      "listing_count": 180
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_train/normal/Live_Normal_None_None_19.jpg",
+      "size": 370352,
+      "sha256": "545899eb6883e275bb61a29861803ed378f4698b398de4215aa8350333d304da",
+      "file": "train-normal-06.jpg",
+      "split": "train",
+      "label": 0,
+      "role": "train",
+      "listing_count": 180
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_train/normal/Live_Normal_None_None_46.jpg",
+      "size": 318327,
+      "sha256": "57f36383961049b6f2e0cf70a66931637cb55cc52f9ea06904f2773b90fad99e",
+      "file": "train-normal-07.jpg",
+      "split": "train",
+      "label": 0,
+      "role": "train",
+      "listing_count": 180
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_train/normal/Live_Normal_None_None_81.jpg",
+      "size": 359780,
+      "sha256": "9741b18f8c98931ad05991a40541a7840fb000aba7a2bc8b17ed705b644dbe78",
+      "file": "train-normal-08.jpg",
+      "split": "train",
+      "label": 0,
+      "role": "train",
+      "listing_count": 180
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_train/normal/Live_Normal_None_None_185.jpg",
+      "size": 343101,
+      "sha256": "bebe383c0ed9135ca634efa30a8c4beaf938af127d44ff42e479ebec510e4d48",
+      "file": "train-normal-09.jpg",
+      "split": "train",
+      "label": 0,
+      "role": "train",
+      "listing_count": 180
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_train/normal/Live_Normal_None_None_136.jpg",
+      "size": 289843,
+      "sha256": "aa94f57f5a930072fb54d0df0f8c77db0abcabcf80bbca63063ee053b5310fd0",
+      "file": "train-normal-10.jpg",
+      "split": "train",
+      "label": 0,
+      "role": "train",
+      "listing_count": 180
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_train/normal/Live_Normal_None_None_11.jpg",
+      "size": 333532,
+      "sha256": "b15a5aa625dbebc61e70973beefa6f4844e1a7816a11e146d9e9db9971addfb8",
+      "file": "train-normal-11.jpg",
+      "split": "train",
+      "label": 0,
+      "role": "train",
+      "listing_count": 180
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_train/normal/Live_Normal_None_None_165.jpg",
+      "size": 302408,
+      "sha256": "5d0b46d8a0fea7ff2bace2f845f3e6a8dfa5b5076a38c60d127a8cd11e022706",
+      "file": "train-normal-12.jpg",
+      "split": "train",
+      "label": 0,
+      "role": "train",
+      "listing_count": 180
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_train/normal/Live_Normal_None_None_38.jpg",
+      "size": 340367,
+      "sha256": "8304dc957721af1cd360fed89a22e3eb28ca985c73fa4b41ca1a54205716ee35",
+      "file": "train-normal-13.jpg",
+      "split": "train",
+      "label": 0,
+      "role": "train",
+      "listing_count": 180
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_train/normal/Live_Normal_None_None_149.jpg",
+      "size": 382683,
+      "sha256": "a4e9a966e26aab7026ce441e53e3c21e3b796ea13528c66c8f37d46f91ec1c32",
+      "file": "train-normal-14.jpg",
+      "split": "train",
+      "label": 0,
+      "role": "train",
+      "listing_count": 180
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_train/normal/Live_Normal_None_None_50.jpg",
+      "size": 382628,
+      "sha256": "21f1a7ca16dc4dcc71ac52a6ed8d21cf0f53ad74f70e4bb365de0966e9fbc820",
+      "file": "train-normal-15.jpg",
+      "split": "train",
+      "label": 0,
+      "role": "train",
+      "listing_count": 180
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_train/normal/Live_Normal_None_None_100.jpg",
+      "size": 318817,
+      "sha256": "5beae1b1c486651f5c2ad95bb48a60115c876ac63a496ff04e6c2169c6358278",
+      "file": "train-normal-16.jpg",
+      "split": "train",
+      "label": 0,
+      "role": "calibration",
+      "listing_count": 180
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_train/normal/Live_Normal_None_None_183.jpg",
+      "size": 381310,
+      "sha256": "99d545532186f6788998308620499e5ed7dd893c9e54dbdfcd96fba5219ebcfa",
+      "file": "train-normal-17.jpg",
+      "split": "train",
+      "label": 0,
+      "role": "calibration",
+      "listing_count": 180
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_train/normal/Live_Normal_None_None_14.jpg",
+      "size": 345366,
+      "sha256": "9b209df60cac0dd520fdeb4abee9a4b31c1eff55dca7e084e867d1968cbcd08a",
+      "file": "train-normal-18.jpg",
+      "split": "train",
+      "label": 0,
+      "role": "calibration",
+      "listing_count": 180
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_train/normal/Live_Normal_None_None_199.jpg",
+      "size": 364067,
+      "sha256": "2764d42e2d6865ccc781abfd466737966d069256fea916033b89624ffbdd8739",
+      "file": "train-normal-19.jpg",
+      "split": "train",
+      "label": 0,
+      "role": "calibration",
+      "listing_count": 180
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_train/normal/Live_Normal_None_None_134.jpg",
+      "size": 349019,
+      "sha256": "ab8feec0a51ba1b45b767f91cc061dd112d3d6947f9d517816cb0c8b621be327",
+      "file": "train-normal-20.jpg",
+      "split": "train",
+      "label": 0,
+      "role": "calibration",
+      "listing_count": 180
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_train/normal/Live_Normal_None_None_85.jpg",
+      "size": 315018,
+      "sha256": "274c2fa504ebe4bf012e9e24735b3d204f363813f4fd148312b0b539a73955e5",
+      "file": "train-normal-21.jpg",
+      "split": "train",
+      "label": 0,
+      "role": "calibration",
+      "listing_count": 180
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_train/normal/Live_Normal_None_None_78.jpg",
+      "size": 355837,
+      "sha256": "e83b077a5bb5e415a5641dc83c181318fc12efa6726f0a03d4c8468dd256b787",
+      "file": "train-normal-22.jpg",
+      "split": "train",
+      "label": 0,
+      "role": "calibration",
+      "listing_count": 180
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_train/normal/Live_Normal_None_None_138.jpg",
+      "size": 342891,
+      "sha256": "f1fffe3c1fce585cdf113bd809713f2d93ba3061488ed705ad61dfe3789f9897",
+      "file": "train-normal-23.jpg",
+      "split": "train",
+      "label": 0,
+      "role": "calibration",
+      "listing_count": 180
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test0/normal/Live_Normal_None_None_40.jpg",
+      "size": 316839,
+      "sha256": "10e3e8ed7338cade85d0c32c61ddeac640a123bbe02d74cdd5176d1f8a4d71d4",
+      "file": "test0-normal-00.jpg",
+      "split": "test0",
+      "label": 0,
+      "role": "test",
+      "listing_count": 120
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test0/normal/Live_Normal_None_None_143.jpg",
+      "size": 303429,
+      "sha256": "8de105b7408c08d81b0a2f8518fba76cf5aa02b6db4d2cea7dfffc7921fc1202",
+      "file": "test0-normal-01.jpg",
+      "split": "test0",
+      "label": 0,
+      "role": "test",
+      "listing_count": 120
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test0/normal/Live_Normal_None_None_29.jpg",
+      "size": 312018,
+      "sha256": "2fabe84d2edb032bb440f84c9ec3d825e53040818ef225d8ee4d2f3ffb1b7b22",
+      "file": "test0-normal-02.jpg",
+      "split": "test0",
+      "label": 0,
+      "role": "test",
+      "listing_count": 120
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test0/normal/Live_Normal_None_None_111.jpg",
+      "size": 334896,
+      "sha256": "b9372839bace968dd3dbfa374ed524e0c65086fe20bae01f9ec7d5b53f138898",
+      "file": "test0-normal-03.jpg",
+      "split": "test0",
+      "label": 0,
+      "role": "test",
+      "listing_count": 120
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test0/normal/Live_Normal_None_None_71.jpg",
+      "size": 298713,
+      "sha256": "06b41d7274c9f70caa1c62a65575b89ed435ea1a3b2f1f6a026184c356037e7e",
+      "file": "test0-normal-04.jpg",
+      "split": "test0",
+      "label": 0,
+      "role": "test",
+      "listing_count": 120
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test0/normal/Live_Normal_None_None_134.jpg",
+      "size": 285933,
+      "sha256": "9714af5f03085a6fcfb6e81548893cb9543a386db1daf3959e22c49d02895ac3",
+      "file": "test0-normal-05.jpg",
+      "split": "test0",
+      "label": 0,
+      "role": "test",
+      "listing_count": 120
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test0/normal/Live_Normal_None_None_45.jpg",
+      "size": 339801,
+      "sha256": "61901394a028ddcd7f9c74954502a4ddb9df9bcf2e2314e0fd921f2f5c3782da",
+      "file": "test0-normal-06.jpg",
+      "split": "test0",
+      "label": 0,
+      "role": "test",
+      "listing_count": 120
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test0/normal/Live_Normal_None_None_137.jpg",
+      "size": 298082,
+      "sha256": "9853e1c19a18db5572470e82e2683e2a93d92f41fcf10e6e0c75ef8201c04f95",
+      "file": "test0-normal-07.jpg",
+      "split": "test0",
+      "label": 0,
+      "role": "test",
+      "listing_count": 120
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test0/anomaly/Live_Porosity_None_None_5.jpg",
+      "size": 348042,
+      "sha256": "47730c26dccfa0834c8e9bb071c5f7cbcc83519651b22e11a00d98ffead68901",
+      "file": "test0-anomaly-00.jpg",
+      "split": "test0",
+      "label": 1,
+      "role": "test",
+      "listing_count": 51
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test0/anomaly/Live_Chipping_None_None_6.jpg",
+      "size": 290019,
+      "sha256": "a1c678c2c5e9362749c4963873b42462ed00129085b190970e02b8decdb187cd",
+      "file": "test0-anomaly-01.jpg",
+      "split": "test0",
+      "label": 1,
+      "role": "test",
+      "listing_count": 51
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test0/anomaly/Live_Chipping_None_None_7.jpg",
+      "size": 323428,
+      "sha256": "89b48e09c4a19da0d9db8d27ef510eb2681c6f47b820e07af531eec0b562c90a",
+      "file": "test0-anomaly-02.jpg",
+      "split": "test0",
+      "label": 1,
+      "role": "test",
+      "listing_count": 51
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test0/anomaly/Live_Porosity_None_None_20.jpg",
+      "size": 367639,
+      "sha256": "f3ac4a8bd1d547ab54f3e9e31a9a6794f578e7adc81d686260605bd9a841e0da",
+      "file": "test0-anomaly-03.jpg",
+      "split": "test0",
+      "label": 1,
+      "role": "test",
+      "listing_count": 51
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test0/anomaly/Live_Chipping_&_Porosity_None_None_5.jpg",
+      "size": 337699,
+      "sha256": "62e561f1cd26abe8ebf541532c13cc1cdfcd3f32df237d1ca3f667559de97297",
+      "file": "test0-anomaly-04.jpg",
+      "split": "test0",
+      "label": 1,
+      "role": "test",
+      "listing_count": 51
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test0/anomaly/Live_Multiple_Chipping_None_None_7.jpg",
+      "size": 346331,
+      "sha256": "c4628c62675c41671db7467c6c0b3b2281bb913f2b4a75aaf04e534da6ff3649",
+      "file": "test0-anomaly-05.jpg",
+      "split": "test0",
+      "label": 1,
+      "role": "test",
+      "listing_count": 51
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test0/anomaly/Live_Multiple_Chipping_None_None_3.jpg",
+      "size": 376622,
+      "sha256": "f862306aa87c2c9115edfe7b17dfcde60227867da28189c459b308b9c25a9f49",
+      "file": "test0-anomaly-06.jpg",
+      "split": "test0",
+      "label": 1,
+      "role": "test",
+      "listing_count": 51
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test0/anomaly/Live_Chipping_&_Porosity_None_None_3.jpg",
+      "size": 320325,
+      "sha256": "c1f2280f3100ea24286a75c6f6d41d22450803b9c29ea5db8d091f1fc7965cca",
+      "file": "test0-anomaly-07.jpg",
+      "split": "test0",
+      "label": 1,
+      "role": "test",
+      "listing_count": 51
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test1/normal/Live_Normal_Lighting_Ambient_Light_Var_223.jpg",
+      "size": 363500,
+      "sha256": "71879cc71d42523e84374fecc1752cab65b217d1c944c35bbfb6037326822f08",
+      "file": "test1-normal-00.jpg",
+      "split": "test1",
+      "label": 0,
+      "role": "test",
+      "listing_count": 120
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test1/normal/Live_Normal_Lighting_Ambient_Light_Var_254.jpg",
+      "size": 312919,
+      "sha256": "e36dd26411f59a98aec8bdfedcb056aca61e870081d0740943672aa71545e58f",
+      "file": "test1-normal-01.jpg",
+      "split": "test1",
+      "label": 0,
+      "role": "test",
+      "listing_count": 120
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test1/normal/Live_Normal_Lighting_Ambient_Light_Var_226.jpg",
+      "size": 365457,
+      "sha256": "3470493b793cbf471b7dfa8acf834e4f39c14791b8e13dab47658f0cdb94fd3e",
+      "file": "test1-normal-02.jpg",
+      "split": "test1",
+      "label": 0,
+      "role": "test",
+      "listing_count": 120
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test1/normal/Live_Normal_Lighting_Ambient_Light_Var_289.jpg",
+      "size": 263528,
+      "sha256": "4a1cdb4d94885ac8c4745d8c659dc705657925101c2c76d10f712451628167bb",
+      "file": "test1-normal-03.jpg",
+      "split": "test1",
+      "label": 0,
+      "role": "test",
+      "listing_count": 120
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test1/normal/Live_Normal_Lighting_Ambient_Light_Var_277.jpg",
+      "size": 294535,
+      "sha256": "56ad3bec5ef19307a9e8f5988805de9bc495e0555b586fe4e51ea79c26a13b75",
+      "file": "test1-normal-04.jpg",
+      "split": "test1",
+      "label": 0,
+      "role": "test",
+      "listing_count": 120
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test1/normal/Live_Normal_Lighting_Ambient_Light_Var_274.jpg",
+      "size": 363924,
+      "sha256": "561b231bd2578d8a0c91cff603a8dad0ca3202dad7668a7813b93cee72b10f16",
+      "file": "test1-normal-05.jpg",
+      "split": "test1",
+      "label": 0,
+      "role": "test",
+      "listing_count": 120
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test1/normal/Live_Normal_Lighting_Ambient_Light_Var_213.jpg",
+      "size": 358404,
+      "sha256": "0de34f32a71bf0c54967548a8224ffb00d3934e89028188c60efb11a9236957e",
+      "file": "test1-normal-06.jpg",
+      "split": "test1",
+      "label": 0,
+      "role": "test",
+      "listing_count": 120
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test1/normal/Live_Normal_Lighting_Ambient_Light_Var_243.jpg",
+      "size": 293683,
+      "sha256": "9eb3138a85b10c77b36f5119f7d218b0dff7e2af53d8413e2f0d462761702358",
+      "file": "test1-normal-07.jpg",
+      "split": "test1",
+      "label": 0,
+      "role": "test",
+      "listing_count": 120
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test1/anomaly/Live_Chipping_Lighting_Ambient_Light_Var_27.jpg",
+      "size": 301859,
+      "sha256": "c54ed587679c32ecc3cdbd1e1c860bb5f7dd0fdb50db5db469dabf6aedfe8f25",
+      "file": "test1-anomaly-00.jpg",
+      "split": "test1",
+      "label": 1,
+      "role": "test",
+      "listing_count": 80
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test1/anomaly/Live_Multiple_Porosity_Lighting_Ambient_Light_Var_5.jpg",
+      "size": 299691,
+      "sha256": "b7cafd3e711695de1ec18fe7c8604b573331ce52791ea06ba5786f44ce78f33b",
+      "file": "test1-anomaly-01.jpg",
+      "split": "test1",
+      "label": 1,
+      "role": "test",
+      "listing_count": 80
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test1/anomaly/Live_Chipping_Lighting_Ambient_Light_Var_9.jpg",
+      "size": 294107,
+      "sha256": "a47c1796e347b786e54c5929128bdaf59b72db39e957c37552c103855064a08b",
+      "file": "test1-anomaly-02.jpg",
+      "split": "test1",
+      "label": 1,
+      "role": "test",
+      "listing_count": 80
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test1/anomaly/Live_Chipping_Lighting_Ambient_Light_Var_10.jpg",
+      "size": 335345,
+      "sha256": "91a6c0239f861d0215f36f4bb58eca561870fd037011a2df1f431c897666f150",
+      "file": "test1-anomaly-03.jpg",
+      "split": "test1",
+      "label": 1,
+      "role": "test",
+      "listing_count": 80
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test1/anomaly/Live_Chipping_Lighting_Ambient_Light_Var_29.jpg",
+      "size": 277746,
+      "sha256": "de50816f61bb3e1eb3751b68a59b98074c0171bf20f0e158789360f873904743",
+      "file": "test1-anomaly-04.jpg",
+      "split": "test1",
+      "label": 1,
+      "role": "test",
+      "listing_count": 80
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test1/anomaly/Live_Porosity_Lighting_Ambient_Light_Var_40.jpg",
+      "size": 326729,
+      "sha256": "16f8b7b38dc73eb03441fecf6485adedd04cc18fadc4d835855886300e638576",
+      "file": "test1-anomaly-05.jpg",
+      "split": "test1",
+      "label": 1,
+      "role": "test",
+      "listing_count": 80
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test1/anomaly/Live_Porosity_Lighting_Ambient_Light_Var_23.jpg",
+      "size": 334294,
+      "sha256": "71c626cd2b411cb0c4c1647409b294b587d0f49385ac630da5e8f950b3fc57f7",
+      "file": "test1-anomaly-06.jpg",
+      "split": "test1",
+      "label": 1,
+      "role": "test",
+      "listing_count": 80
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test1/anomaly/Live_Chipping_Lighting_Ambient_Light_Var_31.jpg",
+      "size": 365089,
+      "sha256": "91bb2984ec3582d802d6bf0e844fae2e4f240cc0df4c0bb513ea693ab3a56e49",
+      "file": "test1-anomaly-07.jpg",
+      "split": "test1",
+      "label": 1,
+      "role": "test",
+      "listing_count": 80
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test2/normal/Live_Normal_Position_+5%_to_-5%_87.jpg",
+      "size": 297472,
+      "sha256": "0ea4ed42f569dd7ebdc4d9cabd98152e987d385354048ce93a9b14e744e0a78a",
+      "file": "test2-normal-00.jpg",
+      "split": "test2",
+      "label": 0,
+      "role": "test",
+      "listing_count": 120
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test2/normal/Live_Normal_Position_+5%_to_-5%_27.jpg",
+      "size": 315552,
+      "sha256": "9b3bb0a818cdc159783386812f2a1a3c2085d2e345ad3344f1e5de25d07be4eb",
+      "file": "test2-normal-01.jpg",
+      "split": "test2",
+      "label": 0,
+      "role": "test",
+      "listing_count": 120
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test2/normal/Live_Normal_Position_+5%_to_-5%_130.jpg",
+      "size": 310345,
+      "sha256": "3ecab94b516046f172857e3b66c53bc45a68a42928eee5b8e2f304ba12fdeead",
+      "file": "test2-normal-02.jpg",
+      "split": "test2",
+      "label": 0,
+      "role": "test",
+      "listing_count": 120
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test2/normal/Live_Normal_Position_+5%_to_-5%_30.jpg",
+      "size": 300155,
+      "sha256": "79f7c822d011f569fb387c4619668979f58afa2bf02e34f197e7bf1b3a89bdd0",
+      "file": "test2-normal-03.jpg",
+      "split": "test2",
+      "label": 0,
+      "role": "test",
+      "listing_count": 120
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test2/normal/Live_Normal_Position_+5%_to_-5%_5.jpg",
+      "size": 305435,
+      "sha256": "45f10763f190207bfc23731addbad4fc6847b3c50f9c267d0c8bcbd7ceb99291",
+      "file": "test2-normal-04.jpg",
+      "split": "test2",
+      "label": 0,
+      "role": "test",
+      "listing_count": 120
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test2/normal/Live_Normal_Position_+5%_to_-5%_48.jpg",
+      "size": 365116,
+      "sha256": "98ebe2cc675e9e7a26dfc81b237db588bccbc0026efa5557ce4db595309b0b7e",
+      "file": "test2-normal-05.jpg",
+      "split": "test2",
+      "label": 0,
+      "role": "test",
+      "listing_count": 120
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test2/normal/Live_Normal_Position_+5%_to_-5%_103.jpg",
+      "size": 333124,
+      "sha256": "1060d78ec80343a95aca60224e5cb637769992e8a711daf89a12856526c6f588",
+      "file": "test2-normal-06.jpg",
+      "split": "test2",
+      "label": 0,
+      "role": "test",
+      "listing_count": 120
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test2/normal/Live_Normal_Position_+5%_to_-5%_122.jpg",
+      "size": 318870,
+      "sha256": "042325bb8d6df4eca6e5da774afa521603b2239cfe188326d6c0abefdf9e075c",
+      "file": "test2-normal-07.jpg",
+      "split": "test2",
+      "label": 0,
+      "role": "test",
+      "listing_count": 120
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test2/anomaly/Live_Chipping_&_Porosity_Position_+5%_to_-5%_8.jpg",
+      "size": 318704,
+      "sha256": "4b0d88def98d5ed7232f02310175562e592e54965cd70f162e8fb04a0f47b000",
+      "file": "test2-anomaly-00.jpg",
+      "split": "test2",
+      "label": 1,
+      "role": "test",
+      "listing_count": 80
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test2/anomaly/Live_Multiple_Chipping_Position_+5%_to_-5%_3.jpg",
+      "size": 378843,
+      "sha256": "cc3bda5dd9f9ef0a22f96b873496406693091b4ea72a3b3445e4342648bae243",
+      "file": "test2-anomaly-01.jpg",
+      "split": "test2",
+      "label": 1,
+      "role": "test",
+      "listing_count": 80
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test2/anomaly/Live_Porosity_Position_+5%_to_-5%_7.jpg",
+      "size": 312062,
+      "sha256": "1acaec41b8d9854a616609e82a8ea68d0353b0b01ff08f3ba7795f4505dc9c1c",
+      "file": "test2-anomaly-02.jpg",
+      "split": "test2",
+      "label": 1,
+      "role": "test",
+      "listing_count": 80
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test2/anomaly/Live_Multiple_Porosity_Position_+5%_to_-5%_10.jpg",
+      "size": 341658,
+      "sha256": "dbfdbcf6108a2dd8a5fbe4aee8c5b091243d4908434c5da0bb3215628c4aabf3",
+      "file": "test2-anomaly-03.jpg",
+      "split": "test2",
+      "label": 1,
+      "role": "test",
+      "listing_count": 80
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test2/anomaly/Live_Multiple_Chipping_Position_+5%_to_-5%_10.jpg",
+      "size": 333288,
+      "sha256": "8e20c1a27c4e637ddf48cdb20a59f1158134fac05c3940ab792c334edd2d31f4",
+      "file": "test2-anomaly-04.jpg",
+      "split": "test2",
+      "label": 1,
+      "role": "test",
+      "listing_count": 80
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test2/anomaly/Live_Chipping_Position_+5%_to_-5%_27.jpg",
+      "size": 307894,
+      "sha256": "5cfa9311e6c5e9ebb216f7bdac646643a3b091e542bb3f27d8e7d67f37d138a0",
+      "file": "test2-anomaly-05.jpg",
+      "split": "test2",
+      "label": 1,
+      "role": "test",
+      "listing_count": 80
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test2/anomaly/Live_Porosity_Position_+5%_to_-5%_35.jpg",
+      "size": 349466,
+      "sha256": "c66a0ba0f15e8f2bb2c9234dd7e3e78eb22a9afdfb80850bf81925380462d870",
+      "file": "test2-anomaly-06.jpg",
+      "split": "test2",
+      "label": 1,
+      "role": "test",
+      "listing_count": 80
+    },
+    {
+      "path": "MetalParts/metal_parts_data_dir_test2/anomaly/Live_Porosity_Position_+5%_to_-5%_8.jpg",
+      "size": 292090,
+      "sha256": "7fe27f7a5c4a649a9963b4e48fe787b979c007e04b3cfeac5bf241ccc3dd601e",
+      "file": "test2-anomaly-07.jpg",
+      "split": "test2",
+      "label": 1,
+      "role": "test",
+      "listing_count": 80
+    }
+  ],
+  "selection": "Seeded sample from each listed source folder; no images inspected before selection."
+}

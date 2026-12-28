@@ -1,0 +1,242 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "SupplyMesh local sandbox",
+    "version": "0.1"
+  },
+  "servers": [
+    {
+      "url": "http://127.0.0.1:8788"
+    }
+  ],
+  "paths": {
+    "/api/v1/health": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Local sandbox health"
+          }
+        }
+      }
+    },
+    "/api/v1/case": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Explicitly synthetic case manifest"
+          }
+        }
+      }
+    },
+    "/api/v1/optimize": {
+      "post": {
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "risk": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1,
+                    "default": 0.65
+                  },
+                  "service_floor": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1,
+                    "default": 0
+                  },
+                  "budget": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 100000
+                  },
+                  "suppliers": {
+                    "type": "object",
+                    "required": [
+                      "primary",
+                      "regional",
+                      "resilience"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "primary": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "qualified",
+                          "cost",
+                          "capacity",
+                          "lead"
+                        ],
+                        "properties": {
+                          "qualified": {
+                            "type": "boolean"
+                          },
+                          "cost": {
+                            "type": "number",
+                            "minimum": 0.01,
+                            "maximum": 1000
+                          },
+                          "capacity": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1000
+                          },
+                          "lead": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 6
+                          }
+                        }
+                      },
+                      "regional": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "qualified",
+                          "cost",
+                          "capacity",
+                          "lead"
+                        ],
+                        "properties": {
+                          "qualified": {
+                            "type": "boolean"
+                          },
+                          "cost": {
+                            "type": "number",
+                            "minimum": 0.01,
+                            "maximum": 1000
+                          },
+                          "capacity": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1000
+                          },
+                          "lead": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 6
+                          }
+                        }
+                      },
+                      "resilience": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "qualified",
+                          "cost",
+                          "capacity",
+                          "lead"
+                        ],
+                        "properties": {
+                          "qualified": {
+                            "type": "boolean"
+                          },
+                          "cost": {
+                            "type": "number",
+                            "minimum": 0.01,
+                            "maximum": 1000
+                          },
+                          "capacity": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1000
+                          },
+                          "lead": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 6
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OPTIMAL, INFEASIBLE, NOT_SOLVED or REVIEW; only OPTIMAL includes plan"
+          },
+          "400": {
+            "description": "Malformed or duplicate-key input"
+          },
+          "403": {
+            "description": "Cross origin not allowed"
+          },
+          "413": {
+            "description": "Body over 4096 bytes"
+          },
+          "415": {
+            "description": "Unsupported media type"
+          },
+          "429": {
+            "description": "Two active solves; retry later"
+          },
+          "500": {
+            "description": "Solver error; fail closed"
+          }
+        }
+      }
+    },
+    "/api/v1/review": {
+      "post": {
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "token",
+                  "digest",
+                  "decision"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "token": {
+                    "type": "string",
+                    "minLength": 32,
+                    "maxLength": 32
+                  },
+                  "digest": {
+                    "type": "string",
+                    "minLength": 64,
+                    "maxLength": 64
+                  },
+                  "decision": {
+                    "enum": [
+                      "accept_for_planning",
+                      "reject"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Local simulated review, memory-only; no purchase"
+          },
+          "400": {
+            "description": "Invalid review"
+          },
+          "403": {
+            "description": "Unknown/expired/mutated binding"
+          },
+          "409": {
+            "description": "Conflicting second review"
+          }
+        }
+      }
+    }
+  }
+}

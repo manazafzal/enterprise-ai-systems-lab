@@ -1,0 +1,4959 @@
+{
+  "cases": [
+    {
+      "case": {
+        "as_of": "2026-12-04T00:00:00Z",
+        "conversation_id": "case-dev-confirm",
+        "coverage_through": "2026-12-04T00:00:00Z",
+        "events": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "customer_confirmed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e3",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ],
+        "id": "dev-confirm",
+        "policy": {
+          "effective_from": "2026-11-01T00:00:00Z",
+          "effective_until": "2027-01-01T00:00:00Z",
+          "handoff_procedure": "billing-review",
+          "handoff_queue": "finance-team",
+          "resolution_window_hours": 48,
+          "version": "fixture-v2",
+          "window_basis": "latest_material_ai_answer"
+        }
+      },
+      "expected": "CUSTOMER_CONFIRMED",
+      "id": "dev-confirm",
+      "result": {
+        "baseline_status": "RESOLVED",
+        "case_digest": "aa79bb1fc7572565754aa5520dd090b0d60c7226aff942ba7e927056b57be562",
+        "case_id": "dev-confirm",
+        "conversation_id": "case-dev-confirm",
+        "crm_status": "crm_closed",
+        "engine_version": "2",
+        "evidence": [
+          {
+            "event": {
+              "actor": "assistant",
+              "at": "2026-12-01T00:01:00Z",
+              "id": "e1",
+              "kind": "ai_answer",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "assistant-fixture"
+            },
+            "event_digest": "2b3d07f32ab7fcfd1654c7c07fe0f13effcb9399a4488b5a2382f328698a7308"
+          },
+          {
+            "event": {
+              "actor": "customer",
+              "at": "2026-12-01T00:02:00Z",
+              "id": "e2",
+              "kind": "customer_confirmed",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "customer-fixture"
+            },
+            "event_digest": "69932ff1a0d5f6458ca3076f3d3ae90aa066f491f120ed958a9c6b3769105a74"
+          },
+          {
+            "event": {
+              "actor": "crm",
+              "at": "2026-12-01T00:05:00Z",
+              "id": "e3",
+              "kind": "crm_closed",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "crm-fixture"
+            },
+            "event_digest": "6bd6463fb2b550d4156dcc1d97f119924d597834a565e0624d8a2bdbbe0ab70a"
+          }
+        ],
+        "first_missing_evidence": null,
+        "gaps": [],
+        "normalized_event_count": 4,
+        "observation_window": {
+          "answer_at": "2026-12-01T00:01:00Z",
+          "basis": "latest_material_ai_answer",
+          "controlling_answer_id": "e1",
+          "coverage_through": "2026-12-04T00:00:00Z",
+          "elapsed": true,
+          "required_through": "2026-12-03T00:01:00Z"
+        },
+        "packet_digest": "88dc7100e5aae0ac079369b30d40ccb4512aab3592d4ba9e1a33043e7b1e4a28",
+        "policy_digest": "457c4fee5ab48efafb2c12d2fb24ef6ce01562487fdc49ac4d9805344f28fc2a",
+        "policy_version": "fixture-v2",
+        "reasons": [
+          "CUSTOMER_CONFIRMATION_OBSERVED"
+        ],
+        "review": "EVIDENCE_SUPPORTS_RECORDED_RESOLUTION",
+        "review_tasks": [],
+        "state": "CUSTOMER_CONFIRMED",
+        "timeline": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "customer_confirmed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e3",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ]
+      },
+      "split": "development"
+    },
+    {
+      "case": {
+        "as_of": "2026-12-04T00:00:00Z",
+        "conversation_id": "case-dev-assumed",
+        "coverage_through": "2026-12-04T00:00:00Z",
+        "events": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e2",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ],
+        "id": "dev-assumed",
+        "policy": {
+          "effective_from": "2026-11-01T00:00:00Z",
+          "effective_until": "2027-01-01T00:00:00Z",
+          "handoff_procedure": "billing-review",
+          "handoff_queue": "finance-team",
+          "resolution_window_hours": 48,
+          "version": "fixture-v2",
+          "window_basis": "latest_material_ai_answer"
+        }
+      },
+      "expected": "ASSUMED_NO_FURTHER_HELP",
+      "id": "dev-assumed",
+      "result": {
+        "baseline_status": "RESOLVED",
+        "case_digest": "5e47f433b5130a781dd66dd0e1c7c712e0a0195c942bf2c732824c98434b428c",
+        "case_id": "dev-assumed",
+        "conversation_id": "case-dev-assumed",
+        "crm_status": "crm_closed",
+        "engine_version": "2",
+        "evidence": [
+          {
+            "event": {
+              "actor": "assistant",
+              "at": "2026-12-01T00:01:00Z",
+              "id": "e1",
+              "kind": "ai_answer",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "assistant-fixture"
+            },
+            "event_digest": "2b3d07f32ab7fcfd1654c7c07fe0f13effcb9399a4488b5a2382f328698a7308"
+          },
+          {
+            "event": {
+              "actor": "crm",
+              "at": "2026-12-01T00:05:00Z",
+              "id": "e2",
+              "kind": "crm_closed",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "crm-fixture"
+            },
+            "event_digest": "eaea912b041fc9652bc9c8879c6d429a596613104eb217de15664f0ccfc289e7"
+          }
+        ],
+        "first_missing_evidence": {
+          "code": "WINDOW_ELAPSED_WITHOUT_OBSERVED_HELP",
+          "event_ids": [
+            "e1"
+          ],
+          "owner_role": "QA reviewer",
+          "required_evidence": "Explicit confirmation or independently verified human disposition, if claiming confirmation."
+        },
+        "gaps": [],
+        "normalized_event_count": 3,
+        "observation_window": {
+          "answer_at": "2026-12-01T00:01:00Z",
+          "basis": "latest_material_ai_answer",
+          "controlling_answer_id": "e1",
+          "coverage_through": "2026-12-04T00:00:00Z",
+          "elapsed": true,
+          "required_through": "2026-12-03T00:01:00Z"
+        },
+        "packet_digest": "f4af7a6d08ce150b756f28898f08623fb0c5b9a36fc41cfe6a4e3b76f73eef28",
+        "policy_digest": "457c4fee5ab48efafb2c12d2fb24ef6ce01562487fdc49ac4d9805344f28fc2a",
+        "policy_version": "fixture-v2",
+        "reasons": [
+          "WINDOW_ELAPSED_WITHOUT_OBSERVED_HELP",
+          "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION"
+        ],
+        "review": "REVIEW",
+        "review_tasks": [
+          {
+            "code": "WINDOW_ELAPSED_WITHOUT_OBSERVED_HELP",
+            "event_ids": [
+              "e1"
+            ],
+            "owner_role": "QA reviewer",
+            "required_evidence": "Explicit confirmation or independently verified human disposition, if claiming confirmation."
+          },
+          {
+            "code": "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION",
+            "event_ids": [
+              "e2"
+            ],
+            "owner_role": "QA reviewer",
+            "required_evidence": "Do not treat CRM closure as proof; inspect the primary missing requirement."
+          }
+        ],
+        "state": "ASSUMED_NO_FURTHER_HELP",
+        "timeline": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e2",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ]
+      },
+      "split": "development"
+    },
+    {
+      "case": {
+        "as_of": "2026-12-04T00:00:00Z",
+        "conversation_id": "case-dev-handoff",
+        "coverage_through": "2026-12-04T00:00:00Z",
+        "events": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "procedure_completed",
+            "procedure": "billing-review",
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "router",
+            "at": "2026-12-01T00:03:00Z",
+            "id": "e3",
+            "kind": "handoff_routed",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e2",
+            "source": "router-fixture"
+          },
+          {
+            "actor": "human",
+            "at": "2026-12-01T00:04:00Z",
+            "id": "e4",
+            "kind": "human_accepted",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e3",
+            "source": "human-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e5",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ],
+        "id": "dev-handoff",
+        "policy": {
+          "effective_from": "2026-11-01T00:00:00Z",
+          "effective_until": "2027-01-01T00:00:00Z",
+          "handoff_procedure": "billing-review",
+          "handoff_queue": "finance-team",
+          "resolution_window_hours": 48,
+          "version": "fixture-v2",
+          "window_basis": "latest_material_ai_answer"
+        }
+      },
+      "expected": "CONFIGURED_HANDOFF",
+      "id": "dev-handoff",
+      "result": {
+        "baseline_status": "RESOLVED",
+        "case_digest": "118dd0c0f2e21180c3dc2d8514de683f9c56daee5094496b5bdb97c422ebe165",
+        "case_id": "dev-handoff",
+        "conversation_id": "case-dev-handoff",
+        "crm_status": "crm_closed",
+        "engine_version": "2",
+        "evidence": [
+          {
+            "event": {
+              "actor": "assistant",
+              "at": "2026-12-01T00:02:00Z",
+              "id": "e2",
+              "kind": "procedure_completed",
+              "procedure": "billing-review",
+              "queue": null,
+              "ref": null,
+              "source": "assistant-fixture"
+            },
+            "event_digest": "1c29347f5366c85de810217bae4ec0bf1e0a2f5ebcba1a542d88c5418f130c65"
+          },
+          {
+            "event": {
+              "actor": "router",
+              "at": "2026-12-01T00:03:00Z",
+              "id": "e3",
+              "kind": "handoff_routed",
+              "procedure": null,
+              "queue": "finance-team",
+              "ref": "e2",
+              "source": "router-fixture"
+            },
+            "event_digest": "2353352b68d0aaa2a6a20eb306c4ef1d0d17c102f6a1c737bd3f6e449aa68391"
+          },
+          {
+            "event": {
+              "actor": "human",
+              "at": "2026-12-01T00:04:00Z",
+              "id": "e4",
+              "kind": "human_accepted",
+              "procedure": null,
+              "queue": "finance-team",
+              "ref": "e3",
+              "source": "human-fixture"
+            },
+            "event_digest": "6183c7a0a4025314871e7fe9408268eb4c8ff97ab4f0b46fc9497606fc6f81ff"
+          },
+          {
+            "event": {
+              "actor": "crm",
+              "at": "2026-12-01T00:05:00Z",
+              "id": "e5",
+              "kind": "crm_closed",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "crm-fixture"
+            },
+            "event_digest": "2ac60dbce889cb87aa5c1c479336a0fca1ec06ee5e10709885a203466a5a972c"
+          }
+        ],
+        "first_missing_evidence": {
+          "code": "LINKED_HANDOFF_ACCEPTANCE",
+          "event_ids": [
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "owner_role": "Queue owner",
+          "required_evidence": "Final disposition if reviewer is evaluating resolution rather than successful handoff."
+        },
+        "gaps": [],
+        "normalized_event_count": 6,
+        "observation_window": null,
+        "packet_digest": "468f66bcf8b2aad3660d3f590c26d793a9a33bd7d7db99361c1e069ba187b753",
+        "policy_digest": "457c4fee5ab48efafb2c12d2fb24ef6ce01562487fdc49ac4d9805344f28fc2a",
+        "policy_version": "fixture-v2",
+        "reasons": [
+          "LINKED_HANDOFF_ACCEPTANCE",
+          "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION"
+        ],
+        "review": "REVIEW",
+        "review_tasks": [
+          {
+            "code": "LINKED_HANDOFF_ACCEPTANCE",
+            "event_ids": [
+              "e2",
+              "e3",
+              "e4"
+            ],
+            "owner_role": "Queue owner",
+            "required_evidence": "Final disposition if reviewer is evaluating resolution rather than successful handoff."
+          },
+          {
+            "code": "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION",
+            "event_ids": [
+              "e5"
+            ],
+            "owner_role": "QA reviewer",
+            "required_evidence": "Do not treat CRM closure as proof; inspect the primary missing requirement."
+          }
+        ],
+        "state": "CONFIGURED_HANDOFF",
+        "timeline": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "procedure_completed",
+            "procedure": "billing-review",
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "router",
+            "at": "2026-12-01T00:03:00Z",
+            "id": "e3",
+            "kind": "handoff_routed",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e2",
+            "source": "router-fixture"
+          },
+          {
+            "actor": "human",
+            "at": "2026-12-01T00:04:00Z",
+            "id": "e4",
+            "kind": "human_accepted",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e3",
+            "source": "human-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e5",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ]
+      },
+      "split": "development"
+    },
+    {
+      "case": {
+        "as_of": "2026-12-04T00:00:00Z",
+        "conversation_id": "case-confirm-late",
+        "coverage_through": "2026-12-04T00:00:00Z",
+        "events": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "followup",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:03:00Z",
+            "id": "e3",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:04:00Z",
+            "id": "e4",
+            "kind": "customer_confirmed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e5",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ],
+        "id": "confirm-late",
+        "policy": {
+          "effective_from": "2026-11-01T00:00:00Z",
+          "effective_until": "2027-01-01T00:00:00Z",
+          "handoff_procedure": "billing-review",
+          "handoff_queue": "finance-team",
+          "resolution_window_hours": 48,
+          "version": "fixture-v2",
+          "window_basis": "latest_material_ai_answer"
+        }
+      },
+      "expected": "CUSTOMER_CONFIRMED",
+      "id": "confirm-late",
+      "result": {
+        "baseline_status": "RESOLVED",
+        "case_digest": "f3e77d3762eceb9860e58a474d10f6a4ae0ebccdea050a699ed8517a508891fd",
+        "case_id": "confirm-late",
+        "conversation_id": "case-confirm-late",
+        "crm_status": "crm_closed",
+        "engine_version": "2",
+        "evidence": [
+          {
+            "event": {
+              "actor": "assistant",
+              "at": "2026-12-01T00:03:00Z",
+              "id": "e3",
+              "kind": "ai_answer",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "assistant-fixture"
+            },
+            "event_digest": "e3d033ac731ecc2bc0e9eb28149ae564b1491709ca47d0477d58f3dda98cd0c5"
+          },
+          {
+            "event": {
+              "actor": "customer",
+              "at": "2026-12-01T00:04:00Z",
+              "id": "e4",
+              "kind": "customer_confirmed",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "customer-fixture"
+            },
+            "event_digest": "11d2cfc32413fa48356bc728c6523b37dd47181e90a995c789d66d34794c7882"
+          },
+          {
+            "event": {
+              "actor": "crm",
+              "at": "2026-12-01T00:05:00Z",
+              "id": "e5",
+              "kind": "crm_closed",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "crm-fixture"
+            },
+            "event_digest": "2ac60dbce889cb87aa5c1c479336a0fca1ec06ee5e10709885a203466a5a972c"
+          }
+        ],
+        "first_missing_evidence": null,
+        "gaps": [],
+        "normalized_event_count": 6,
+        "observation_window": {
+          "answer_at": "2026-12-01T00:03:00Z",
+          "basis": "latest_material_ai_answer",
+          "controlling_answer_id": "e3",
+          "coverage_through": "2026-12-04T00:00:00Z",
+          "elapsed": true,
+          "required_through": "2026-12-03T00:03:00Z"
+        },
+        "packet_digest": "b7c695265a3c5969f1d5a734040a275e04db0d4d85d870a9fd1367126322f702",
+        "policy_digest": "457c4fee5ab48efafb2c12d2fb24ef6ce01562487fdc49ac4d9805344f28fc2a",
+        "policy_version": "fixture-v2",
+        "reasons": [
+          "CUSTOMER_CONFIRMATION_OBSERVED"
+        ],
+        "review": "EVIDENCE_SUPPORTS_RECORDED_RESOLUTION",
+        "review_tasks": [],
+        "state": "CUSTOMER_CONFIRMED",
+        "timeline": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "followup",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:03:00Z",
+            "id": "e3",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:04:00Z",
+            "id": "e4",
+            "kind": "customer_confirmed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e5",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ]
+      },
+      "split": "holdout"
+    },
+    {
+      "case": {
+        "as_of": "2026-12-04T00:00:00Z",
+        "conversation_id": "case-silence",
+        "coverage_through": "2026-12-04T00:00:00Z",
+        "events": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e2",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ],
+        "id": "silence",
+        "policy": {
+          "effective_from": "2026-11-01T00:00:00Z",
+          "effective_until": "2027-01-01T00:00:00Z",
+          "handoff_procedure": "billing-review",
+          "handoff_queue": "finance-team",
+          "resolution_window_hours": 48,
+          "version": "fixture-v2",
+          "window_basis": "latest_material_ai_answer"
+        }
+      },
+      "expected": "ASSUMED_NO_FURTHER_HELP",
+      "id": "silence",
+      "result": {
+        "baseline_status": "RESOLVED",
+        "case_digest": "2349c6acca6ffcbd671c78204690e2bc4f3527b103afa378ad0bce70e86ef98b",
+        "case_id": "silence",
+        "conversation_id": "case-silence",
+        "crm_status": "crm_closed",
+        "engine_version": "2",
+        "evidence": [
+          {
+            "event": {
+              "actor": "assistant",
+              "at": "2026-12-01T00:01:00Z",
+              "id": "e1",
+              "kind": "ai_answer",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "assistant-fixture"
+            },
+            "event_digest": "2b3d07f32ab7fcfd1654c7c07fe0f13effcb9399a4488b5a2382f328698a7308"
+          },
+          {
+            "event": {
+              "actor": "crm",
+              "at": "2026-12-01T00:05:00Z",
+              "id": "e2",
+              "kind": "crm_closed",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "crm-fixture"
+            },
+            "event_digest": "eaea912b041fc9652bc9c8879c6d429a596613104eb217de15664f0ccfc289e7"
+          }
+        ],
+        "first_missing_evidence": {
+          "code": "WINDOW_ELAPSED_WITHOUT_OBSERVED_HELP",
+          "event_ids": [
+            "e1"
+          ],
+          "owner_role": "QA reviewer",
+          "required_evidence": "Explicit confirmation or independently verified human disposition, if claiming confirmation."
+        },
+        "gaps": [],
+        "normalized_event_count": 3,
+        "observation_window": {
+          "answer_at": "2026-12-01T00:01:00Z",
+          "basis": "latest_material_ai_answer",
+          "controlling_answer_id": "e1",
+          "coverage_through": "2026-12-04T00:00:00Z",
+          "elapsed": true,
+          "required_through": "2026-12-03T00:01:00Z"
+        },
+        "packet_digest": "49e08421232b1b7e79d70d95ba1354cf5c69e8dac842e6e28b5f35468cd34b7f",
+        "policy_digest": "457c4fee5ab48efafb2c12d2fb24ef6ce01562487fdc49ac4d9805344f28fc2a",
+        "policy_version": "fixture-v2",
+        "reasons": [
+          "WINDOW_ELAPSED_WITHOUT_OBSERVED_HELP",
+          "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION"
+        ],
+        "review": "REVIEW",
+        "review_tasks": [
+          {
+            "code": "WINDOW_ELAPSED_WITHOUT_OBSERVED_HELP",
+            "event_ids": [
+              "e1"
+            ],
+            "owner_role": "QA reviewer",
+            "required_evidence": "Explicit confirmation or independently verified human disposition, if claiming confirmation."
+          },
+          {
+            "code": "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION",
+            "event_ids": [
+              "e2"
+            ],
+            "owner_role": "QA reviewer",
+            "required_evidence": "Do not treat CRM closure as proof; inspect the primary missing requirement."
+          }
+        ],
+        "state": "ASSUMED_NO_FURTHER_HELP",
+        "timeline": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e2",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ]
+      },
+      "split": "holdout"
+    },
+    {
+      "case": {
+        "as_of": "2026-12-01T12:00:00Z",
+        "conversation_id": "case-window-open",
+        "coverage_through": "2026-12-01T12:00:00Z",
+        "events": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e2",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ],
+        "id": "window-open",
+        "policy": {
+          "effective_from": "2026-11-01T00:00:00Z",
+          "effective_until": "2027-01-01T00:00:00Z",
+          "handoff_procedure": "billing-review",
+          "handoff_queue": "finance-team",
+          "resolution_window_hours": 48,
+          "version": "fixture-v2",
+          "window_basis": "latest_material_ai_answer"
+        }
+      },
+      "expected": "PENDING_WINDOW",
+      "id": "window-open",
+      "result": {
+        "baseline_status": "RESOLVED",
+        "case_digest": "39176d3fcd031a4265add14a65c70307852c4666c8bd4384fbf13b707f92d92e",
+        "case_id": "window-open",
+        "conversation_id": "case-window-open",
+        "crm_status": "crm_closed",
+        "engine_version": "2",
+        "evidence": [
+          {
+            "event": {
+              "actor": "assistant",
+              "at": "2026-12-01T00:01:00Z",
+              "id": "e1",
+              "kind": "ai_answer",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "assistant-fixture"
+            },
+            "event_digest": "2b3d07f32ab7fcfd1654c7c07fe0f13effcb9399a4488b5a2382f328698a7308"
+          },
+          {
+            "event": {
+              "actor": "crm",
+              "at": "2026-12-01T00:05:00Z",
+              "id": "e2",
+              "kind": "crm_closed",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "crm-fixture"
+            },
+            "event_digest": "eaea912b041fc9652bc9c8879c6d429a596613104eb217de15664f0ccfc289e7"
+          }
+        ],
+        "first_missing_evidence": {
+          "code": "OBSERVATION_WINDOW_INCOMPLETE",
+          "event_ids": [
+            "e1"
+          ],
+          "owner_role": "Helpdesk data owner",
+          "required_evidence": "Extend authoritative event coverage to the controlling answer deadline."
+        },
+        "gaps": [],
+        "normalized_event_count": 3,
+        "observation_window": {
+          "answer_at": "2026-12-01T00:01:00Z",
+          "basis": "latest_material_ai_answer",
+          "controlling_answer_id": "e1",
+          "coverage_through": "2026-12-01T12:00:00Z",
+          "elapsed": false,
+          "required_through": "2026-12-03T00:01:00Z"
+        },
+        "packet_digest": "edc9dca3b3236b76ffdd503cd2dbc6a4f5ef2c0674a4ddfe688133088db047a2",
+        "policy_digest": "457c4fee5ab48efafb2c12d2fb24ef6ce01562487fdc49ac4d9805344f28fc2a",
+        "policy_version": "fixture-v2",
+        "reasons": [
+          "OBSERVATION_WINDOW_INCOMPLETE",
+          "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION"
+        ],
+        "review": "REVIEW",
+        "review_tasks": [
+          {
+            "code": "OBSERVATION_WINDOW_INCOMPLETE",
+            "event_ids": [
+              "e1"
+            ],
+            "owner_role": "Helpdesk data owner",
+            "required_evidence": "Extend authoritative event coverage to the controlling answer deadline."
+          },
+          {
+            "code": "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION",
+            "event_ids": [
+              "e2"
+            ],
+            "owner_role": "QA reviewer",
+            "required_evidence": "Do not treat CRM closure as proof; inspect the primary missing requirement."
+          }
+        ],
+        "state": "PENDING_WINDOW",
+        "timeline": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e2",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ]
+      },
+      "split": "holdout"
+    },
+    {
+      "case": {
+        "as_of": "2026-12-04T00:00:00Z",
+        "conversation_id": "case-followup-after-close",
+        "coverage_through": "2026-12-04T00:00:00Z",
+        "events": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e2",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          },
+          {
+            "actor": "customer",
+            "at": "2026-12-01T01:00:00Z",
+            "id": "e3",
+            "kind": "followup",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          }
+        ],
+        "id": "followup-after-close",
+        "policy": {
+          "effective_from": "2026-11-01T00:00:00Z",
+          "effective_until": "2027-01-01T00:00:00Z",
+          "handoff_procedure": "billing-review",
+          "handoff_queue": "finance-team",
+          "resolution_window_hours": 48,
+          "version": "fixture-v2",
+          "window_basis": "latest_material_ai_answer"
+        }
+      },
+      "expected": "UNRESOLVED",
+      "id": "followup-after-close",
+      "result": {
+        "baseline_status": "RESOLVED",
+        "case_digest": "a8770f7f784c5c72f167fcf9f6a67e5669055e1ded6b1330982427916452776c",
+        "case_id": "followup-after-close",
+        "conversation_id": "case-followup-after-close",
+        "crm_status": "crm_closed",
+        "engine_version": "2",
+        "evidence": [
+          {
+            "event": {
+              "actor": "assistant",
+              "at": "2026-12-01T00:01:00Z",
+              "id": "e1",
+              "kind": "ai_answer",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "assistant-fixture"
+            },
+            "event_digest": "2b3d07f32ab7fcfd1654c7c07fe0f13effcb9399a4488b5a2382f328698a7308"
+          },
+          {
+            "event": {
+              "actor": "crm",
+              "at": "2026-12-01T00:05:00Z",
+              "id": "e2",
+              "kind": "crm_closed",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "crm-fixture"
+            },
+            "event_digest": "eaea912b041fc9652bc9c8879c6d429a596613104eb217de15664f0ccfc289e7"
+          },
+          {
+            "event": {
+              "actor": "customer",
+              "at": "2026-12-01T01:00:00Z",
+              "id": "e3",
+              "kind": "followup",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "customer-fixture"
+            },
+            "event_digest": "f8fd6520118ecc67d6734614495be7754c3730719d570acefcbd13c189c78bc9"
+          }
+        ],
+        "first_missing_evidence": {
+          "code": "FURTHER_HELP_REQUESTED",
+          "event_ids": [
+            "e1",
+            "e3"
+          ],
+          "owner_role": "QA reviewer",
+          "required_evidence": "Subsequent material answer or documented disposition of the latest request."
+        },
+        "gaps": [],
+        "normalized_event_count": 4,
+        "observation_window": {
+          "answer_at": "2026-12-01T00:01:00Z",
+          "basis": "latest_material_ai_answer",
+          "controlling_answer_id": "e1",
+          "coverage_through": "2026-12-04T00:00:00Z",
+          "elapsed": true,
+          "required_through": "2026-12-03T00:01:00Z"
+        },
+        "packet_digest": "aad599e9c848b6f6a0c2f650b200788d3b9b83677e5f32091c04fbb38644e471",
+        "policy_digest": "457c4fee5ab48efafb2c12d2fb24ef6ce01562487fdc49ac4d9805344f28fc2a",
+        "policy_version": "fixture-v2",
+        "reasons": [
+          "FURTHER_HELP_REQUESTED",
+          "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION"
+        ],
+        "review": "REVIEW",
+        "review_tasks": [
+          {
+            "code": "FURTHER_HELP_REQUESTED",
+            "event_ids": [
+              "e1",
+              "e3"
+            ],
+            "owner_role": "QA reviewer",
+            "required_evidence": "Subsequent material answer or documented disposition of the latest request."
+          },
+          {
+            "code": "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION",
+            "event_ids": [
+              "e2"
+            ],
+            "owner_role": "QA reviewer",
+            "required_evidence": "Do not treat CRM closure as proof; inspect the primary missing requirement."
+          }
+        ],
+        "state": "UNRESOLVED",
+        "timeline": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e2",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          },
+          {
+            "actor": "customer",
+            "at": "2026-12-01T01:00:00Z",
+            "id": "e3",
+            "kind": "followup",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          }
+        ]
+      },
+      "split": "holdout"
+    },
+    {
+      "case": {
+        "as_of": "2026-12-04T00:00:00Z",
+        "conversation_id": "case-reopen-after-confirm",
+        "coverage_through": "2026-12-04T00:00:00Z",
+        "events": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "customer_confirmed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e3",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T01:00:00Z",
+            "id": "e4",
+            "kind": "crm_reopened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ],
+        "id": "reopen-after-confirm",
+        "policy": {
+          "effective_from": "2026-11-01T00:00:00Z",
+          "effective_until": "2027-01-01T00:00:00Z",
+          "handoff_procedure": "billing-review",
+          "handoff_queue": "finance-team",
+          "resolution_window_hours": 48,
+          "version": "fixture-v2",
+          "window_basis": "latest_material_ai_answer"
+        }
+      },
+      "expected": "UNRESOLVED",
+      "id": "reopen-after-confirm",
+      "result": {
+        "baseline_status": "NOT_RESOLVED",
+        "case_digest": "f9a61b3824f524bc30c7afb847acd97adfe42e3545b2cf841711622d66d3cd53",
+        "case_id": "reopen-after-confirm",
+        "conversation_id": "case-reopen-after-confirm",
+        "crm_status": "crm_reopened",
+        "engine_version": "2",
+        "evidence": [
+          {
+            "event": {
+              "actor": "assistant",
+              "at": "2026-12-01T00:01:00Z",
+              "id": "e1",
+              "kind": "ai_answer",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "assistant-fixture"
+            },
+            "event_digest": "2b3d07f32ab7fcfd1654c7c07fe0f13effcb9399a4488b5a2382f328698a7308"
+          },
+          {
+            "event": {
+              "actor": "crm",
+              "at": "2026-12-01T00:05:00Z",
+              "id": "e3",
+              "kind": "crm_closed",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "crm-fixture"
+            },
+            "event_digest": "6bd6463fb2b550d4156dcc1d97f119924d597834a565e0624d8a2bdbbe0ab70a"
+          },
+          {
+            "event": {
+              "actor": "crm",
+              "at": "2026-12-01T01:00:00Z",
+              "id": "e4",
+              "kind": "crm_reopened",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "crm-fixture"
+            },
+            "event_digest": "2e991ffacfea6e384fa7fa2e3c88cc6f7a63dbb435eaadd1412c27f32ee945d4"
+          }
+        ],
+        "first_missing_evidence": {
+          "code": "FURTHER_HELP_REQUESTED",
+          "event_ids": [
+            "e1",
+            "e4"
+          ],
+          "owner_role": "QA reviewer",
+          "required_evidence": "Subsequent material answer or documented disposition of the latest request."
+        },
+        "gaps": [],
+        "normalized_event_count": 5,
+        "observation_window": {
+          "answer_at": "2026-12-01T00:01:00Z",
+          "basis": "latest_material_ai_answer",
+          "controlling_answer_id": "e1",
+          "coverage_through": "2026-12-04T00:00:00Z",
+          "elapsed": true,
+          "required_through": "2026-12-03T00:01:00Z"
+        },
+        "packet_digest": "921ddab59afbb903fa377c60fbab4c2acbcfa915c8a3abef738a9eb6d7d5f21e",
+        "policy_digest": "457c4fee5ab48efafb2c12d2fb24ef6ce01562487fdc49ac4d9805344f28fc2a",
+        "policy_version": "fixture-v2",
+        "reasons": [
+          "FURTHER_HELP_REQUESTED"
+        ],
+        "review": "REVIEW",
+        "review_tasks": [
+          {
+            "code": "FURTHER_HELP_REQUESTED",
+            "event_ids": [
+              "e1",
+              "e4"
+            ],
+            "owner_role": "QA reviewer",
+            "required_evidence": "Subsequent material answer or documented disposition of the latest request."
+          }
+        ],
+        "state": "UNRESOLVED",
+        "timeline": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "customer_confirmed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e3",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T01:00:00Z",
+            "id": "e4",
+            "kind": "crm_reopened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ]
+      },
+      "split": "holdout"
+    },
+    {
+      "case": {
+        "as_of": "2026-12-04T00:00:00Z",
+        "conversation_id": "case-clarification-only",
+        "coverage_through": "2026-12-04T00:00:00Z",
+        "events": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "clarification",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e2",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ],
+        "id": "clarification-only",
+        "policy": {
+          "effective_from": "2026-11-01T00:00:00Z",
+          "effective_until": "2027-01-01T00:00:00Z",
+          "handoff_procedure": "billing-review",
+          "handoff_queue": "finance-team",
+          "resolution_window_hours": 48,
+          "version": "fixture-v2",
+          "window_basis": "latest_material_ai_answer"
+        }
+      },
+      "expected": "UNRESOLVED",
+      "id": "clarification-only",
+      "result": {
+        "baseline_status": "RESOLVED",
+        "case_digest": "afd04287c4bfd4c46efdcb7b41f0c7dd3c0f84428c31546ad2e5000a9d7f9394",
+        "case_id": "clarification-only",
+        "conversation_id": "case-clarification-only",
+        "crm_status": "crm_closed",
+        "engine_version": "2",
+        "evidence": [
+          {
+            "event": {
+              "actor": "customer",
+              "at": "2026-12-01T00:00:00Z",
+              "id": "e0",
+              "kind": "opened",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "customer-fixture"
+            },
+            "event_digest": "08c4b054920fa0f807448b6bb0022faa46128339e9aa45c52dd7a8a1cd514548"
+          },
+          {
+            "event": {
+              "actor": "crm",
+              "at": "2026-12-01T00:05:00Z",
+              "id": "e2",
+              "kind": "crm_closed",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "crm-fixture"
+            },
+            "event_digest": "eaea912b041fc9652bc9c8879c6d429a596613104eb217de15664f0ccfc289e7"
+          }
+        ],
+        "first_missing_evidence": {
+          "code": "NO_AI_ANSWER_OR_VERIFIED_HANDOFF",
+          "event_ids": [
+            "e0"
+          ],
+          "owner_role": "Helpdesk data owner",
+          "required_evidence": "Material answer or an independently linked human handoff."
+        },
+        "gaps": [],
+        "normalized_event_count": 3,
+        "observation_window": null,
+        "packet_digest": "f238b2d3c03ad4c64dbbfd166af9b1071aa241c0530e7bb105579c1df10341a4",
+        "policy_digest": "457c4fee5ab48efafb2c12d2fb24ef6ce01562487fdc49ac4d9805344f28fc2a",
+        "policy_version": "fixture-v2",
+        "reasons": [
+          "NO_AI_ANSWER_OR_VERIFIED_HANDOFF",
+          "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION"
+        ],
+        "review": "REVIEW",
+        "review_tasks": [
+          {
+            "code": "NO_AI_ANSWER_OR_VERIFIED_HANDOFF",
+            "event_ids": [
+              "e0"
+            ],
+            "owner_role": "Helpdesk data owner",
+            "required_evidence": "Material answer or an independently linked human handoff."
+          },
+          {
+            "code": "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION",
+            "event_ids": [
+              "e2"
+            ],
+            "owner_role": "QA reviewer",
+            "required_evidence": "Do not treat CRM closure as proof; inspect the primary missing requirement."
+          }
+        ],
+        "state": "UNRESOLVED",
+        "timeline": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "clarification",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e2",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ]
+      },
+      "split": "holdout"
+    },
+    {
+      "case": {
+        "as_of": "2026-12-04T00:00:00Z",
+        "conversation_id": "case-configured",
+        "coverage_through": "2026-12-04T00:00:00Z",
+        "events": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "procedure_completed",
+            "procedure": "billing-review",
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "router",
+            "at": "2026-12-01T00:03:00Z",
+            "id": "e3",
+            "kind": "handoff_routed",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e2",
+            "source": "router-fixture"
+          },
+          {
+            "actor": "human",
+            "at": "2026-12-01T00:04:00Z",
+            "id": "e4",
+            "kind": "human_accepted",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e3",
+            "source": "human-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e5",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ],
+        "id": "configured",
+        "policy": {
+          "effective_from": "2026-11-01T00:00:00Z",
+          "effective_until": "2027-01-01T00:00:00Z",
+          "handoff_procedure": "billing-review",
+          "handoff_queue": "finance-team",
+          "resolution_window_hours": 48,
+          "version": "fixture-v2",
+          "window_basis": "latest_material_ai_answer"
+        }
+      },
+      "expected": "CONFIGURED_HANDOFF",
+      "id": "configured",
+      "result": {
+        "baseline_status": "RESOLVED",
+        "case_digest": "7af5dca02c9c66237a24f5e0a7c3eaf17f925d1f2afff31d8d0b8cab72520d91",
+        "case_id": "configured",
+        "conversation_id": "case-configured",
+        "crm_status": "crm_closed",
+        "engine_version": "2",
+        "evidence": [
+          {
+            "event": {
+              "actor": "assistant",
+              "at": "2026-12-01T00:02:00Z",
+              "id": "e2",
+              "kind": "procedure_completed",
+              "procedure": "billing-review",
+              "queue": null,
+              "ref": null,
+              "source": "assistant-fixture"
+            },
+            "event_digest": "1c29347f5366c85de810217bae4ec0bf1e0a2f5ebcba1a542d88c5418f130c65"
+          },
+          {
+            "event": {
+              "actor": "router",
+              "at": "2026-12-01T00:03:00Z",
+              "id": "e3",
+              "kind": "handoff_routed",
+              "procedure": null,
+              "queue": "finance-team",
+              "ref": "e2",
+              "source": "router-fixture"
+            },
+            "event_digest": "2353352b68d0aaa2a6a20eb306c4ef1d0d17c102f6a1c737bd3f6e449aa68391"
+          },
+          {
+            "event": {
+              "actor": "human",
+              "at": "2026-12-01T00:04:00Z",
+              "id": "e4",
+              "kind": "human_accepted",
+              "procedure": null,
+              "queue": "finance-team",
+              "ref": "e3",
+              "source": "human-fixture"
+            },
+            "event_digest": "6183c7a0a4025314871e7fe9408268eb4c8ff97ab4f0b46fc9497606fc6f81ff"
+          },
+          {
+            "event": {
+              "actor": "crm",
+              "at": "2026-12-01T00:05:00Z",
+              "id": "e5",
+              "kind": "crm_closed",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "crm-fixture"
+            },
+            "event_digest": "2ac60dbce889cb87aa5c1c479336a0fca1ec06ee5e10709885a203466a5a972c"
+          }
+        ],
+        "first_missing_evidence": {
+          "code": "LINKED_HANDOFF_ACCEPTANCE",
+          "event_ids": [
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "owner_role": "Queue owner",
+          "required_evidence": "Final disposition if reviewer is evaluating resolution rather than successful handoff."
+        },
+        "gaps": [],
+        "normalized_event_count": 6,
+        "observation_window": null,
+        "packet_digest": "e19e0b7d176606409e7afbc77ac5887e819181b5d659c750b2e9d1244f2c06fd",
+        "policy_digest": "457c4fee5ab48efafb2c12d2fb24ef6ce01562487fdc49ac4d9805344f28fc2a",
+        "policy_version": "fixture-v2",
+        "reasons": [
+          "LINKED_HANDOFF_ACCEPTANCE",
+          "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION"
+        ],
+        "review": "REVIEW",
+        "review_tasks": [
+          {
+            "code": "LINKED_HANDOFF_ACCEPTANCE",
+            "event_ids": [
+              "e2",
+              "e3",
+              "e4"
+            ],
+            "owner_role": "Queue owner",
+            "required_evidence": "Final disposition if reviewer is evaluating resolution rather than successful handoff."
+          },
+          {
+            "code": "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION",
+            "event_ids": [
+              "e5"
+            ],
+            "owner_role": "QA reviewer",
+            "required_evidence": "Do not treat CRM closure as proof; inspect the primary missing requirement."
+          }
+        ],
+        "state": "CONFIGURED_HANDOFF",
+        "timeline": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "procedure_completed",
+            "procedure": "billing-review",
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "router",
+            "at": "2026-12-01T00:03:00Z",
+            "id": "e3",
+            "kind": "handoff_routed",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e2",
+            "source": "router-fixture"
+          },
+          {
+            "actor": "human",
+            "at": "2026-12-01T00:04:00Z",
+            "id": "e4",
+            "kind": "human_accepted",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e3",
+            "source": "human-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e5",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ]
+      },
+      "split": "holdout"
+    },
+    {
+      "case": {
+        "as_of": "2026-12-04T00:00:00Z",
+        "conversation_id": "case-handoff-missing",
+        "coverage_through": "2026-12-04T00:00:00Z",
+        "events": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "procedure_completed",
+            "procedure": "billing-review",
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "router",
+            "at": "2026-12-01T00:03:00Z",
+            "id": "e3",
+            "kind": "handoff_routed",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e2",
+            "source": "router-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e4",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ],
+        "id": "handoff-missing",
+        "policy": {
+          "effective_from": "2026-11-01T00:00:00Z",
+          "effective_until": "2027-01-01T00:00:00Z",
+          "handoff_procedure": "billing-review",
+          "handoff_queue": "finance-team",
+          "resolution_window_hours": 48,
+          "version": "fixture-v2",
+          "window_basis": "latest_material_ai_answer"
+        }
+      },
+      "expected": "INSUFFICIENT_EVIDENCE",
+      "id": "handoff-missing",
+      "result": {
+        "baseline_status": "RESOLVED",
+        "case_digest": "d0fad1b5486fe762e1e50c0ed140c241a610c73bd58cca870f457da28bda3c20",
+        "case_id": "handoff-missing",
+        "conversation_id": "case-handoff-missing",
+        "crm_status": "crm_closed",
+        "engine_version": "2",
+        "evidence": [
+          {
+            "event": {
+              "actor": "assistant",
+              "at": "2026-12-01T00:02:00Z",
+              "id": "e2",
+              "kind": "procedure_completed",
+              "procedure": "billing-review",
+              "queue": null,
+              "ref": null,
+              "source": "assistant-fixture"
+            },
+            "event_digest": "1c29347f5366c85de810217bae4ec0bf1e0a2f5ebcba1a542d88c5418f130c65"
+          },
+          {
+            "event": {
+              "actor": "router",
+              "at": "2026-12-01T00:03:00Z",
+              "id": "e3",
+              "kind": "handoff_routed",
+              "procedure": null,
+              "queue": "finance-team",
+              "ref": "e2",
+              "source": "router-fixture"
+            },
+            "event_digest": "2353352b68d0aaa2a6a20eb306c4ef1d0d17c102f6a1c737bd3f6e449aa68391"
+          },
+          {
+            "event": {
+              "actor": "crm",
+              "at": "2026-12-01T00:05:00Z",
+              "id": "e4",
+              "kind": "crm_closed",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "crm-fixture"
+            },
+            "event_digest": "e1e30265bf66963f755bbd23f6f399467b71b89f3d6edbd41ac9b18fec10daff"
+          }
+        ],
+        "first_missing_evidence": {
+          "code": "HANDOFF_ACCEPTANCE_MISSING",
+          "event_ids": [
+            "e2",
+            "e3"
+          ],
+          "owner_role": "Queue owner",
+          "required_evidence": "Downstream acceptance event referencing the route ID and queue."
+        },
+        "gaps": [
+          "HANDOFF_ACCEPTANCE_MISSING"
+        ],
+        "normalized_event_count": 5,
+        "observation_window": null,
+        "packet_digest": "4f51f5442470dd2d9943cbffd03479082f7faac08ca5cadf5da2c31600b67297",
+        "policy_digest": "457c4fee5ab48efafb2c12d2fb24ef6ce01562487fdc49ac4d9805344f28fc2a",
+        "policy_version": "fixture-v2",
+        "reasons": [
+          "HANDOFF_ACCEPTANCE_MISSING",
+          "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION"
+        ],
+        "review": "REVIEW",
+        "review_tasks": [
+          {
+            "code": "HANDOFF_ACCEPTANCE_MISSING",
+            "event_ids": [
+              "e2",
+              "e3"
+            ],
+            "owner_role": "Queue owner",
+            "required_evidence": "Downstream acceptance event referencing the route ID and queue."
+          },
+          {
+            "code": "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION",
+            "event_ids": [
+              "e4"
+            ],
+            "owner_role": "QA reviewer",
+            "required_evidence": "Do not treat CRM closure as proof; inspect the primary missing requirement."
+          }
+        ],
+        "state": "INSUFFICIENT_EVIDENCE",
+        "timeline": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "procedure_completed",
+            "procedure": "billing-review",
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "router",
+            "at": "2026-12-01T00:03:00Z",
+            "id": "e3",
+            "kind": "handoff_routed",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e2",
+            "source": "router-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e4",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ]
+      },
+      "split": "holdout"
+    },
+    {
+      "case": {
+        "as_of": "2026-12-04T00:00:00Z",
+        "conversation_id": "case-wrong-queue",
+        "coverage_through": "2026-12-04T00:00:00Z",
+        "events": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "procedure_completed",
+            "procedure": "billing-review",
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "router",
+            "at": "2026-12-01T00:03:00Z",
+            "id": "e3",
+            "kind": "handoff_routed",
+            "procedure": null,
+            "queue": "other-team",
+            "ref": "e2",
+            "source": "router-fixture"
+          },
+          {
+            "actor": "human",
+            "at": "2026-12-01T00:04:00Z",
+            "id": "e4",
+            "kind": "human_accepted",
+            "procedure": null,
+            "queue": "other-team",
+            "ref": "e3",
+            "source": "human-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e5",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ],
+        "id": "wrong-queue",
+        "policy": {
+          "effective_from": "2026-11-01T00:00:00Z",
+          "effective_until": "2027-01-01T00:00:00Z",
+          "handoff_procedure": "billing-review",
+          "handoff_queue": "finance-team",
+          "resolution_window_hours": 48,
+          "version": "fixture-v2",
+          "window_basis": "latest_material_ai_answer"
+        }
+      },
+      "expected": "INSUFFICIENT_EVIDENCE",
+      "id": "wrong-queue",
+      "result": {
+        "baseline_status": "RESOLVED",
+        "case_digest": "0ad3544f79c9351e0002da2a1624d5aa603e3e5c00afd680ca0c5f7afea16eb1",
+        "case_id": "wrong-queue",
+        "conversation_id": "case-wrong-queue",
+        "crm_status": "crm_closed",
+        "engine_version": "2",
+        "evidence": [
+          {
+            "event": {
+              "actor": "assistant",
+              "at": "2026-12-01T00:02:00Z",
+              "id": "e2",
+              "kind": "procedure_completed",
+              "procedure": "billing-review",
+              "queue": null,
+              "ref": null,
+              "source": "assistant-fixture"
+            },
+            "event_digest": "1c29347f5366c85de810217bae4ec0bf1e0a2f5ebcba1a542d88c5418f130c65"
+          },
+          {
+            "event": {
+              "actor": "router",
+              "at": "2026-12-01T00:03:00Z",
+              "id": "e3",
+              "kind": "handoff_routed",
+              "procedure": null,
+              "queue": "other-team",
+              "ref": "e2",
+              "source": "router-fixture"
+            },
+            "event_digest": "8ecb458ab50cd60ba6f0e272b85c068df1ca406159b825a186f2bf2c1901bc26"
+          },
+          {
+            "event": {
+              "actor": "human",
+              "at": "2026-12-01T00:04:00Z",
+              "id": "e4",
+              "kind": "human_accepted",
+              "procedure": null,
+              "queue": "other-team",
+              "ref": "e3",
+              "source": "human-fixture"
+            },
+            "event_digest": "1deaaa65ddbbe8558524cf0c34ea683bc5674f85bf6f3b4214c3c0f5a1ceaceb"
+          },
+          {
+            "event": {
+              "actor": "crm",
+              "at": "2026-12-01T00:05:00Z",
+              "id": "e5",
+              "kind": "crm_closed",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "crm-fixture"
+            },
+            "event_digest": "2ac60dbce889cb87aa5c1c479336a0fca1ec06ee5e10709885a203466a5a972c"
+          }
+        ],
+        "first_missing_evidence": {
+          "code": "PROCEDURE_QUEUE_POLICY_MISMATCH",
+          "event_ids": [
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "owner_role": "QA policy owner and queue owner",
+          "required_evidence": "Approved procedure-to-queue mapping and actual route record."
+        },
+        "gaps": [
+          "PROCEDURE_QUEUE_POLICY_MISMATCH"
+        ],
+        "normalized_event_count": 6,
+        "observation_window": null,
+        "packet_digest": "df853509c5806e44c2512ac0cec9e4903f16a7573085d993e43445b26f534c2b",
+        "policy_digest": "457c4fee5ab48efafb2c12d2fb24ef6ce01562487fdc49ac4d9805344f28fc2a",
+        "policy_version": "fixture-v2",
+        "reasons": [
+          "PROCEDURE_QUEUE_POLICY_MISMATCH",
+          "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION"
+        ],
+        "review": "REVIEW",
+        "review_tasks": [
+          {
+            "code": "PROCEDURE_QUEUE_POLICY_MISMATCH",
+            "event_ids": [
+              "e2",
+              "e3",
+              "e4"
+            ],
+            "owner_role": "QA policy owner and queue owner",
+            "required_evidence": "Approved procedure-to-queue mapping and actual route record."
+          },
+          {
+            "code": "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION",
+            "event_ids": [
+              "e5"
+            ],
+            "owner_role": "QA reviewer",
+            "required_evidence": "Do not treat CRM closure as proof; inspect the primary missing requirement."
+          }
+        ],
+        "state": "INSUFFICIENT_EVIDENCE",
+        "timeline": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "procedure_completed",
+            "procedure": "billing-review",
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "router",
+            "at": "2026-12-01T00:03:00Z",
+            "id": "e3",
+            "kind": "handoff_routed",
+            "procedure": null,
+            "queue": "other-team",
+            "ref": "e2",
+            "source": "router-fixture"
+          },
+          {
+            "actor": "human",
+            "at": "2026-12-01T00:04:00Z",
+            "id": "e4",
+            "kind": "human_accepted",
+            "procedure": null,
+            "queue": "other-team",
+            "ref": "e3",
+            "source": "human-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e5",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ]
+      },
+      "split": "holdout"
+    },
+    {
+      "case": {
+        "as_of": "2026-12-04T00:00:00Z",
+        "conversation_id": "case-human-escalation",
+        "coverage_through": "2026-12-04T00:00:00Z",
+        "events": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "human_requested",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "router",
+            "at": "2026-12-01T00:03:00Z",
+            "id": "e3",
+            "kind": "handoff_routed",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e2",
+            "source": "router-fixture"
+          },
+          {
+            "actor": "human",
+            "at": "2026-12-01T00:04:00Z",
+            "id": "e4",
+            "kind": "human_accepted",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e3",
+            "source": "human-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e5",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ],
+        "id": "human-escalation",
+        "policy": {
+          "effective_from": "2026-11-01T00:00:00Z",
+          "effective_until": "2027-01-01T00:00:00Z",
+          "handoff_procedure": "billing-review",
+          "handoff_queue": "finance-team",
+          "resolution_window_hours": 48,
+          "version": "fixture-v2",
+          "window_basis": "latest_material_ai_answer"
+        }
+      },
+      "expected": "ESCALATED_TO_HUMAN",
+      "id": "human-escalation",
+      "result": {
+        "baseline_status": "RESOLVED",
+        "case_digest": "5b36ae54e7d982874a7e69cc238f56ff9808c4b23aa88ab149713e15bf736a12",
+        "case_id": "human-escalation",
+        "conversation_id": "case-human-escalation",
+        "crm_status": "crm_closed",
+        "engine_version": "2",
+        "evidence": [
+          {
+            "event": {
+              "actor": "customer",
+              "at": "2026-12-01T00:02:00Z",
+              "id": "e2",
+              "kind": "human_requested",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "customer-fixture"
+            },
+            "event_digest": "e4e8c3c77175df06c11de5fa7dd4920da0a946ae8ab665182b7b3b69824e552b"
+          },
+          {
+            "event": {
+              "actor": "router",
+              "at": "2026-12-01T00:03:00Z",
+              "id": "e3",
+              "kind": "handoff_routed",
+              "procedure": null,
+              "queue": "finance-team",
+              "ref": "e2",
+              "source": "router-fixture"
+            },
+            "event_digest": "2353352b68d0aaa2a6a20eb306c4ef1d0d17c102f6a1c737bd3f6e449aa68391"
+          },
+          {
+            "event": {
+              "actor": "human",
+              "at": "2026-12-01T00:04:00Z",
+              "id": "e4",
+              "kind": "human_accepted",
+              "procedure": null,
+              "queue": "finance-team",
+              "ref": "e3",
+              "source": "human-fixture"
+            },
+            "event_digest": "6183c7a0a4025314871e7fe9408268eb4c8ff97ab4f0b46fc9497606fc6f81ff"
+          },
+          {
+            "event": {
+              "actor": "crm",
+              "at": "2026-12-01T00:05:00Z",
+              "id": "e5",
+              "kind": "crm_closed",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "crm-fixture"
+            },
+            "event_digest": "2ac60dbce889cb87aa5c1c479336a0fca1ec06ee5e10709885a203466a5a972c"
+          }
+        ],
+        "first_missing_evidence": {
+          "code": "LINKED_HANDOFF_ACCEPTANCE",
+          "event_ids": [
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "owner_role": "Queue owner",
+          "required_evidence": "Final disposition if reviewer is evaluating resolution rather than successful handoff."
+        },
+        "gaps": [],
+        "normalized_event_count": 6,
+        "observation_window": null,
+        "packet_digest": "d5dc1c5d97b7b60b5d7d1caeafbec028a32b5eba11e2c514303e9adc9ff1d038",
+        "policy_digest": "457c4fee5ab48efafb2c12d2fb24ef6ce01562487fdc49ac4d9805344f28fc2a",
+        "policy_version": "fixture-v2",
+        "reasons": [
+          "LINKED_HANDOFF_ACCEPTANCE",
+          "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION"
+        ],
+        "review": "REVIEW",
+        "review_tasks": [
+          {
+            "code": "LINKED_HANDOFF_ACCEPTANCE",
+            "event_ids": [
+              "e2",
+              "e3",
+              "e4"
+            ],
+            "owner_role": "Queue owner",
+            "required_evidence": "Final disposition if reviewer is evaluating resolution rather than successful handoff."
+          },
+          {
+            "code": "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION",
+            "event_ids": [
+              "e5"
+            ],
+            "owner_role": "QA reviewer",
+            "required_evidence": "Do not treat CRM closure as proof; inspect the primary missing requirement."
+          }
+        ],
+        "state": "ESCALATED_TO_HUMAN",
+        "timeline": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "human_requested",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "router",
+            "at": "2026-12-01T00:03:00Z",
+            "id": "e3",
+            "kind": "handoff_routed",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e2",
+            "source": "router-fixture"
+          },
+          {
+            "actor": "human",
+            "at": "2026-12-01T00:04:00Z",
+            "id": "e4",
+            "kind": "human_accepted",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e3",
+            "source": "human-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e5",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ]
+      },
+      "split": "holdout"
+    },
+    {
+      "case": {
+        "as_of": "2026-12-04T00:00:00Z",
+        "conversation_id": "case-human-resolved",
+        "coverage_through": "2026-12-04T00:00:00Z",
+        "events": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "human_requested",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "router",
+            "at": "2026-12-01T00:03:00Z",
+            "id": "e3",
+            "kind": "handoff_routed",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e2",
+            "source": "router-fixture"
+          },
+          {
+            "actor": "human",
+            "at": "2026-12-01T00:04:00Z",
+            "id": "e4",
+            "kind": "human_accepted",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e3",
+            "source": "human-fixture"
+          },
+          {
+            "actor": "human",
+            "at": "2026-12-01T00:06:00Z",
+            "id": "e5",
+            "kind": "human_resolved",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "human-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:07:00Z",
+            "id": "e6",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ],
+        "id": "human-resolved",
+        "policy": {
+          "effective_from": "2026-11-01T00:00:00Z",
+          "effective_until": "2027-01-01T00:00:00Z",
+          "handoff_procedure": "billing-review",
+          "handoff_queue": "finance-team",
+          "resolution_window_hours": 48,
+          "version": "fixture-v2",
+          "window_basis": "latest_material_ai_answer"
+        }
+      },
+      "expected": "HUMAN_REPORTED_RESOLVED",
+      "id": "human-resolved",
+      "result": {
+        "baseline_status": "RESOLVED",
+        "case_digest": "40544885b4c1ebe938e517dcf735bd07235416ad96e84b4932594ea95a8113f0",
+        "case_id": "human-resolved",
+        "conversation_id": "case-human-resolved",
+        "crm_status": "crm_closed",
+        "engine_version": "2",
+        "evidence": [
+          {
+            "event": {
+              "actor": "customer",
+              "at": "2026-12-01T00:02:00Z",
+              "id": "e2",
+              "kind": "human_requested",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "customer-fixture"
+            },
+            "event_digest": "e4e8c3c77175df06c11de5fa7dd4920da0a946ae8ab665182b7b3b69824e552b"
+          },
+          {
+            "event": {
+              "actor": "router",
+              "at": "2026-12-01T00:03:00Z",
+              "id": "e3",
+              "kind": "handoff_routed",
+              "procedure": null,
+              "queue": "finance-team",
+              "ref": "e2",
+              "source": "router-fixture"
+            },
+            "event_digest": "2353352b68d0aaa2a6a20eb306c4ef1d0d17c102f6a1c737bd3f6e449aa68391"
+          },
+          {
+            "event": {
+              "actor": "human",
+              "at": "2026-12-01T00:04:00Z",
+              "id": "e4",
+              "kind": "human_accepted",
+              "procedure": null,
+              "queue": "finance-team",
+              "ref": "e3",
+              "source": "human-fixture"
+            },
+            "event_digest": "6183c7a0a4025314871e7fe9408268eb4c8ff97ab4f0b46fc9497606fc6f81ff"
+          },
+          {
+            "event": {
+              "actor": "human",
+              "at": "2026-12-01T00:06:00Z",
+              "id": "e5",
+              "kind": "human_resolved",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "human-fixture"
+            },
+            "event_digest": "6d6d942530f0ceb6c681c3d6e95a35295c3001bcea523af44072d6918945e286"
+          },
+          {
+            "event": {
+              "actor": "crm",
+              "at": "2026-12-01T00:07:00Z",
+              "id": "e6",
+              "kind": "crm_closed",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "crm-fixture"
+            },
+            "event_digest": "ba040e567eb0e40e6bf8c23a24284b17ac1a5d27e5148bcc5f2e258a5ae801d6"
+          }
+        ],
+        "first_missing_evidence": null,
+        "gaps": [],
+        "normalized_event_count": 7,
+        "observation_window": null,
+        "packet_digest": "f7ff3a5147043c47da363f1af853462df4eb7e4796684ad82b7b2b15b7dde12b",
+        "policy_digest": "457c4fee5ab48efafb2c12d2fb24ef6ce01562487fdc49ac4d9805344f28fc2a",
+        "policy_version": "fixture-v2",
+        "reasons": [
+          "HUMAN_DISPOSITION_AFTER_ACCEPTANCE"
+        ],
+        "review": "EVIDENCE_SUPPORTS_RECORDED_RESOLUTION",
+        "review_tasks": [],
+        "state": "HUMAN_REPORTED_RESOLVED",
+        "timeline": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "human_requested",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "router",
+            "at": "2026-12-01T00:03:00Z",
+            "id": "e3",
+            "kind": "handoff_routed",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e2",
+            "source": "router-fixture"
+          },
+          {
+            "actor": "human",
+            "at": "2026-12-01T00:04:00Z",
+            "id": "e4",
+            "kind": "human_accepted",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e3",
+            "source": "human-fixture"
+          },
+          {
+            "actor": "human",
+            "at": "2026-12-01T00:06:00Z",
+            "id": "e5",
+            "kind": "human_resolved",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "human-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:07:00Z",
+            "id": "e6",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ]
+      },
+      "split": "holdout"
+    },
+    {
+      "case": {
+        "as_of": "2026-12-04T00:00:00Z",
+        "conversation_id": "case-human-claim-unlinked",
+        "coverage_through": "2026-12-04T00:00:00Z",
+        "events": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "human",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "human_resolved",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "human-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e3",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ],
+        "id": "human-claim-unlinked",
+        "policy": {
+          "effective_from": "2026-11-01T00:00:00Z",
+          "effective_until": "2027-01-01T00:00:00Z",
+          "handoff_procedure": "billing-review",
+          "handoff_queue": "finance-team",
+          "resolution_window_hours": 48,
+          "version": "fixture-v2",
+          "window_basis": "latest_material_ai_answer"
+        }
+      },
+      "expected": "INSUFFICIENT_EVIDENCE",
+      "id": "human-claim-unlinked",
+      "result": {
+        "baseline_status": "RESOLVED",
+        "case_digest": "646b5970a6b0e6d8db96dcf4139e02b9bde414fda220217b34175f411818f306",
+        "case_id": "human-claim-unlinked",
+        "conversation_id": "case-human-claim-unlinked",
+        "crm_status": "crm_closed",
+        "engine_version": "2",
+        "evidence": [
+          {
+            "event": {
+              "actor": "human",
+              "at": "2026-12-01T00:02:00Z",
+              "id": "e2",
+              "kind": "human_resolved",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "human-fixture"
+            },
+            "event_digest": "be07434bd589a0a635d2f1a065d2657b872d7e90df7f2cfddd6e5637a83d1c6a"
+          },
+          {
+            "event": {
+              "actor": "crm",
+              "at": "2026-12-01T00:05:00Z",
+              "id": "e3",
+              "kind": "crm_closed",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "crm-fixture"
+            },
+            "event_digest": "6bd6463fb2b550d4156dcc1d97f119924d597834a565e0624d8a2bdbbe0ab70a"
+          }
+        ],
+        "first_missing_evidence": {
+          "code": "HUMAN_OUTCOME_WITHOUT_CONFIRMED_HANDOFF",
+          "event_ids": [
+            "e2"
+          ],
+          "owner_role": "Queue owner",
+          "required_evidence": "Linked acceptance and human disposition record after it."
+        },
+        "gaps": [
+          "HUMAN_OUTCOME_WITHOUT_CONFIRMED_HANDOFF"
+        ],
+        "normalized_event_count": 4,
+        "observation_window": null,
+        "packet_digest": "8bff9dc5dba316c674c788b81ecab9a3a334e235f26c42152629bc627d42de83",
+        "policy_digest": "457c4fee5ab48efafb2c12d2fb24ef6ce01562487fdc49ac4d9805344f28fc2a",
+        "policy_version": "fixture-v2",
+        "reasons": [
+          "HUMAN_OUTCOME_WITHOUT_CONFIRMED_HANDOFF",
+          "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION"
+        ],
+        "review": "REVIEW",
+        "review_tasks": [
+          {
+            "code": "HUMAN_OUTCOME_WITHOUT_CONFIRMED_HANDOFF",
+            "event_ids": [
+              "e2"
+            ],
+            "owner_role": "Queue owner",
+            "required_evidence": "Linked acceptance and human disposition record after it."
+          },
+          {
+            "code": "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION",
+            "event_ids": [
+              "e3"
+            ],
+            "owner_role": "QA reviewer",
+            "required_evidence": "Do not treat CRM closure as proof; inspect the primary missing requirement."
+          }
+        ],
+        "state": "INSUFFICIENT_EVIDENCE",
+        "timeline": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "human",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "human_resolved",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "human-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e3",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ]
+      },
+      "split": "holdout"
+    },
+    {
+      "case": {
+        "as_of": "2026-12-04T00:00:00Z",
+        "conversation_id": "case-policy-expired",
+        "coverage_through": "2026-12-04T00:00:00Z",
+        "events": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e2",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ],
+        "id": "policy-expired",
+        "policy": {
+          "effective_from": "2026-11-01T00:00:00Z",
+          "effective_until": "2026-12-01T00:00:00Z",
+          "handoff_procedure": "billing-review",
+          "handoff_queue": "finance-team",
+          "resolution_window_hours": 48,
+          "version": "fixture-v2",
+          "window_basis": "latest_material_ai_answer"
+        }
+      },
+      "expected": "INSUFFICIENT_EVIDENCE",
+      "id": "policy-expired",
+      "result": {
+        "baseline_status": "RESOLVED",
+        "case_digest": "c131c7f3b3bf7e0adc651e5ada15dd7bed50b97f39f06e6a4d2878430459b008",
+        "case_id": "policy-expired",
+        "conversation_id": "case-policy-expired",
+        "crm_status": "crm_closed",
+        "engine_version": "2",
+        "evidence": [
+          {
+            "event": {
+              "actor": "customer",
+              "at": "2026-12-01T00:00:00Z",
+              "id": "e0",
+              "kind": "opened",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "customer-fixture"
+            },
+            "event_digest": "08c4b054920fa0f807448b6bb0022faa46128339e9aa45c52dd7a8a1cd514548"
+          },
+          {
+            "event": {
+              "actor": "assistant",
+              "at": "2026-12-01T00:01:00Z",
+              "id": "e1",
+              "kind": "ai_answer",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "assistant-fixture"
+            },
+            "event_digest": "2b3d07f32ab7fcfd1654c7c07fe0f13effcb9399a4488b5a2382f328698a7308"
+          },
+          {
+            "event": {
+              "actor": "crm",
+              "at": "2026-12-01T00:05:00Z",
+              "id": "e2",
+              "kind": "crm_closed",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "crm-fixture"
+            },
+            "event_digest": "eaea912b041fc9652bc9c8879c6d429a596613104eb217de15664f0ccfc289e7"
+          }
+        ],
+        "first_missing_evidence": {
+          "code": "POLICY_CHANGE_REQUIRES_VERSION_HISTORY",
+          "event_ids": [
+            "e0",
+            "e1",
+            "e2"
+          ],
+          "owner_role": "QA policy owner",
+          "required_evidence": "Approved policy version timeline for the affected event dates."
+        },
+        "gaps": [
+          "POLICY_CHANGE_REQUIRES_VERSION_HISTORY",
+          "POLICY_NOT_EFFECTIVE_AT_OPEN"
+        ],
+        "normalized_event_count": 3,
+        "observation_window": null,
+        "packet_digest": "9980edadd924e02f84359a316c048f5736eee51ade1196daf0bddceb73ae57ca",
+        "policy_digest": "feab07b55e87c57c66c041fb3e12f5fb25ddd2db0f9daaf4b9b1bdcecdd709b1",
+        "policy_version": "fixture-v2",
+        "reasons": [
+          "POLICY_NOT_EFFECTIVE_AT_OPEN",
+          "POLICY_CHANGE_REQUIRES_VERSION_HISTORY",
+          "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION"
+        ],
+        "review": "REVIEW",
+        "review_tasks": [
+          {
+            "code": "POLICY_CHANGE_REQUIRES_VERSION_HISTORY",
+            "event_ids": [
+              "e0",
+              "e1",
+              "e2"
+            ],
+            "owner_role": "QA policy owner",
+            "required_evidence": "Approved policy version timeline for the affected event dates."
+          },
+          {
+            "code": "POLICY_NOT_EFFECTIVE_AT_OPEN",
+            "event_ids": [
+              "e0"
+            ],
+            "owner_role": "QA policy owner",
+            "required_evidence": "Approved policy version effective before case opening."
+          },
+          {
+            "code": "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION",
+            "event_ids": [
+              "e2"
+            ],
+            "owner_role": "QA reviewer",
+            "required_evidence": "Do not treat CRM closure as proof; inspect the primary missing requirement."
+          }
+        ],
+        "state": "INSUFFICIENT_EVIDENCE",
+        "timeline": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e2",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ]
+      },
+      "split": "holdout"
+    },
+    {
+      "case": {
+        "as_of": "2026-12-04T00:00:00Z",
+        "conversation_id": "case-procedure-failure",
+        "coverage_through": "2026-12-04T00:00:00Z",
+        "events": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "procedure_failed",
+            "procedure": "billing-review",
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e3",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ],
+        "id": "procedure-failure",
+        "policy": {
+          "effective_from": "2026-11-01T00:00:00Z",
+          "effective_until": "2027-01-01T00:00:00Z",
+          "handoff_procedure": "billing-review",
+          "handoff_queue": "finance-team",
+          "resolution_window_hours": 48,
+          "version": "fixture-v2",
+          "window_basis": "latest_material_ai_answer"
+        }
+      },
+      "expected": "UNRESOLVED",
+      "id": "procedure-failure",
+      "result": {
+        "baseline_status": "RESOLVED",
+        "case_digest": "2d2db781a4b5bfcbd8ac421f6726e9b8863db950eb4f756f713821156fe4df21",
+        "case_id": "procedure-failure",
+        "conversation_id": "case-procedure-failure",
+        "crm_status": "crm_closed",
+        "engine_version": "2",
+        "evidence": [
+          {
+            "event": {
+              "actor": "assistant",
+              "at": "2026-12-01T00:01:00Z",
+              "id": "e1",
+              "kind": "ai_answer",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "assistant-fixture"
+            },
+            "event_digest": "2b3d07f32ab7fcfd1654c7c07fe0f13effcb9399a4488b5a2382f328698a7308"
+          },
+          {
+            "event": {
+              "actor": "assistant",
+              "at": "2026-12-01T00:02:00Z",
+              "id": "e2",
+              "kind": "procedure_failed",
+              "procedure": "billing-review",
+              "queue": null,
+              "ref": null,
+              "source": "assistant-fixture"
+            },
+            "event_digest": "febf2af86326272b4686412aea1b34ce56493352d83f2cc47eababe989a240aa"
+          },
+          {
+            "event": {
+              "actor": "crm",
+              "at": "2026-12-01T00:05:00Z",
+              "id": "e3",
+              "kind": "crm_closed",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "crm-fixture"
+            },
+            "event_digest": "6bd6463fb2b550d4156dcc1d97f119924d597834a565e0624d8a2bdbbe0ab70a"
+          }
+        ],
+        "first_missing_evidence": {
+          "code": "FURTHER_HELP_REQUESTED",
+          "event_ids": [
+            "e1",
+            "e2"
+          ],
+          "owner_role": "QA reviewer",
+          "required_evidence": "Subsequent material answer or documented disposition of the latest request."
+        },
+        "gaps": [],
+        "normalized_event_count": 4,
+        "observation_window": {
+          "answer_at": "2026-12-01T00:01:00Z",
+          "basis": "latest_material_ai_answer",
+          "controlling_answer_id": "e1",
+          "coverage_through": "2026-12-04T00:00:00Z",
+          "elapsed": true,
+          "required_through": "2026-12-03T00:01:00Z"
+        },
+        "packet_digest": "7b9cffa513532353f76f8dce536ae30bf33689328516928149d6317ad2aef3cf",
+        "policy_digest": "457c4fee5ab48efafb2c12d2fb24ef6ce01562487fdc49ac4d9805344f28fc2a",
+        "policy_version": "fixture-v2",
+        "reasons": [
+          "FURTHER_HELP_REQUESTED",
+          "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION"
+        ],
+        "review": "REVIEW",
+        "review_tasks": [
+          {
+            "code": "FURTHER_HELP_REQUESTED",
+            "event_ids": [
+              "e1",
+              "e2"
+            ],
+            "owner_role": "QA reviewer",
+            "required_evidence": "Subsequent material answer or documented disposition of the latest request."
+          },
+          {
+            "code": "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION",
+            "event_ids": [
+              "e3"
+            ],
+            "owner_role": "QA reviewer",
+            "required_evidence": "Do not treat CRM closure as proof; inspect the primary missing requirement."
+          }
+        ],
+        "state": "UNRESOLVED",
+        "timeline": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "procedure_failed",
+            "procedure": "billing-review",
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e3",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ]
+      },
+      "split": "holdout"
+    },
+    {
+      "case": {
+        "as_of": "2026-12-04T00:00:00Z",
+        "conversation_id": "case-ambiguous-order",
+        "coverage_through": "2026-12-04T00:00:00Z",
+        "events": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e2",
+            "kind": "followup",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e3",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ],
+        "id": "ambiguous-order",
+        "policy": {
+          "effective_from": "2026-11-01T00:00:00Z",
+          "effective_until": "2027-01-01T00:00:00Z",
+          "handoff_procedure": "billing-review",
+          "handoff_queue": "finance-team",
+          "resolution_window_hours": 48,
+          "version": "fixture-v2",
+          "window_basis": "latest_material_ai_answer"
+        }
+      },
+      "expected": "INSUFFICIENT_EVIDENCE",
+      "id": "ambiguous-order",
+      "result": {
+        "baseline_status": "RESOLVED",
+        "case_digest": "5b8b6aefbb2a59658e56014daac3547a416d5768b7606ab90872e103f04adf76",
+        "case_id": "ambiguous-order",
+        "conversation_id": "case-ambiguous-order",
+        "crm_status": "crm_closed",
+        "engine_version": "2",
+        "evidence": [
+          {
+            "event": {
+              "actor": "assistant",
+              "at": "2026-12-01T00:01:00Z",
+              "id": "e1",
+              "kind": "ai_answer",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "assistant-fixture"
+            },
+            "event_digest": "2b3d07f32ab7fcfd1654c7c07fe0f13effcb9399a4488b5a2382f328698a7308"
+          },
+          {
+            "event": {
+              "actor": "customer",
+              "at": "2026-12-01T00:01:00Z",
+              "id": "e2",
+              "kind": "followup",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "customer-fixture"
+            },
+            "event_digest": "f0b8cdf3f713057f1f45192beb1e0a7c94d4444d5dc060692283918fd6b38ce1"
+          },
+          {
+            "event": {
+              "actor": "crm",
+              "at": "2026-12-01T00:05:00Z",
+              "id": "e3",
+              "kind": "crm_closed",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "crm-fixture"
+            },
+            "event_digest": "6bd6463fb2b550d4156dcc1d97f119924d597834a565e0624d8a2bdbbe0ab70a"
+          }
+        ],
+        "first_missing_evidence": {
+          "code": "SAME_TIMESTAMP_ORDER_UNPROVEN",
+          "event_ids": [
+            "e1",
+            "e2"
+          ],
+          "owner_role": "Helpdesk data owner",
+          "required_evidence": "Authoritative event sequence or subsecond timestamps for tied records."
+        },
+        "gaps": [
+          "SAME_TIMESTAMP_ORDER_UNPROVEN"
+        ],
+        "normalized_event_count": 4,
+        "observation_window": null,
+        "packet_digest": "08d5c08e07f5891f48753bac7910ac8303f38bd17406ba43f6b50edffc9cf63f",
+        "policy_digest": "457c4fee5ab48efafb2c12d2fb24ef6ce01562487fdc49ac4d9805344f28fc2a",
+        "policy_version": "fixture-v2",
+        "reasons": [
+          "SAME_TIMESTAMP_ORDER_UNPROVEN",
+          "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION"
+        ],
+        "review": "REVIEW",
+        "review_tasks": [
+          {
+            "code": "SAME_TIMESTAMP_ORDER_UNPROVEN",
+            "event_ids": [
+              "e1",
+              "e2"
+            ],
+            "owner_role": "Helpdesk data owner",
+            "required_evidence": "Authoritative event sequence or subsecond timestamps for tied records."
+          },
+          {
+            "code": "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION",
+            "event_ids": [
+              "e3"
+            ],
+            "owner_role": "QA reviewer",
+            "required_evidence": "Do not treat CRM closure as proof; inspect the primary missing requirement."
+          }
+        ],
+        "state": "INSUFFICIENT_EVIDENCE",
+        "timeline": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e2",
+            "kind": "followup",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e3",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ]
+      },
+      "split": "holdout"
+    },
+    {
+      "case": {
+        "as_of": "2026-12-04T00:00:00Z",
+        "conversation_id": "case-missing-trigger",
+        "coverage_through": "2026-12-04T00:00:00Z",
+        "events": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "router",
+            "at": "2026-12-01T00:03:00Z",
+            "id": "e2",
+            "kind": "handoff_routed",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "missing",
+            "source": "router-fixture"
+          },
+          {
+            "actor": "human",
+            "at": "2026-12-01T00:04:00Z",
+            "id": "e3",
+            "kind": "human_accepted",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e2",
+            "source": "human-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e4",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ],
+        "id": "missing-trigger",
+        "policy": {
+          "effective_from": "2026-11-01T00:00:00Z",
+          "effective_until": "2027-01-01T00:00:00Z",
+          "handoff_procedure": "billing-review",
+          "handoff_queue": "finance-team",
+          "resolution_window_hours": 48,
+          "version": "fixture-v2",
+          "window_basis": "latest_material_ai_answer"
+        }
+      },
+      "expected": "INSUFFICIENT_EVIDENCE",
+      "id": "missing-trigger",
+      "result": {
+        "baseline_status": "RESOLVED",
+        "case_digest": "b73866c9b4bb9ad18d37c28c8c479d8e90e3103e0032c71b5e96e8085287e951",
+        "case_id": "missing-trigger",
+        "conversation_id": "case-missing-trigger",
+        "crm_status": "crm_closed",
+        "engine_version": "2",
+        "evidence": [
+          {
+            "event": {
+              "actor": "router",
+              "at": "2026-12-01T00:03:00Z",
+              "id": "e2",
+              "kind": "handoff_routed",
+              "procedure": null,
+              "queue": "finance-team",
+              "ref": "missing",
+              "source": "router-fixture"
+            },
+            "event_digest": "47960ba38e8274f27f648807c8d5ca0c51d447a686c580ee66f995e53fb05091"
+          },
+          {
+            "event": {
+              "actor": "crm",
+              "at": "2026-12-01T00:05:00Z",
+              "id": "e4",
+              "kind": "crm_closed",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "crm-fixture"
+            },
+            "event_digest": "e1e30265bf66963f755bbd23f6f399467b71b89f3d6edbd41ac9b18fec10daff"
+          }
+        ],
+        "first_missing_evidence": {
+          "code": "HANDOFF_TRIGGER_UNVERIFIED",
+          "event_ids": [
+            "e2"
+          ],
+          "owner_role": "Helpdesk data owner",
+          "required_evidence": "Original request or completed procedure event with matching trigger ID and earlier timestamp."
+        },
+        "gaps": [
+          "HANDOFF_TRIGGER_UNVERIFIED"
+        ],
+        "normalized_event_count": 5,
+        "observation_window": null,
+        "packet_digest": "a982890ff799574bc7ae375b1e973209e0dad4fcfb358e9a87cd59dbdb9fe11e",
+        "policy_digest": "457c4fee5ab48efafb2c12d2fb24ef6ce01562487fdc49ac4d9805344f28fc2a",
+        "policy_version": "fixture-v2",
+        "reasons": [
+          "HANDOFF_TRIGGER_UNVERIFIED",
+          "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION"
+        ],
+        "review": "REVIEW",
+        "review_tasks": [
+          {
+            "code": "HANDOFF_TRIGGER_UNVERIFIED",
+            "event_ids": [
+              "e2"
+            ],
+            "owner_role": "Helpdesk data owner",
+            "required_evidence": "Original request or completed procedure event with matching trigger ID and earlier timestamp."
+          },
+          {
+            "code": "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION",
+            "event_ids": [
+              "e4"
+            ],
+            "owner_role": "QA reviewer",
+            "required_evidence": "Do not treat CRM closure as proof; inspect the primary missing requirement."
+          }
+        ],
+        "state": "INSUFFICIENT_EVIDENCE",
+        "timeline": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "router",
+            "at": "2026-12-01T00:03:00Z",
+            "id": "e2",
+            "kind": "handoff_routed",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "missing",
+            "source": "router-fixture"
+          },
+          {
+            "actor": "human",
+            "at": "2026-12-01T00:04:00Z",
+            "id": "e3",
+            "kind": "human_accepted",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e2",
+            "source": "human-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e4",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ]
+      },
+      "split": "holdout"
+    },
+    {
+      "case": {
+        "as_of": "2026-12-04T00:00:00Z",
+        "conversation_id": "case-duplicate-accept",
+        "coverage_through": "2026-12-04T00:00:00Z",
+        "events": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "procedure_completed",
+            "procedure": "billing-review",
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "router",
+            "at": "2026-12-01T00:03:00Z",
+            "id": "e3",
+            "kind": "handoff_routed",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e2",
+            "source": "router-fixture"
+          },
+          {
+            "actor": "human",
+            "at": "2026-12-01T00:04:00Z",
+            "id": "e4",
+            "kind": "human_accepted",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e3",
+            "source": "human-fixture"
+          },
+          {
+            "actor": "human",
+            "at": "2026-12-01T00:06:00Z",
+            "id": "e5",
+            "kind": "human_accepted",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e3",
+            "source": "human-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e6",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ],
+        "id": "duplicate-accept",
+        "policy": {
+          "effective_from": "2026-11-01T00:00:00Z",
+          "effective_until": "2027-01-01T00:00:00Z",
+          "handoff_procedure": "billing-review",
+          "handoff_queue": "finance-team",
+          "resolution_window_hours": 48,
+          "version": "fixture-v2",
+          "window_basis": "latest_material_ai_answer"
+        }
+      },
+      "expected": "INSUFFICIENT_EVIDENCE",
+      "id": "duplicate-accept",
+      "result": {
+        "baseline_status": "RESOLVED",
+        "case_digest": "7ea55a43bf2aa5f1874fc04c9417108a350b0174de2c309314c1a8bd4cd70267",
+        "case_id": "duplicate-accept",
+        "conversation_id": "case-duplicate-accept",
+        "crm_status": "crm_closed",
+        "engine_version": "2",
+        "evidence": [
+          {
+            "event": {
+              "actor": "router",
+              "at": "2026-12-01T00:03:00Z",
+              "id": "e3",
+              "kind": "handoff_routed",
+              "procedure": null,
+              "queue": "finance-team",
+              "ref": "e2",
+              "source": "router-fixture"
+            },
+            "event_digest": "2353352b68d0aaa2a6a20eb306c4ef1d0d17c102f6a1c737bd3f6e449aa68391"
+          },
+          {
+            "event": {
+              "actor": "human",
+              "at": "2026-12-01T00:04:00Z",
+              "id": "e4",
+              "kind": "human_accepted",
+              "procedure": null,
+              "queue": "finance-team",
+              "ref": "e3",
+              "source": "human-fixture"
+            },
+            "event_digest": "6183c7a0a4025314871e7fe9408268eb4c8ff97ab4f0b46fc9497606fc6f81ff"
+          },
+          {
+            "event": {
+              "actor": "crm",
+              "at": "2026-12-01T00:05:00Z",
+              "id": "e6",
+              "kind": "crm_closed",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "crm-fixture"
+            },
+            "event_digest": "803808114bc4684127a4e2978a97929e7dde58f9a3acb0a9a7a515c4d008abe3"
+          },
+          {
+            "event": {
+              "actor": "human",
+              "at": "2026-12-01T00:06:00Z",
+              "id": "e5",
+              "kind": "human_accepted",
+              "procedure": null,
+              "queue": "finance-team",
+              "ref": "e3",
+              "source": "human-fixture"
+            },
+            "event_digest": "b3455d1d1ffc4d902f66fbcbbfacf7e24bff1383add5e5f1c5a9e1e39d100ff4"
+          }
+        ],
+        "first_missing_evidence": {
+          "code": "MULTIPLE_HANDOFF_ACCEPTANCES",
+          "event_ids": [
+            "e3",
+            "e4",
+            "e5"
+          ],
+          "owner_role": "Queue owner",
+          "required_evidence": "Determine which acceptance record is authoritative; supply deduplication evidence."
+        },
+        "gaps": [
+          "MULTIPLE_HANDOFF_ACCEPTANCES"
+        ],
+        "normalized_event_count": 7,
+        "observation_window": null,
+        "packet_digest": "ef985ac1539608d362ea75e313eac3031e2509f520b8184871f260178e646e87",
+        "policy_digest": "457c4fee5ab48efafb2c12d2fb24ef6ce01562487fdc49ac4d9805344f28fc2a",
+        "policy_version": "fixture-v2",
+        "reasons": [
+          "MULTIPLE_HANDOFF_ACCEPTANCES",
+          "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION"
+        ],
+        "review": "REVIEW",
+        "review_tasks": [
+          {
+            "code": "MULTIPLE_HANDOFF_ACCEPTANCES",
+            "event_ids": [
+              "e3",
+              "e4",
+              "e5"
+            ],
+            "owner_role": "Queue owner",
+            "required_evidence": "Determine which acceptance record is authoritative; supply deduplication evidence."
+          },
+          {
+            "code": "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION",
+            "event_ids": [
+              "e6"
+            ],
+            "owner_role": "QA reviewer",
+            "required_evidence": "Do not treat CRM closure as proof; inspect the primary missing requirement."
+          }
+        ],
+        "state": "INSUFFICIENT_EVIDENCE",
+        "timeline": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "procedure_completed",
+            "procedure": "billing-review",
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "router",
+            "at": "2026-12-01T00:03:00Z",
+            "id": "e3",
+            "kind": "handoff_routed",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e2",
+            "source": "router-fixture"
+          },
+          {
+            "actor": "human",
+            "at": "2026-12-01T00:04:00Z",
+            "id": "e4",
+            "kind": "human_accepted",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e3",
+            "source": "human-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e6",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          },
+          {
+            "actor": "human",
+            "at": "2026-12-01T00:06:00Z",
+            "id": "e5",
+            "kind": "human_accepted",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e3",
+            "source": "human-fixture"
+          }
+        ]
+      },
+      "split": "holdout"
+    },
+    {
+      "case": {
+        "as_of": "2026-12-03T01:00:00Z",
+        "conversation_id": "case-audit-late-reply",
+        "coverage_through": "2026-12-03T01:00:00Z",
+        "events": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "customer",
+            "at": "2026-12-02T23:50:00Z",
+            "id": "e2",
+            "kind": "followup",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-03T00:00:00Z",
+            "id": "e3",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          }
+        ],
+        "id": "audit-late-reply",
+        "policy": {
+          "effective_from": "2026-11-01T00:00:00Z",
+          "effective_until": "2027-01-01T00:00:00Z",
+          "handoff_procedure": "billing-review",
+          "handoff_queue": "finance-team",
+          "resolution_window_hours": 48,
+          "version": "fixture-v2",
+          "window_basis": "latest_material_ai_answer"
+        }
+      },
+      "expected": "PENDING_WINDOW",
+      "id": "audit-late-reply",
+      "result": {
+        "baseline_status": "NOT_RESOLVED",
+        "case_digest": "68ecf1900d572fa19a147b18b4ac27516986a3085c7f97c5b410996143950bf7",
+        "case_id": "audit-late-reply",
+        "conversation_id": "case-audit-late-reply",
+        "crm_status": "UNRECORDED",
+        "engine_version": "2",
+        "evidence": [
+          {
+            "event": {
+              "actor": "assistant",
+              "at": "2026-12-03T00:00:00Z",
+              "id": "e3",
+              "kind": "ai_answer",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "assistant-fixture"
+            },
+            "event_digest": "ea530e4028904d278531096cc6d7df3f6bba598a0bfad473f1f5334400a0d5c2"
+          }
+        ],
+        "first_missing_evidence": {
+          "code": "OBSERVATION_WINDOW_INCOMPLETE",
+          "event_ids": [
+            "e3"
+          ],
+          "owner_role": "Helpdesk data owner",
+          "required_evidence": "Extend authoritative event coverage to the controlling answer deadline."
+        },
+        "gaps": [],
+        "normalized_event_count": 4,
+        "observation_window": {
+          "answer_at": "2026-12-03T00:00:00Z",
+          "basis": "latest_material_ai_answer",
+          "controlling_answer_id": "e3",
+          "coverage_through": "2026-12-03T01:00:00Z",
+          "elapsed": false,
+          "required_through": "2026-12-05T00:00:00Z"
+        },
+        "packet_digest": "3bad62a2a58a81aa80f3f9785c986d01ef86333cae81019722cdfed270f7ed6f",
+        "policy_digest": "457c4fee5ab48efafb2c12d2fb24ef6ce01562487fdc49ac4d9805344f28fc2a",
+        "policy_version": "fixture-v2",
+        "reasons": [
+          "OBSERVATION_WINDOW_INCOMPLETE"
+        ],
+        "review": "REVIEW",
+        "review_tasks": [
+          {
+            "code": "OBSERVATION_WINDOW_INCOMPLETE",
+            "event_ids": [
+              "e3"
+            ],
+            "owner_role": "Helpdesk data owner",
+            "required_evidence": "Extend authoritative event coverage to the controlling answer deadline."
+          }
+        ],
+        "state": "PENDING_WINDOW",
+        "timeline": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "customer",
+            "at": "2026-12-02T23:50:00Z",
+            "id": "e2",
+            "kind": "followup",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-03T00:00:00Z",
+            "id": "e3",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          }
+        ]
+      },
+      "split": "audit-regression"
+    },
+    {
+      "case": {
+        "as_of": "2026-12-05T00:00:00Z",
+        "conversation_id": "case-audit-latest-boundary",
+        "coverage_through": "2026-12-05T00:00:00Z",
+        "events": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "customer",
+            "at": "2026-12-02T23:50:00Z",
+            "id": "e2",
+            "kind": "followup",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-03T00:00:00Z",
+            "id": "e3",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          }
+        ],
+        "id": "audit-latest-boundary",
+        "policy": {
+          "effective_from": "2026-11-01T00:00:00Z",
+          "effective_until": "2027-01-01T00:00:00Z",
+          "handoff_procedure": "billing-review",
+          "handoff_queue": "finance-team",
+          "resolution_window_hours": 48,
+          "version": "fixture-v2",
+          "window_basis": "latest_material_ai_answer"
+        }
+      },
+      "expected": "ASSUMED_NO_FURTHER_HELP",
+      "id": "audit-latest-boundary",
+      "result": {
+        "baseline_status": "NOT_RESOLVED",
+        "case_digest": "77a19a672b1e043a48f9f4a836c3bd871fb596342cff666b7b991be74b8ecec8",
+        "case_id": "audit-latest-boundary",
+        "conversation_id": "case-audit-latest-boundary",
+        "crm_status": "UNRECORDED",
+        "engine_version": "2",
+        "evidence": [
+          {
+            "event": {
+              "actor": "assistant",
+              "at": "2026-12-03T00:00:00Z",
+              "id": "e3",
+              "kind": "ai_answer",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "assistant-fixture"
+            },
+            "event_digest": "ea530e4028904d278531096cc6d7df3f6bba598a0bfad473f1f5334400a0d5c2"
+          }
+        ],
+        "first_missing_evidence": {
+          "code": "WINDOW_ELAPSED_WITHOUT_OBSERVED_HELP",
+          "event_ids": [
+            "e3"
+          ],
+          "owner_role": "QA reviewer",
+          "required_evidence": "Explicit confirmation or independently verified human disposition, if claiming confirmation."
+        },
+        "gaps": [],
+        "normalized_event_count": 4,
+        "observation_window": {
+          "answer_at": "2026-12-03T00:00:00Z",
+          "basis": "latest_material_ai_answer",
+          "controlling_answer_id": "e3",
+          "coverage_through": "2026-12-05T00:00:00Z",
+          "elapsed": true,
+          "required_through": "2026-12-05T00:00:00Z"
+        },
+        "packet_digest": "aa5729095f0e971a46f65625059e861fb06991637a31effb41d9512c227a9995",
+        "policy_digest": "457c4fee5ab48efafb2c12d2fb24ef6ce01562487fdc49ac4d9805344f28fc2a",
+        "policy_version": "fixture-v2",
+        "reasons": [
+          "WINDOW_ELAPSED_WITHOUT_OBSERVED_HELP"
+        ],
+        "review": "REVIEW",
+        "review_tasks": [
+          {
+            "code": "WINDOW_ELAPSED_WITHOUT_OBSERVED_HELP",
+            "event_ids": [
+              "e3"
+            ],
+            "owner_role": "QA reviewer",
+            "required_evidence": "Explicit confirmation or independently verified human disposition, if claiming confirmation."
+          }
+        ],
+        "state": "ASSUMED_NO_FURTHER_HELP",
+        "timeline": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "customer",
+            "at": "2026-12-02T23:50:00Z",
+            "id": "e2",
+            "kind": "followup",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-03T00:00:00Z",
+            "id": "e3",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          }
+        ]
+      },
+      "split": "audit-regression"
+    },
+    {
+      "case": {
+        "as_of": "2026-12-04T00:00:00Z",
+        "conversation_id": "case-audit-route-missing",
+        "coverage_through": "2026-12-04T00:00:00Z",
+        "events": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "procedure_completed",
+            "procedure": "billing-review",
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e3",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ],
+        "id": "audit-route-missing",
+        "policy": {
+          "effective_from": "2026-11-01T00:00:00Z",
+          "effective_until": "2027-01-01T00:00:00Z",
+          "handoff_procedure": "billing-review",
+          "handoff_queue": "finance-team",
+          "resolution_window_hours": 48,
+          "version": "fixture-v2",
+          "window_basis": "latest_material_ai_answer"
+        }
+      },
+      "expected": "INSUFFICIENT_EVIDENCE",
+      "id": "audit-route-missing",
+      "result": {
+        "baseline_status": "RESOLVED",
+        "case_digest": "94f83326b7d070238ccf31c8061d3fa6ab05dc2b8b0d67cdde6ca8e2ca21020d",
+        "case_id": "audit-route-missing",
+        "conversation_id": "case-audit-route-missing",
+        "crm_status": "crm_closed",
+        "engine_version": "2",
+        "evidence": [
+          {
+            "event": {
+              "actor": "assistant",
+              "at": "2026-12-01T00:02:00Z",
+              "id": "e2",
+              "kind": "procedure_completed",
+              "procedure": "billing-review",
+              "queue": null,
+              "ref": null,
+              "source": "assistant-fixture"
+            },
+            "event_digest": "1c29347f5366c85de810217bae4ec0bf1e0a2f5ebcba1a542d88c5418f130c65"
+          },
+          {
+            "event": {
+              "actor": "crm",
+              "at": "2026-12-01T00:05:00Z",
+              "id": "e3",
+              "kind": "crm_closed",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "crm-fixture"
+            },
+            "event_digest": "6bd6463fb2b550d4156dcc1d97f119924d597834a565e0624d8a2bdbbe0ab70a"
+          }
+        ],
+        "first_missing_evidence": {
+          "code": "PROCEDURE_ROUTE_MISSING",
+          "event_ids": [
+            "e2"
+          ],
+          "owner_role": "Routing-system owner",
+          "required_evidence": "Route event referencing the completed procedure, including destination queue."
+        },
+        "gaps": [
+          "PROCEDURE_ROUTE_MISSING"
+        ],
+        "normalized_event_count": 4,
+        "observation_window": null,
+        "packet_digest": "f7f949a929b195fd8e860fd5a547f5ea1d7d994f5a7a40aa5d4d0d0d7b089764",
+        "policy_digest": "457c4fee5ab48efafb2c12d2fb24ef6ce01562487fdc49ac4d9805344f28fc2a",
+        "policy_version": "fixture-v2",
+        "reasons": [
+          "PROCEDURE_ROUTE_MISSING",
+          "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION"
+        ],
+        "review": "REVIEW",
+        "review_tasks": [
+          {
+            "code": "PROCEDURE_ROUTE_MISSING",
+            "event_ids": [
+              "e2"
+            ],
+            "owner_role": "Routing-system owner",
+            "required_evidence": "Route event referencing the completed procedure, including destination queue."
+          },
+          {
+            "code": "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION",
+            "event_ids": [
+              "e3"
+            ],
+            "owner_role": "QA reviewer",
+            "required_evidence": "Do not treat CRM closure as proof; inspect the primary missing requirement."
+          }
+        ],
+        "state": "INSUFFICIENT_EVIDENCE",
+        "timeline": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "procedure_completed",
+            "procedure": "billing-review",
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e3",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          }
+        ]
+      },
+      "split": "audit-regression"
+    },
+    {
+      "case": {
+        "as_of": "2026-12-04T00:00:00Z",
+        "conversation_id": "case-audit-after-handoff",
+        "coverage_through": "2026-12-04T00:00:00Z",
+        "events": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "procedure_completed",
+            "procedure": "billing-review",
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "router",
+            "at": "2026-12-01T00:03:00Z",
+            "id": "e3",
+            "kind": "handoff_routed",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e2",
+            "source": "router-fixture"
+          },
+          {
+            "actor": "human",
+            "at": "2026-12-01T00:04:00Z",
+            "id": "e4",
+            "kind": "human_accepted",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e3",
+            "source": "human-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e5",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          },
+          {
+            "actor": "customer",
+            "at": "2026-12-01T01:00:00Z",
+            "id": "e6",
+            "kind": "followup",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          }
+        ],
+        "id": "audit-after-handoff",
+        "policy": {
+          "effective_from": "2026-11-01T00:00:00Z",
+          "effective_until": "2027-01-01T00:00:00Z",
+          "handoff_procedure": "billing-review",
+          "handoff_queue": "finance-team",
+          "resolution_window_hours": 48,
+          "version": "fixture-v2",
+          "window_basis": "latest_material_ai_answer"
+        }
+      },
+      "expected": "UNRESOLVED",
+      "id": "audit-after-handoff",
+      "result": {
+        "baseline_status": "RESOLVED",
+        "case_digest": "9dacd839b62e4f518e25cafb4422c48cdae0323dbe407097031f131f3e0f1300",
+        "case_id": "audit-after-handoff",
+        "conversation_id": "case-audit-after-handoff",
+        "crm_status": "crm_closed",
+        "engine_version": "2",
+        "evidence": [
+          {
+            "event": {
+              "actor": "assistant",
+              "at": "2026-12-01T00:02:00Z",
+              "id": "e2",
+              "kind": "procedure_completed",
+              "procedure": "billing-review",
+              "queue": null,
+              "ref": null,
+              "source": "assistant-fixture"
+            },
+            "event_digest": "1c29347f5366c85de810217bae4ec0bf1e0a2f5ebcba1a542d88c5418f130c65"
+          },
+          {
+            "event": {
+              "actor": "router",
+              "at": "2026-12-01T00:03:00Z",
+              "id": "e3",
+              "kind": "handoff_routed",
+              "procedure": null,
+              "queue": "finance-team",
+              "ref": "e2",
+              "source": "router-fixture"
+            },
+            "event_digest": "2353352b68d0aaa2a6a20eb306c4ef1d0d17c102f6a1c737bd3f6e449aa68391"
+          },
+          {
+            "event": {
+              "actor": "human",
+              "at": "2026-12-01T00:04:00Z",
+              "id": "e4",
+              "kind": "human_accepted",
+              "procedure": null,
+              "queue": "finance-team",
+              "ref": "e3",
+              "source": "human-fixture"
+            },
+            "event_digest": "6183c7a0a4025314871e7fe9408268eb4c8ff97ab4f0b46fc9497606fc6f81ff"
+          },
+          {
+            "event": {
+              "actor": "crm",
+              "at": "2026-12-01T00:05:00Z",
+              "id": "e5",
+              "kind": "crm_closed",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "crm-fixture"
+            },
+            "event_digest": "2ac60dbce889cb87aa5c1c479336a0fca1ec06ee5e10709885a203466a5a972c"
+          },
+          {
+            "event": {
+              "actor": "customer",
+              "at": "2026-12-01T01:00:00Z",
+              "id": "e6",
+              "kind": "followup",
+              "procedure": null,
+              "queue": null,
+              "ref": null,
+              "source": "customer-fixture"
+            },
+            "event_digest": "3a93d2fceec8fadd4f74b615186a5acfa4c82ebee396f91218eb483d03e02115"
+          }
+        ],
+        "first_missing_evidence": {
+          "code": "FURTHER_HELP_AFTER_HANDOFF",
+          "event_ids": [
+            "e2",
+            "e3",
+            "e4",
+            "e6"
+          ],
+          "owner_role": "Queue owner",
+          "required_evidence": "Disposition of the request recorded after handoff acceptance."
+        },
+        "gaps": [],
+        "normalized_event_count": 7,
+        "observation_window": null,
+        "packet_digest": "93dbe339407341e8bf816876151b7efeaae4aa2a950ff0d74383a3144412fbac",
+        "policy_digest": "457c4fee5ab48efafb2c12d2fb24ef6ce01562487fdc49ac4d9805344f28fc2a",
+        "policy_version": "fixture-v2",
+        "reasons": [
+          "FURTHER_HELP_AFTER_HANDOFF",
+          "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION"
+        ],
+        "review": "REVIEW",
+        "review_tasks": [
+          {
+            "code": "FURTHER_HELP_AFTER_HANDOFF",
+            "event_ids": [
+              "e2",
+              "e3",
+              "e4",
+              "e6"
+            ],
+            "owner_role": "Queue owner",
+            "required_evidence": "Disposition of the request recorded after handoff acceptance."
+          },
+          {
+            "code": "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION",
+            "event_ids": [
+              "e5"
+            ],
+            "owner_role": "QA reviewer",
+            "required_evidence": "Do not treat CRM closure as proof; inspect the primary missing requirement."
+          }
+        ],
+        "state": "UNRESOLVED",
+        "timeline": [
+          {
+            "actor": "customer",
+            "at": "2026-12-01T00:00:00Z",
+            "id": "e0",
+            "kind": "opened",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:01:00Z",
+            "id": "e1",
+            "kind": "ai_answer",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "assistant",
+            "at": "2026-12-01T00:02:00Z",
+            "id": "e2",
+            "kind": "procedure_completed",
+            "procedure": "billing-review",
+            "queue": null,
+            "ref": null,
+            "source": "assistant-fixture"
+          },
+          {
+            "actor": "router",
+            "at": "2026-12-01T00:03:00Z",
+            "id": "e3",
+            "kind": "handoff_routed",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e2",
+            "source": "router-fixture"
+          },
+          {
+            "actor": "human",
+            "at": "2026-12-01T00:04:00Z",
+            "id": "e4",
+            "kind": "human_accepted",
+            "procedure": null,
+            "queue": "finance-team",
+            "ref": "e3",
+            "source": "human-fixture"
+          },
+          {
+            "actor": "crm",
+            "at": "2026-12-01T00:05:00Z",
+            "id": "e5",
+            "kind": "crm_closed",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "crm-fixture"
+          },
+          {
+            "actor": "customer",
+            "at": "2026-12-01T01:00:00Z",
+            "id": "e6",
+            "kind": "followup",
+            "procedure": null,
+            "queue": null,
+            "ref": null,
+            "source": "customer-fixture"
+          }
+        ]
+      },
+      "split": "audit-regression"
+    }
+  ],
+  "digest": "9da0b93fa191db06801f3e69751c255a345d2f041d64060ab642434018dba0c6",
+  "metrics": {
+    "audit_regression_cases": 4,
+    "audit_regression_matches": 4,
+    "closed_status_baseline": {
+      "binary_correct": 3,
+      "missed_supported_resolution": 0,
+      "unsupported_resolution_flags": 14
+    },
+    "disputetrace": {
+      "binary_correct": 17,
+      "missed_supported_resolution": 0,
+      "unsupported_resolution_flags": 0
+    },
+    "exact_state_matches": 17,
+    "explicit_event_baseline": {
+      "binary_correct": 15,
+      "missed_supported_resolution": 0,
+      "unsupported_resolution_flags": 2
+    },
+    "holdout_cases": 17
+  },
+  "scope": "Authored, fictional closed-case QA event fixtures; not customer data or vendor billing adjudication"
+}
