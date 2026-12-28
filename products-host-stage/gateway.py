@@ -12,11 +12,11 @@ GET={
  'datachronos':('/api/scenarios','/api/adaptive-benchmark','/api/benchmark'),
  'dispute-trace':('/api/evidence',),'incident-atlas':('/api/evidence',),
  'infermesh':('/api/health','/api/benchmark','/api/cpu-probe'),
- 'labscope':('/health','/catalog'), 'revenue-reconcile':('/api/cases',),
+ 'labscope':('/health','/catalog','/api/recorded-llm-v1','/api/recorded-uci-v1','/api/recorded-provenance-v1'), 'revenue-reconcile':('/api/cases',),
  'supplymesh':('/api/v1/case','/api/v1/health'),'visionforge':('/health','/catalog','/release-evidence'),'agentproof':()
 }
 POST={'contractops':('/run','/portfolio','/delta'),'datachronos':('/api/plan','/api/run'),
-'dispute-trace':('/api/analyze',),'incident-atlas':('/api/analyze','/api/reproduce'),'infermesh':('/api/simulate',),
+'dispute-trace':('/api/analyze',),'incident-atlas':('/api/analyze','/api/reproduce','/api/multifault'),'infermesh':('/api/simulate',),
 'labscope':('/run',),'revenue-reconcile':('/api/analyze',),'supplymesh':('/api/v1/optimize','/api/v1/review'),'visionforge':('/run',),'agentproof':('/api/run',)}
 STATE={'datachronos','supplymesh','labscope','visionforge'}
 TTL=120; API_TIMEOUT=35; MAX_BODY=2_000_000;MAX_RESULT=4_000_000; RSS_CAP_KB=int(os.environ.get("RSS_CAP_MIB","400"))*1024; AGENT_MODE=os.environ.get("AGENTPROOF_MODE","sqlite"); assert AGENT_MODE in ("sqlite","postgres"); CHILD_PORT=0
@@ -129,6 +129,9 @@ def fixture_only(slug,body,path=None):
    d=json.loads((ROOT/slug/'fixtures/heldout'/f'{name}.json').read_text())
    if q==d:return
   raise ValueError('fixture only')
+ if slug=='incident-atlas' and path=='/api/multifault':
+  if q not in [{'case_id':c} for c in ('chain-masked-failure','multi-route','missing-success-span','healthy-partial','healthy-complete')]:raise ValueError('fixture only')
+  return
  if slug in ('incident-atlas','dispute-trace'):
   _,e,_=proxy('GET','/api/evidence');e=json.loads(e)
   if slug=='incident-atlas' and path=='/api/reproduce':
@@ -200,9 +203,14 @@ class Handler(BaseHTTPRequestHandler):
    d=read_static(slug,path)
    return self.send(200,*d,session=session if not cookie else None) if d else self.send(404,{'error':'not found'})
   # These original recorded artifacts are informational GETs; execution POSTs remain live.
-  recorded={('infermesh','/api/benchmark'):'artifacts/benchmark.json',('infermesh','/api/cpu-probe'):'artifacts/cpu_probe.json',('datachronos','/api/benchmark'):'artifacts/benchmark.json',('datachronos','/api/adaptive-benchmark'):'artifacts/adaptive-benchmark.json'}
+  recorded={('labscope','/api/recorded-llm-v1'):'recorded/llm-v1.json',('labscope','/api/recorded-uci-v1'):'recorded/uci-v1.json',('labscope','/api/recorded-provenance-v1'):'recorded/provenance-v1.json',('infermesh','/api/benchmark'):'artifacts/benchmark.json',('infermesh','/api/cpu-probe'):'artifacts/cpu_probe.json',('datachronos','/api/benchmark'):'artifacts/benchmark.json',('datachronos','/api/adaptive-benchmark'):'artifacts/adaptive-benchmark.json'}
   if method=='GET' and (slug,path) in recorded:
    raw=(ROOT/slug/recorded[(slug,path)]).read_bytes()
+   if slug=='labscope':
+    try:
+     pins=json.loads((ROOT/slug/'recorded/pins.json').read_text()); valid=hashlib.sha256(raw).hexdigest()==pins[path]
+    except (OSError,KeyError,ValueError):valid=False
+    if not valid:return self.send(409,{'error':'recorded evidence digest mismatch'})
    if len(raw)>MAX_RESULT:return self.send(413,{'error':'response limit'})
    return self.send(200,raw,session=session if not cookie else None)
   body=b''

@@ -4,6 +4,7 @@ from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
 from atlas import analyze
 from demo import run
 from replay import minimize
+from multi_cases import execute_case,CASES
 ROOT=pathlib.Path(__file__).parent
 LIMIT=2_000_000
 class Handler(BaseHTTPRequestHandler):
@@ -15,7 +16,7 @@ class Handler(BaseHTTPRequestHandler):
         elif self.path=="/api/evidence":self.send(200,run())
         else:self.send(404,{"error":"not_found"})
     def do_POST(self):
-        if self.path not in ("/api/analyze","/api/reproduce"):return self.send(404,{"error":"not_found"})
+        if self.path not in ("/api/analyze","/api/reproduce","/api/multifault"):return self.send(404,{"error":"not_found"})
         try:
             if self.headers.get("Content-Type","").split(";")[0]!="application/json":return self.send(415,{"error":"json_required"})
             n=int(self.headers.get("Content-Length","0"))
@@ -27,6 +28,9 @@ class Handler(BaseHTTPRequestHandler):
                     out[k]=v
                 return out
             data=json.loads(self.rfile.read(n),object_pairs_hook=strict)
+            if self.path=="/api/multifault":
+                if type(data) is not dict or set(data)!={"case_id"} or not isinstance(data["case_id"],str):raise ValueError("invalid fixture")
+                return self.send(200,execute_case(data["case_id"]))
             if self.path=="/api/reproduce":
                 if type(data) is not dict or set(data)!={"case_id"} or not isinstance(data["case_id"],str):raise ValueError("invalid fixture")
                 return self.send(200,minimize(data["case_id"]))

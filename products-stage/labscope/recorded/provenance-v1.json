@@ -1,0 +1,21 @@
+{
+  "scope": "Recorded local experiments; no model weights or real-time model service bundled. Not independent buyer data or deployment evidence.",
+  "llm": {
+    "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+    "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+    "license": "Apache-2.0",
+    "asset_sha256": "a7c33f9ef85d06734cc9d1f943f7e2ba57c77e769df727f4d3e217d9f672b0cc",
+    "source": "https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct",
+    "runtime": "ONNXRuntime 1.23.2 CPU; tokenizers 0.22.2; max48 tokens greedy",
+    "reproduce": "recorded/repro/llm/README.md"
+  },
+  "uci": {
+    "dataset": "Marko Bohanec, Car Evaluation (1988), UCI Machine Learning Repository",
+    "doi": "10.24432/C5JP48",
+    "license": "CC BY 4.0",
+    "source": "https://archive.ics.uci.edu/dataset/19/car-evaluation",
+    "asset_sha256": "b703a9ac69f11e64ce8c223c0a40de4d2e9d769f7fb20be5f8f2e8a619893d83",
+    "runtime": "scikit-learn 1.8.0, local fit; grouped split 864/432/432",
+    "reproduce": "recorded/repro/uci/README.md"
+  }
+}

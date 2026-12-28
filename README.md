@@ -21,6 +21,12 @@ Ten runnable engineering studies of enterprise AI assurance, data integrity, mod
 | LabScope | Executable semantic evaluation, metamorphic tests and held-out tasks | [Try it](https://manazafzal.com.au/apps/labscope/) |
 | Dispute Trace | Versioned timeline, evidence of actual customer resolution | [Try it](https://manazafzal.com.au/apps/dispute-trace/) |
 
+## Latest deployed improvement · V2 (28 December 2026)
+
+- **Incident Atlas:** adds five bounded multi-fault scenarios with counterfactual minimal repair sets and a conservative REVIEW result for incomplete traces. The controlled intervention oracle uses more information than passive diagnosis. Actual first-party HTTP verified the three-component repair and partial-capture REVIEW.
+- **LabScope:** adds read-only pinned evidence from actual local SmolLM2-135M-Instruct CPU runs (0/16 valid structured outputs, 16/16 deterministic comparator; BLOCK) and externally authored UCI Car Evaluation data (three fitted models, all BLOCK for evaluation coverage). The public app exposes evidence, not live LLM inference. No model weights or restricted photographs are distributed.
+- Deployed private image commit: `2f5d0036e2b7ac94ced27834b1897953a191620e`. Original ten local semantics and browser regressions passed on V2; new routes and four first-party live acceptance checks passed. The earlier full public test package remains available.
+
 ## Architecture and current evidence
 
 ```mermaid
