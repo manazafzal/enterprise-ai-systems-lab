@@ -1,5 +1,42 @@
-# Ten-product reproducibility source candidate (unpublished)
-Review-only local source candidate, distinct from the deployed portable image. No publishing or external service changes.
+# Enterprise AI Systems Lab
+
+**Manaz Afzal · Melbourne, Australia**
+
+Ten runnable engineering studies of enterprise AI assurance, data integrity, model evaluation and operational decision-making. Each has an actual backend, explicit boundaries, a tested guest workflow and reproducible technical evidence.
+
+[Portfolio](https://manazafzal.com.au/) · [Try AgentProof](https://manazafzal.com.au/apps/agentproof/) · [LinkedIn](https://www.linkedin.com/in/manazafzal/)
+
+## What you can run
+
+| System | Engineering focus | Live guest application |
+|---|---|---|
+| AgentProof | Exact intent, independent approval, idempotent execution and signed receipts | [Try it](https://manazafzal.com.au/apps/agentproof/) |
+| DataChronos | Bitemporal corrections, dependency scope, incremental/full replay | [Try it](https://manazafzal.com.au/apps/datachronos/) |
+| RevenueReconcile | Integer allocation, ambiguity, credits and exception review | [Try it](https://manazafzal.com.au/apps/revenue-reconcile/) |
+| SupplyMesh | Robust purchase-plan comparison and explicit reviewer gate | [Try it](https://manazafzal.com.au/apps/supplymesh/) |
+| InferMesh | Four scheduling policies, synthetic trace benchmark | [Try it](https://manazafzal.com.au/apps/infermesh/) |
+| ContractOps | ACL-aware temporal amendment graph, evidence and notice deadlines | [Try it](https://manazafzal.com.au/apps/contractops/) |
+| Incident Atlas | Instrumented dependency traces and counterfactual replay | [Try it](https://manazafzal.com.au/apps/incident-atlas/) |
+| VisionForge | Model release assurance under visual domain shift; BLOCK retained | [Try it](https://manazafzal.com.au/apps/visionforge/) |
+| LabScope | Executable semantic evaluation, metamorphic tests and held-out tasks | [Try it](https://manazafzal.com.au/apps/labscope/) |
+| Dispute Trace | Versioned timeline, evidence of actual customer resolution | [Try it](https://manazafzal.com.au/apps/dispute-trace/) |
+
+## Architecture and current evidence
+
+```mermaid
+flowchart LR
+    A["Browser / bounded guest"] --> B["Cloudflare first-party gateway"]
+    B --> C["Render / isolated worker processes"]
+    C --> D["Node and Python engines"]
+    D --> E["Ephemeral guest results / evidence"]
+    D -. separate locally tested design .-> F["PostgreSQL / scoped transactions"]
+```
+
+All ten public guest workflows passed independent HTTP semantic verification both at the hosted Render origin and through the first-party domain on 28 December 2026. The reproducibility package was separately tested from a clean local copy: 177 Python unit tests, four Node tests, embedded PostgreSQL invariants, all ten semantic/browser workflows and eight benchmark/demo scripts. See [verification](verification/RESULTS.md).
+
+The hosted sandbox uses synthetic and authored fixtures, not customer information. It runs on a free, bounded compute instance with cold starts and one active compute lease. The separately tested PostgreSQL schema and provider-double auth work are not evidence of live managed customer IAM. No production SLA, real customer deployment, automated payment, purchasing or release authorization is claimed.
+
+This public source review repository is separate from the private deployment repository. The original exact audited source snapshot is commit `2e7c9c2b596a0956533782e432ea1a8e017359ca`; its Git tree is `d83169b7618c3597b2d3c0adeefd4ceca741fac4`. The following reproducibility instructions apply to this source.
  
 ## Reproduce
 Python 3.12, Node 24.24.0, npm, loopback sockets; Linux for the original gateway resource watchdog. Install the pinned packages in a fresh environment:
