@@ -1,7 +1,8 @@
+735edd70a7ed3c5285b27b022fb5846cab4ebb24ac0ce5656f4e8b8e83cd23e1  ./.gitignore
 e434411bab5afdd6db2f70f8a882f6b7582b11030b2fa61687c7ad21f48e752c  ./CONTRIBUTING.md
-e2f5ecc4f5214cb9d62dd4e191605adccb723ed7402fd0db8accbb1655e41a0d  ./README.md
+442fe2cf3631da468624dfdbc68cea31e09f1ed07a1d3b23993cd7960c47536e  ./README.md
 a9cf2d1b78543f2dedbd03662c693912e785b5579c52eedbfdcebe6caee65480  ./SECURITY.md
-0b29ace75ecc10c313ea4a431c1aa370c6f2927436136ed28264cbaff981e759  ./TEST_INVENTORY.txt
+09797048b409e9351138e61bc134c694cdfb43c59c7fd36bd25b6da7c1ed23e0  ./TEST_INVENTORY.txt
 ce50a218e414f20330e8277a491b03f986fbc7f4042e78e6513825bb9d027f26  ./V2-CANDIDATE.md
 7fe47d7ac755aba9d83e90e2f468cd8fa0b58d1a9129e040c05fa2219b52a352  ./controlplane-db-stage/README.md
 253c6ab0d8cf633089f9f5f1b82717df9a1d3f1940653a9c376a890718f7ff26  ./controlplane-db-stage/migrations/004_identity_policy.sql
@@ -272,7 +273,7 @@ c2f7432fc74823892008bff966e13a1b64c2114d0e7b42485bbea83ee2939b11  ./products-sta
 1c65952eee727c90dd1318e93d32a540fe4ddc23d3560e02989ddcffbcb377f3  ./products-stage/visionforge-real-evidence/repeat-verification.json
 d8a562cc5aea451a446eab929e085a34328f62d06c2bfbc4195138e1e99bcf6d  ./products-stage/visionforge-real-evidence/results.json
 3bf2111cecf6678a9bba591b5fe1d70ff752971b3e61910db1e5495cff7f8dd6  ./products-stage/visionforge-real-evidence/source-manifest.json
-fb52b4deb50c54fb548fc48c41640784a79757c4e8ad72fcd5ad6c2258172fbc  ./reproduce.py
+8bfbe28d52d5169dd7e6d9b28269042b8b38212778ae30da0e3bc4a4970cca78  ./reproduce.py
 a8f7be866e27002e0a6c9c60302866d6df113fcf37c0704269b9ab893fd65e40  ./verification/RESULTS.md
 dec14ec96e192b1e8fa6f407cf51f21b5a881ac991c09b31269492df5d0e765f  ./verification/benchmark-clean.txt
 fbf41ad139f56e89b4e434a12249954a9ac2f4baedae85cd10c17881e9cef4b1  ./verification/browser-clean.txt

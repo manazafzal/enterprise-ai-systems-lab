@@ -10,6 +10,8 @@
 ./products-host-stage/evidence/sqlite-gateway-test.txt
 ./products-host-stage/tests/browser.py
 ./products-host-stage/tests/e2e.py
+./products-host-stage/tests/v2.py
+./products-host-stage/tests/v2_browser.py
 ./products-stage/agentproof/sql/bridge-test.sql
 ./products-stage/agentproof/tests/fixture.mjs
 ./products-stage/agentproof/tests/gateway.test.mjs
@@ -35,6 +37,8 @@
 ./products-stage/infermesh/tests/test_http.py
 ./products-stage/labscope/evidence/audit-fix/benchmark-summary.json
 ./products-stage/labscope/evidence/benchmark-summary.json
+./products-stage/labscope/recorded/repro/llm/tests/test_evaluate.py
+./products-stage/labscope/recorded/repro/uci/tests/test_runner.py
 ./products-stage/labscope/tests/browser_check.py
 ./products-stage/labscope/tests/test_audit_manifest.py
 ./products-stage/labscope/tests/test_core.py
