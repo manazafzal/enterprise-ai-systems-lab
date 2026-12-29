@@ -24,7 +24,15 @@ class TinyAttention:
     def forward(self, tokens, past=None):
         prev = 0 if past is None else len(past[0])
         x = self.E[np.asarray(tokens, dtype=np.int64)] + self.P[prev : prev + len(tokens)]
-        q, k, v = x @ self.q, x @ self.k, x @ self.v
+        # A BLAS GEMM may select different float32 reduction kernels for an
+        # entire prefix, a smaller suffix, and a single decoded token. Cache
+        # contents must be independent of how identical input tokens are
+        # partitioned. Use an explicit per-token contraction with the same
+        # summation order in each partition, rather than batch-shape GEMM.
+        q, k, v = (
+            np.einsum("ij,jk->ik", x, weights, optimize=False)
+            for weights in (self.q, self.k, self.v)
+        )
         if past is not None:
             k = np.concatenate((past[0], k))
             v = np.concatenate((past[1], v))

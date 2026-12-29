@@ -151,6 +151,24 @@ class TestEngine(unittest.TestCase):
         incremental, _ = model.forward([nxt], kv)
         self.assertTrue(np.allclose(full2[-1], incremental[-1], rtol=1e-5, atol=1e-6))
 
+    def test_cache_values_identical_across_token_partitions(self):
+        from cpu_probe import TinyAttention, np
+
+        for seed in (7, 77, 81):
+            model = TinyAttention(seed=seed)
+            seq = list(range(33))
+            full, full_cache = model.forward(seq)
+            x = model.E[seq] + model.P[: len(seq)]
+            for cached, weights in zip(full_cache, (model.k, model.v)):
+                # Mathematical projection is unchanged within float32 arithmetic error.
+                np.testing.assert_allclose(cached, x @ weights, rtol=1e-5, atol=1e-6)
+            for split in (1, 8, 16, 32):
+                _, prefix = model.forward(seq[:split])
+                suffix, cache = model.forward(seq[split:], prefix)
+                for whole, recombined in zip(full_cache, cache):
+                    np.testing.assert_array_equal(whole, recombined)
+                np.testing.assert_allclose(full[split:], suffix, rtol=1e-5, atol=1e-6)
+
 
 if __name__ == "__main__":
     unittest.main()

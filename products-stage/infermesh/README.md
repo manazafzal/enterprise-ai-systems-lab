@@ -5,7 +5,7 @@
 Python 3.12; core simulator and loopback API use only stdlib. Optional CPU measurement uses NumPy (installed on this staging host). No install/network needed in this host.
 ```sh
 OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v
-OPENBLAS_NUM_THREADS=1 python cpu_probe.py > artifacts/cpu_probe.json
+OPENBLAS_NUM_THREADS=1 python cpu_probe.py > /tmp/infermesh-cpu-probe-rerun.json
 python bench.py > artifacts/benchmark.json
 python server.py --port 8793
 # Open http://127.0.0.1:8793; run or upload a trace; scrub events; export JSON.
@@ -20,6 +20,18 @@ Deterministic event order: arrivals then completions at equal timestamps, worker
 
 ## Evidence boundary
 1 development trace (1,000 requests, seed 11), 21 holdout combinations = 7 profiles × 3 held-out seeds × 250 requests. No policy retuning after benchmark. Same 4 policies on each trace, 6,250 distinct synthetic requests and 25,000 policy-request observations. Holdout reports all adverse metric comparisons, not a selected winning example. CPU probe actually performs one-layer causal attention forward with random, untrained synthetic weights using NumPy; full and cached suffix logits compared for numerical parity, separately timed full prefill, cached suffix, single token decode (four sequence lengths ×24 measured repeats). No trained LLM quality or GPU inference, no CPU-to-GPU calibration. Measurements are host-specific, not service latency. Cost/energy omitted rather than fabricated.
+
+**Cache parity rectification.** A fresh test of the earlier BLAS matrix projection
+found shape-dependent float32 summation differences in cached K/V values near zero.
+The current CPU probe uses an explicit per-token contraction independent of prefix/
+suffix partition size. The original test tolerance is unchanged; a new test also
+requires exact K/V equality across three random seeds and four split points, and
+compares against the ordinary mathematical matrix projection. This is local
+partition invariance, not cross-hardware bit-for-bit determinism. The recorded
+`artifacts/cpu_probe.json` is retained as historical timing evidence for the earlier
+implementation; rerun the corrected probe into a separate file, not over the
+recorded artifact. Do not compare its measurements to the recorded timings as
+though the CPU implementation or hardware were identical.
 
 ## Limits and next acceptance gates
 - Need authorized real trace samples, actual vLLM/GPU serving baseline, prefill/decode token timing and memory measurements with comparable workloads/configs. Calibrate simulator against independently held-out measured service-time distributions; report residuals and drift, including burst concurrency/batching. Current parameters explicitly synthetic.

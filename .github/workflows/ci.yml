@@ -1,0 +1,57 @@
+name: Systems Lab verification
+
+"on":
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.24.0'
+          cache: npm
+          cache-dependency-path: |
+            products-stage/agentproof/package-lock.json
+            controlplane-db-stage/package-lock.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: products-host-stage/requirements.txt
+      - name: Install pinned local dependencies
+        run: |
+          python -m pip install -r products-host-stage/requirements.txt
+          (cd products-stage/agentproof && npm ci)
+          (cd controlplane-db-stage && npm ci)
+      - name: Verify authored executable syntax and line lengths
+        run: |
+          python - <<'PY'
+          import ast
+          from pathlib import Path
+          import subprocess
+          paths = subprocess.check_output(['git', 'ls-files', '-z']).decode().split('\0')
+          for item in paths:
+              if not item:
+                  continue
+              path = Path(item)
+              if path.suffix not in {'.py', '.js', '.mjs'}:
+                  continue
+              source = path.read_text()
+              if path.suffix == '.py':
+                  ast.parse(source, filename=item)
+              else:
+                  subprocess.run(['node', '--check', item], check=True)
+              for index, line in enumerate(source.splitlines(), 1):
+                  if len(line) > 120:
+                      raise SystemExit(f'{item}:{index} exceeds 120 characters')
+          PY
+      - name: Run offline reproducibility suite
+        run: python reproduce.py
