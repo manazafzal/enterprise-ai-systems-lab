@@ -1,20 +1,20 @@
 """Non-monotone stateful fixture: bounded ordered search, no arbitrary external action."""
 from itertools import permutations
-from diagnosis import inspect,wilson
+from diagnosis import collect_attempt,wilson
 REGISTRY=('s02','s04','s07','s14')
 def investigate_ordered(run,repeats=3,max_executions=180):
-    if repeats!=3 or not 3<=max_executions<=300:raise ValueError('bounded ordered fixture only')
+    if type(repeats) is not int or repeats!=3 or type(max_executions) is not int or not 3<=max_executions<=300:raise ValueError('bounded ordered fixture only')
     groups=[]; count=0; reset=None; examples={}
     def classify(seq):
         nonlocal count,reset
         if count+repeats>max_executions:raise RuntimeError('ordered execution budget exhausted')
         trials=[]
         for k in range(repeats):
-            packet=run(tuple(seq),k);count+=1;summary=inspect(packet);trials.append(summary)
+            count+=1;packet,summary=collect_attempt(run,tuple(seq),k);trials.append(summary)
             if reset is None:reset=summary['reset_sha256']
 
-            if not seq and 'baseline' not in examples:examples['baseline']=packet
-            if seq==('s02','s04','s14') and 'verification' not in examples:examples['verification']=packet
+            if packet is not None and not seq and 'baseline' not in examples:examples['baseline']=packet
+            if packet is not None and seq==('s02','s04','s14') and 'verification' not in examples:examples['verification']=packet
         valid=all(t['reset_sha256']==reset and t['complete'] for t in trials)
         successes=sum(t['complete'] and t['reset_sha256']==reset and t['failed_routes']==0 for t in trials)
         state='REVIEW' if not valid else 'SUCCESS' if successes==repeats else 'FAILURE' if successes==0 else 'UNCERTAIN'

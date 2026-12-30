@@ -1,0 +1,12 @@
+waiting for server to start.... done
+server started
+DATABASE PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+gcp-2025-06-12 OBS 8 AUDITS 8 REPLAY True
+gcp-2026-08-20 OBS 8 AUDITS 8 REPLAY True
+masked-chain OBS 38 AUDITS 1 REPLAY True
+missing-span OBS 19 AUDITS 1 REPLAY True
+unstable-repeat OBS 18 AUDITS 1 REPLAY True
+healthy-complete OBS 20 AUDITS 1 REPLAY True
+budget-review OBS 20 AUDITS 1 REPLAY True
+order-sensitive OBS 38 AUDITS 1 REPLAY True
+PASS real PostgreSQL replay, malformed case, service-only RPC, private schema, tenant isolation, rollback, composite FK, immutable row

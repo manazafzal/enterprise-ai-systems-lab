@@ -40,6 +40,8 @@ python run_evidence.py
 python generate_seed.py
 python formal_eval.py
 python -m unittest discover -s tests -p test_diagnosis.py -v
+python -m unittest discover -s tests -p test_operator_inputs.py -v
+python -m unittest discover -s tests -p test_notice_order.py -v
 node --test tests/test-edge.mjs
 PG_BIN_DIR=/path/to/postgresql/bin PG_SHARE_DIR=/path/to/postgresql/share bash tests/run-postgres.sh
 ```
@@ -77,3 +79,14 @@ evidence lives in `evidence/remediation/`.
 python -m unittest discover -s tests -p test_minimality.py -v
 python minimality_reference.py
 ```
+
+## Operator scenario campaign
+
+A separate [recorded 1,264-case campaign](evidence/scenario-campaign/README.md)
+covers collector integrity, bounded recovery and public-notice chronology.
+All scenarios matched independent expected outcomes after fixing six categories
+of defects (144 red cases before correction). It includes 100 actual local
+20-process probes and 64 reconstructions derived from 16 historical notice rows
+from two public provider incidents. The remaining cases are synthetic/model-based,
+not human trials or production telemetry. Raw and corrected records, reproducible
+runner and regression logs are included; earlier evidence is unchanged.

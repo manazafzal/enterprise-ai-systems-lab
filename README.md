@@ -1,5 +1,7 @@
 # Enterprise AI Systems Lab
 
+**[Operator scenario assurance — corrected candidate results and recorded cases](evidence/scenario-assurance/README.md)**
+
 **Manaz Afzal** · Melbourne, Australia
 
 [Portfolio](https://manazafzal.com.au/) · [CV](https://manazafzal.com.au/cv/) · [Frontier Enterprise AI](https://github.com/manazafzal/frontier-enterprise-ai) · [LinkedIn](https://www.linkedin.com/in/manazafzal/)

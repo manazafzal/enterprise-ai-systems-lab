@@ -89,3 +89,52 @@ No LLM is invoked; the arithmetic is deterministic. The singleton SQL head seria
 writers, a deliberate correctness tradeoff. The SQLite profile measures lock wait under single-writer
 conditions; contention is separately tested with independent connections. These local results do not
 claim production throughput or supported financial prior-period posting.
+
+### 1,200 native scenario checks on the public spending projection
+
+`test-scenario-campaign.sh` starts a disposable loopback PostgreSQL database;
+it never uses a hosted connection. It loads the unchanged pinned public DfT
+projection (543 records) and the original four synthetic amendments; all
+new requests are explicitly fictional operator workflows. The campaign
+uses seed 20261230, 30 distinct scenario families with 40 varied instances
+each: invoices, credits, zero amounts, transfers, date corrections,
+reversals, voids, imports, exact retries, stale reviews, unsupported
+accounting inputs, and atomic rejection of mixed valid/invalid batches.
+The data-dependent historical cutoffs and corrected totals are checked
+against an independent in-memory Python fold, not the SQL implementation.
+A single request or rejected workflow is one case; a replay is counted as
+its own operator workflow (one matched retry of a distinct original request).
+Repeated assertions inside one case do not increase the denominator.
+
+**Observed on PostgreSQL 16.16 and 17.12:** 1,200/1,200 PASS on both; case requests and results were identical after removing timings (1,200 distinct cases, not 2,400).
+Each run had 440 committed corrections,
+40 exact retries returning the stored version without re-execution, and
+720 rejected requests. Every case preserves the expected daily aggregate
+and historical effective/recorded view; all 440 committed changes record
+a native audit with zero mismatches and zero incorrect digests. The initial
+public snapshot remains unchanged. This is AI-executed automated testing,
+not independent human field testing or production certification. It does
+not establish statistical rates for real finance operators, arbitrary dates,
+general-ledger posting, or multitenant production usage.
+
+A newly reproduced correctness defect let a PostgreSQL `infinity` timestamp
+advance the head to a state that rejected every later finite correction.
+The finite-timestamp guard is now in the fresh schema. An optional
+`upgrade-finite-record-time.sql` is supplied for existing v3 installations;
+local migration testing preserved the curated read response, head, revision
+count, and owner-only writer permissions. This is not a deployment claim.
+
+Reproduce on PostgreSQL 16/17 with Python and `psycopg[binary]==3.3.2`:
+
+```sh
+export PG_BIN_DIR=/usr/lib/postgresql/17/bin
+export PG_SHARE_DIR=/usr/share/postgresql/17
+bash test-scenario-campaign.sh --output /tmp/chronos-cases-new.jsonl
+```
+
+The JSONL contains each request, distinct scenario hash, declared outcome,
+expected and observed ledger digests and version, native SQL status, full
+historical check and duration. The shell wrapper rejects use of an existing
+evidence filename. Evidence records timings, so the file hash is specific
+to that execution. The historical fixture is unchanged; its published raw
+source SHA and the selected-row derivation are documented above.

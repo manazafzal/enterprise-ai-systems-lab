@@ -57,7 +57,7 @@ DECLARE h bigint; v bigint; prev_ts timestamptz; req_hash text; previous record;
 BEGIN
  -- December 2025 is closed for this study; only a separately labelled synthetic restatement overlay may be recorded.
  IF p_treatment IS DISTINCT FROM 'SYNTHETIC_RESTATEMENT' THEN RAISE EXCEPTION 'closed period: explicit synthetic restatement required'; END IF;
- IF p_key IS NULL OR p_key !~ '^[A-Za-z0-9_-]{8,96}$' OR p_parent IS NULL OR p_recorded IS NULL OR p_events IS NULL OR jsonb_typeof(p_events)<>'array' THEN RAISE EXCEPTION 'invalid batch'; END IF;
+ IF p_key IS NULL OR p_key !~ '^[A-Za-z0-9_-]{8,96}$' OR p_parent IS NULL OR p_recorded IS NULL OR NOT isfinite(p_recorded) OR p_events IS NULL OR jsonb_typeof(p_events)<>'array' THEN RAISE EXCEPTION 'invalid batch'; END IF;
  IF jsonb_array_length(p_events)<1 OR jsonb_array_length(p_events)>100 OR octet_length(p_events::text)>65536 THEN RAISE EXCEPTION 'bounded batch required'; END IF;
  req_hash:=encode(sha256(convert_to(jsonb_build_object('parent',p_parent,'recorded',p_recorded AT TIME ZONE 'UTC','events',p_events,'treatment',p_treatment)::text,'UTF8')),'hex');
  -- Serialize the head and all old-row reads as part of the same transaction.
