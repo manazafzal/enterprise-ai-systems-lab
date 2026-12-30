@@ -32,3 +32,12 @@ Each compressed JSONL record shard contains complete actual output with expected
 This repository contains DataChronos and Incident Atlas case records.
 Verify with `(cd evidence/scenario-assurance && sha256sum -c SHA256SUMS)`.
 Other systems are in the corresponding public source repositories.
+
+## Browse the recorded case evidence
+
+- [DataChronos — 1,200 scenarios](datachronos/README.md)
+- [Incident Atlas — 1,264 scenarios](atlas/README.md)
+
+[ProofWeave — 1,400 scenarios](https://github.com/manazafzal/last-review-slot/blob/main/v3/evidence/scenario-campaign/REPORT.md)
+
+[Agent Gateway, Release Gate and Decision Register records](https://github.com/manazafzal/frontier-enterprise-ai/tree/main/evidence/scenario-assurance)
