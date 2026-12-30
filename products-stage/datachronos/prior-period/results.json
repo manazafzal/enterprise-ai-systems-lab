@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "concurrency": {
+    "committed": 1,
+    "idempotent_replays": 7
+  },
+  "rollback": "no partial header, postings, outbox or head; retry succeeded",
+  "prior_period": [
+    {
+      "currency": "GBP",
+      "account_id": "clearing-travel",
+      "amount_minor": -140000
+    },
+    {
+      "currency": "GBP",
+      "account_id": "expense-travel",
+      "amount_minor": 140000
+    }
+  ],
+  "after_adjustment": [
+    {
+      "currency": "GBP",
+      "account_id": "clearing-travel",
+      "amount_minor": -127655
+    },
+    {
+      "currency": "GBP",
+      "account_id": "expense-travel",
+      "amount_minor": 127655
+    }
+  ],
+  "as_of_known_before": "unchanged",
+  "duplicate_changed_payload": "rejected",
+  "stale": "rejected",
+  "sealed_date_currency": "rejected",
+  "immutability": "verified",
+  "privileges": "service_role and anon denied",
+  "final_state": "2|2|4|2"
+}

@@ -1,0 +1,37 @@
+{
+  "scope": "Native local PostgreSQL property test over official public baseline plus synthetic restatements; no customer data and no hosted certification. Source archived immutable. Independent external Ed25519 checkpoint with ephemeral erased key; public key requires separate pin. Restored older DB simulation has passing internal audit but fails external signed checkpoint.",
+  "seed": 71915,
+  "operations": 1000,
+  "batches": 10,
+  "checks_per_batch": [
+    "independent Python fold vs incremental materialization",
+    "independent Python fold vs full SQL window reconstruction",
+    "native audit zero discrepancies"
+  ],
+  "end_batch_version": 11,
+  "batch_end_to_end_ms": [
+    78.827,
+    78.005,
+    79.539,
+    69.057,
+    68.109,
+    83.711,
+    92.027,
+    71.055,
+    80.251,
+    71.686
+  ],
+  "historical_views_byte_identical": true,
+  "orphan_batches": 0,
+  "external_checkpoint": {
+    "head": 1,
+    "restored_older_head": 0,
+    "signature_verified": true,
+    "tampered_signature_rejected": true,
+    "older_internal_audit": "PASS",
+    "older_anchor_match": false,
+    "public_key_sha256": "6a8474cba36ea9fe6ee1593f65942bfbf74b12756ed911a3cc3ac1a16f02785b",
+    "rolling_account_root": "7bbdc74f9b4bda26356a34ee5fb1d2e2126b75fedf74fadad9ae09b9b5480c41",
+    "batch_chain_root": "2059145d2a8311c3ed2e2c76b4fb2ee12577e1baaea4eaca9b34eea31bb3b4ee"
+  }
+}

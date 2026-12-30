@@ -1,0 +1,71 @@
+                                   audit_head                                   
+--------------------------------------------------------------------------------
+ {"status": "PASS", "version": 0, "mismatched_keys": 0, "incorrect_digests": 0}
+(1 row)
+
+                                  apply_batch                                  
+-------------------------------------------------------------------------------
+ {"status": "PENDING_INDEPENDENT_AUDIT", "version": 1, "affected_accounts": 3}
+(1 row)
+
+                                   audit_head                                   
+--------------------------------------------------------------------------------
+ {"status": "PASS", "version": 1, "mismatched_keys": 0, "incorrect_digests": 0}
+(1 row)
+
+{
+  "db": "PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+  "source": {
+    "source_url": "https://assets.publishing.service.gov.uk/media/69e8aee6d36883a64473b821/dft-spending-over-25000-december-2025.csv",
+    "publisher": "Department for Transport, UK",
+    "source_page": "https://www.gov.uk/government/publications/dft-spending-over-25000-december-2025",
+    "licence": "Open Government Licence v3.0",
+    "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "source_sha256": "3f7cc785878163a0d544127131f650427bd69e979dcaa631f596bd85a7b2c77b",
+    "source_rows": 2626,
+    "selected_rows": 543,
+    "selection": "Entity exactly Department for Transport (all matching rows)",
+    "quarantine": [],
+    "duplicate_transaction_number_rows": 141,
+    "source_sum_pence": "290022868701",
+    "projection": "Supplier, transaction number, free-text narrative and postal code omitted. Ordinal IDs preserve repeated invoice line items."
+  },
+  "baseline": {
+    "events": 543,
+    "amount_pence": "290022868701",
+    "days": 21
+  },
+  "corrected": {
+    "events": 543,
+    "amount_pence": "274651665049",
+    "days": 21
+  },
+  "independent_python_fold": "PASS",
+  "native_idempotency_workers": 8,
+  "native_idempotency_replays": 7,
+  "native_idempotency_elapsed_ms": 32.35,
+  "concurrent_stale_parent_results": [
+    "PENDING_INDEPENDENT_AUDIT",
+    "STALE_PARENT"
+  ],
+  "rollback_no_partial_revision_or_batch": "PASS",
+  "explicit_rollback": "PASS",
+  "private_role_boundary_checks": 6,
+  "on_demand_audit": {
+    "status": "PASS",
+    "version": 3,
+    "mismatched_keys": 0,
+    "incorrect_digests": 0
+  },
+  "corruption_detection": {
+    "status": "FAIL",
+    "version": 3,
+    "mismatched_keys": 1,
+    "incorrect_digests": 1
+  },
+  "audit_freeze": "PASS",
+  "immutable_revision": "PASS",
+  "historical_as_of": "PASS",
+  "closed_period_default_denial": "PASS",
+  "scope": "Disposable local PostgreSQL, curated public source plus clearly synthetic overlay. Not hosted."
+}

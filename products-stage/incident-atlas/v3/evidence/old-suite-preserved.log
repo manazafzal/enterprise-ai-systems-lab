@@ -1,0 +1,42 @@
+test_api_invalid (test_atlas.TestApi.test_api_invalid) ... 127.0.0.1 - - [30/Dec/2026 17:13:34] "POST /api/analyze HTTP/1.1" 400 -
+127.0.0.1 - - [30/Dec/2026 17:13:34] "POST /api/analyze HTTP/1.1" 400 -
+127.0.0.1 - - [30/Dec/2026 17:13:34] "POST /api/analyze HTTP/1.1" 400 -
+127.0.0.1 - - [30/Dec/2026 17:13:34] "POST /api/analyze HTTP/1.1" 400 -
+ok
+test_api_recompute (test_atlas.TestApi.test_api_recompute) ... 127.0.0.1 - - [30/Dec/2026 17:13:34] "GET /api/evidence HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 17:13:34] "POST /api/analyze HTTP/1.1" 200 -
+ok
+test_ui (test_atlas.TestApi.test_ui) ... 127.0.0.1 - - [30/Dec/2026 17:13:34] "GET / HTTP/1.1" 200 -
+ok
+test_conflicting_retry (test_atlas.TestAtlas.test_conflicting_retry) ... ok
+test_fault_mode_variants (test_atlas.TestAtlas.test_fault_mode_variants) ... ok
+test_graph_exact_links (test_atlas.TestAtlas.test_graph_exact_links) ... ok
+test_healthy (test_atlas.TestAtlas.test_healthy) ... ok
+test_identical_retry_dedup (test_atlas.TestAtlas.test_identical_retry_dedup) ... ok
+test_invalid_tick (test_atlas.TestAtlas.test_invalid_tick) ... ok
+test_missing_failed_leaf (test_atlas.TestAtlas.test_missing_failed_leaf) ... ok
+test_missing_parent (test_atlas.TestAtlas.test_missing_parent) ... ok
+test_multiple_ambiguous (test_atlas.TestAtlas.test_multiple_ambiguous) ... ok
+test_multiple_roots (test_atlas.TestAtlas.test_multiple_roots) ... ok
+test_order_invariant (test_atlas.TestAtlas.test_order_invariant) ... ok
+test_propagated_not_local (test_atlas.TestAtlas.test_propagated_not_local) ... ok
+test_real_sql_error (test_atlas.TestAtlas.test_real_sql_error) ... ok
+test_reference_observed (test_atlas.TestAtlas.test_reference_observed) ... ok
+test_repeat_and_heldout (test_atlas.TestAtlas.test_repeat_and_heldout) ... ok
+test_rootless (test_atlas.TestAtlas.test_rootless) ... ok
+test_temporal_parent_cycle (test_atlas.TestAtlas.test_temporal_parent_cycle) ... ok
+test_timeline (test_atlas.TestAtlas.test_timeline) ... ok
+test_unexpected_fields (test_atlas.TestAtlas.test_unexpected_fields) ... ok
+test_wrong_trace_id (test_atlas.TestAtlas.test_wrong_trace_id) ... ok
+test_conflict_clock_roots (test_audit_replay.TestAuditFix.test_conflict_clock_roots) ... ok
+test_duplicate_healthy (test_audit_replay.TestAuditFix.test_duplicate_healthy) ... ok
+test_exact_rootless_audit (test_audit_replay.TestAuditFix.test_exact_rootless_audit) ... ok
+test_mimimize_all_six_and_review (test_audit_replay.TestAuditFix.test_mimimize_all_six_and_review) ... ok
+test_minimize_real_fixture (test_audit_replay.TestAuditFix.test_minimize_real_fixture) ... ok
+test_no_error_missing_parent_with_root (test_audit_replay.TestAuditFix.test_no_error_missing_parent_with_root) ... ok
+test_reference_broken (test_audit_replay.TestAuditFix.test_reference_broken) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.601s
+
+OK

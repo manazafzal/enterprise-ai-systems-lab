@@ -1,0 +1,27 @@
+[
+  {
+    "event_id": "dft-row-2",
+    "op": "update",
+    "effective_on": "2025-12-30",
+    "account": "DG Road Transport Group",
+    "amount_pence": 47000001000
+  },
+  {
+    "event_id": "dft-row-3",
+    "op": "update",
+    "effective_on": "2025-12-09",
+    "account": "DG Road Transport Group",
+    "amount_pence": 26729500000
+  },
+  {
+    "event_id": "dft-row-6",
+    "op": "delete"
+  },
+  {
+    "event_id": "synthetic-late-one",
+    "op": "insert",
+    "effective_on": "2025-12-01",
+    "account": "DG Road Transport Group",
+    "amount_pence": 2500123
+  }
+]

@@ -1,0 +1,4363 @@
+{
+  "manifest": {
+    "source_url": "https://assets.publishing.service.gov.uk/media/69e8aee6d36883a64473b821/dft-spending-over-25000-december-2025.csv",
+    "publisher": "Department for Transport, UK",
+    "source_page": "https://www.gov.uk/government/publications/dft-spending-over-25000-december-2025",
+    "licence": "Open Government Licence v3.0",
+    "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "source_sha256": "3f7cc785878163a0d544127131f650427bd69e979dcaa631f596bd85a7b2c77b",
+    "source_rows": 2626,
+    "selected_rows": 543,
+    "selection": "Entity exactly Department for Transport (all matching rows)",
+    "quarantine": [],
+    "duplicate_transaction_number_rows": 141,
+    "source_sum_pence": "290022868701",
+    "projection": "Supplier, transaction number, free-text narrative and postal code omitted. Ordinal IDs preserve repeated invoice line items."
+  },
+  "rows": [
+    {
+      "event_id": "dft-row-2",
+      "source_ordinal": 2,
+      "effective_on": "2025-12-31",
+      "account": "DG Road Transport Group",
+      "expense_type": "Grt Aid to NDPBs",
+      "amount_pence": 47000000000
+    },
+    {
+      "event_id": "dft-row-3",
+      "source_ordinal": 3,
+      "effective_on": "2025-12-09",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Grt Aid to NDPBs",
+      "amount_pence": 26729500000
+    },
+    {
+      "event_id": "dft-row-6",
+      "source_ordinal": 6,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 15373704775
+    },
+    {
+      "event_id": "dft-row-7",
+      "source_ordinal": 7,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 15119233120
+    },
+    {
+      "event_id": "dft-row-8",
+      "source_ordinal": 8,
+      "effective_on": "2025-12-09",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Cap Grt NDPBs & CG",
+      "amount_pence": 13250000000
+    },
+    {
+      "event_id": "dft-row-9",
+      "source_ordinal": 9,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 12868721477
+    },
+    {
+      "event_id": "dft-row-10",
+      "source_ordinal": 10,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 12598020910
+    },
+    {
+      "event_id": "dft-row-11",
+      "source_ordinal": 11,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 10134000000
+    },
+    {
+      "event_id": "dft-row-12",
+      "source_ordinal": 12,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 9436300000
+    },
+    {
+      "event_id": "dft-row-14",
+      "source_ordinal": 14,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 8454214400
+    },
+    {
+      "event_id": "dft-row-15",
+      "source_ordinal": 15,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 8412796600
+    },
+    {
+      "event_id": "dft-row-16",
+      "source_ordinal": 16,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 8230543497
+    },
+    {
+      "event_id": "dft-row-17",
+      "source_ordinal": 17,
+      "effective_on": "2025-12-12",
+      "account": "DG Road Transport Group",
+      "expense_type": "Curr Grt Other CG Bo",
+      "amount_pence": 8057720500
+    },
+    {
+      "event_id": "dft-row-18",
+      "source_ordinal": 18,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 8052986003
+    },
+    {
+      "event_id": "dft-row-19",
+      "source_ordinal": 19,
+      "effective_on": "2025-12-30",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 5077791000
+    },
+    {
+      "event_id": "dft-row-20",
+      "source_ordinal": 20,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 4781335463
+    },
+    {
+      "event_id": "dft-row-21",
+      "source_ordinal": 21,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 4638140404
+    },
+    {
+      "event_id": "dft-row-23",
+      "source_ordinal": 23,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 2722224777
+    },
+    {
+      "event_id": "dft-row-25",
+      "source_ordinal": 25,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 2320038100
+    },
+    {
+      "event_id": "dft-row-26",
+      "source_ordinal": 26,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 2308438400
+    },
+    {
+      "event_id": "dft-row-27",
+      "source_ordinal": 27,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 2058332296
+    },
+    {
+      "event_id": "dft-row-28",
+      "source_ordinal": 28,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 1968205579
+    },
+    {
+      "event_id": "dft-row-29",
+      "source_ordinal": 29,
+      "effective_on": "2025-12-30",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCWorkngCapitl(Pub)",
+      "amount_pence": 1947731406
+    },
+    {
+      "event_id": "dft-row-30",
+      "source_ordinal": 30,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 1944447733
+    },
+    {
+      "event_id": "dft-row-31",
+      "source_ordinal": 31,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 1872679901
+    },
+    {
+      "event_id": "dft-row-32",
+      "source_ordinal": 32,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 1835862083
+    },
+    {
+      "event_id": "dft-row-33",
+      "source_ordinal": 33,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 1777763310
+    },
+    {
+      "event_id": "dft-row-34",
+      "source_ordinal": 34,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 1764604653
+    },
+    {
+      "event_id": "dft-row-35",
+      "source_ordinal": 35,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCPerfMgmtFee(Pub)",
+      "amount_pence": 1734707595
+    },
+    {
+      "event_id": "dft-row-36",
+      "source_ordinal": 36,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 1640509300
+    },
+    {
+      "event_id": "dft-row-37",
+      "source_ordinal": 37,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 1637218418
+    },
+    {
+      "event_id": "dft-row-39",
+      "source_ordinal": 39,
+      "effective_on": "2025-12-31",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "CurrGrtOth to NDPBs",
+      "amount_pence": 1620983200
+    },
+    {
+      "event_id": "dft-row-40",
+      "source_ordinal": 40,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 1479844939
+    },
+    {
+      "event_id": "dft-row-41",
+      "source_ordinal": 41,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 1409171958
+    },
+    {
+      "event_id": "dft-row-43",
+      "source_ordinal": 43,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 1304290328
+    },
+    {
+      "event_id": "dft-row-44",
+      "source_ordinal": 44,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 1237259483
+    },
+    {
+      "event_id": "dft-row-45",
+      "source_ordinal": 45,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 1233995109
+    },
+    {
+      "event_id": "dft-row-46",
+      "source_ordinal": 46,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 1215761385
+    },
+    {
+      "event_id": "dft-row-47",
+      "source_ordinal": 47,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 1143381440
+    },
+    {
+      "event_id": "dft-row-48",
+      "source_ordinal": 48,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 1134281602
+    },
+    {
+      "event_id": "dft-row-49",
+      "source_ordinal": 49,
+      "effective_on": "2025-12-03",
+      "account": "DG Rail Services Group",
+      "expense_type": "Pte Cost Of Servs Ch",
+      "amount_pence": 1128750316
+    },
+    {
+      "event_id": "dft-row-50",
+      "source_ordinal": 50,
+      "effective_on": "2025-12-30",
+      "account": "DG Rail Services Group",
+      "expense_type": "Pte Cost Of Servs Ch",
+      "amount_pence": 1128750316
+    },
+    {
+      "event_id": "dft-row-51",
+      "source_ordinal": 51,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCPerfMgmtFee(Pub)",
+      "amount_pence": 1091290048
+    },
+    {
+      "event_id": "dft-row-52",
+      "source_ordinal": 52,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCPerfMgmtFee(Pub)",
+      "amount_pence": 1032809660
+    },
+    {
+      "event_id": "dft-row-54",
+      "source_ordinal": 54,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 998195701
+    },
+    {
+      "event_id": "dft-row-57",
+      "source_ordinal": 57,
+      "effective_on": "2025-12-01",
+      "account": "DG Rail Reform and Strategy Group",
+      "expense_type": "Eurotunnel Admin Pay",
+      "amount_pence": 892732127
+    },
+    {
+      "event_id": "dft-row-58",
+      "source_ordinal": 58,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCRevenue(Pub)",
+      "amount_pence": 883257463
+    },
+    {
+      "event_id": "dft-row-60",
+      "source_ordinal": 60,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 842426095
+    },
+    {
+      "event_id": "dft-row-61",
+      "source_ordinal": 61,
+      "effective_on": "2025-12-02",
+      "account": "DG Rail Reform and Strategy Group",
+      "expense_type": "Eurotunnel Admin Pay",
+      "amount_pence": 787980939
+    },
+    {
+      "event_id": "dft-row-62",
+      "source_ordinal": 62,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 756267862
+    },
+    {
+      "event_id": "dft-row-63",
+      "source_ordinal": 63,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 745635609
+    },
+    {
+      "event_id": "dft-row-64",
+      "source_ordinal": 64,
+      "effective_on": "2025-12-01",
+      "account": "DG Rail Reform and Strategy Group",
+      "expense_type": "Eurotunnel Admin Pay",
+      "amount_pence": 726447739
+    },
+    {
+      "event_id": "dft-row-66",
+      "source_ordinal": 66,
+      "effective_on": "2025-12-17",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 679125000
+    },
+    {
+      "event_id": "dft-row-67",
+      "source_ordinal": 67,
+      "effective_on": "2025-12-02",
+      "account": "DG Rail Reform and Strategy Group",
+      "expense_type": "Eurotunnel Admin Pay",
+      "amount_pence": 660221078
+    },
+    {
+      "event_id": "dft-row-73",
+      "source_ordinal": 73,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCRevenue(Pub)",
+      "amount_pence": 553441742
+    },
+    {
+      "event_id": "dft-row-79",
+      "source_ordinal": 79,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 482675501
+    },
+    {
+      "event_id": "dft-row-80",
+      "source_ordinal": 80,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 475953020
+    },
+    {
+      "event_id": "dft-row-81",
+      "source_ordinal": 81,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 464967570
+    },
+    {
+      "event_id": "dft-row-82",
+      "source_ordinal": 82,
+      "effective_on": "2025-12-16",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 455543903
+    },
+    {
+      "event_id": "dft-row-83",
+      "source_ordinal": 83,
+      "effective_on": "2025-12-18",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 454500000
+    },
+    {
+      "event_id": "dft-row-84",
+      "source_ordinal": 84,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 452861183
+    },
+    {
+      "event_id": "dft-row-85",
+      "source_ordinal": 85,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCRevenue(Pub)",
+      "amount_pence": 435131800
+    },
+    {
+      "event_id": "dft-row-86",
+      "source_ordinal": 86,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCRevenue(Pub)",
+      "amount_pence": 432422900
+    },
+    {
+      "event_id": "dft-row-88",
+      "source_ordinal": 88,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 413394672
+    },
+    {
+      "event_id": "dft-row-92",
+      "source_ordinal": 92,
+      "effective_on": "2025-12-29",
+      "account": "DG Rail Services Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 386897500
+    },
+    {
+      "event_id": "dft-row-93",
+      "source_ordinal": 93,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 382368699
+    },
+    {
+      "event_id": "dft-row-97",
+      "source_ordinal": 97,
+      "effective_on": "2025-12-08",
+      "account": "DG Rail Services Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 349633600
+    },
+    {
+      "event_id": "dft-row-98",
+      "source_ordinal": 98,
+      "effective_on": "2025-12-11",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Support Services",
+      "amount_pence": 345101469
+    },
+    {
+      "event_id": "dft-row-102",
+      "source_ordinal": 102,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "Capital Subs To Tocs",
+      "amount_pence": 316386645
+    },
+    {
+      "event_id": "dft-row-103",
+      "source_ordinal": 103,
+      "effective_on": "2025-12-19",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 307650000
+    },
+    {
+      "event_id": "dft-row-106",
+      "source_ordinal": 106,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCRevenue(Pub)",
+      "amount_pence": 280427448
+    },
+    {
+      "event_id": "dft-row-109",
+      "source_ordinal": 109,
+      "effective_on": "2025-12-29",
+      "account": "DG Rail Services Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 265027195
+    },
+    {
+      "event_id": "dft-row-111",
+      "source_ordinal": 111,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 258003465
+    },
+    {
+      "event_id": "dft-row-112",
+      "source_ordinal": 112,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCPerfMgmtFee(Pub)",
+      "amount_pence": 252023816
+    },
+    {
+      "event_id": "dft-row-113",
+      "source_ordinal": 113,
+      "effective_on": "2025-12-29",
+      "account": "DG Rail Services Group",
+      "expense_type": "CurrGrt Las in AEF/A",
+      "amount_pence": 245752000
+    },
+    {
+      "event_id": "dft-row-117",
+      "source_ordinal": 117,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCRevenue(Pub)",
+      "amount_pence": 218076561
+    },
+    {
+      "event_id": "dft-row-118",
+      "source_ordinal": 118,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 216961000
+    },
+    {
+      "event_id": "dft-row-120",
+      "source_ordinal": 120,
+      "effective_on": "2025-12-15",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 211033863
+    },
+    {
+      "event_id": "dft-row-122",
+      "source_ordinal": 122,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 206003187
+    },
+    {
+      "event_id": "dft-row-123",
+      "source_ordinal": 123,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "Capital Subs To Tocs",
+      "amount_pence": 205851665
+    },
+    {
+      "event_id": "dft-row-126",
+      "source_ordinal": 126,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 201272687
+    },
+    {
+      "event_id": "dft-row-127",
+      "source_ordinal": 127,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCRevenue(Pub)",
+      "amount_pence": 196793600
+    },
+    {
+      "event_id": "dft-row-128",
+      "source_ordinal": 128,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "Capital Subs To Tocs",
+      "amount_pence": 189992753
+    },
+    {
+      "event_id": "dft-row-130",
+      "source_ordinal": 130,
+      "effective_on": "2025-12-10",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 186000000
+    },
+    {
+      "event_id": "dft-row-133",
+      "source_ordinal": 133,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCRevenue(Pub)",
+      "amount_pence": 177717765
+    },
+    {
+      "event_id": "dft-row-135",
+      "source_ordinal": 135,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "Capital Subs To Tocs",
+      "amount_pence": 168701087
+    },
+    {
+      "event_id": "dft-row-137",
+      "source_ordinal": 137,
+      "effective_on": "2025-12-12",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 167334609
+    },
+    {
+      "event_id": "dft-row-141",
+      "source_ordinal": 141,
+      "effective_on": "2025-12-10",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 162222442
+    },
+    {
+      "event_id": "dft-row-142",
+      "source_ordinal": 142,
+      "effective_on": "2025-12-03",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 161886288
+    },
+    {
+      "event_id": "dft-row-144",
+      "source_ordinal": 144,
+      "effective_on": "2025-12-18",
+      "account": "DG Major Rail Projects Group",
+      "expense_type": "CurrGrt Las in AEF/A",
+      "amount_pence": 156222700
+    },
+    {
+      "event_id": "dft-row-147",
+      "source_ordinal": 147,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCPerfMgmtFee(Pub)",
+      "amount_pence": 152765431
+    },
+    {
+      "event_id": "dft-row-152",
+      "source_ordinal": 152,
+      "effective_on": "2025-12-24",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Curr Grt Overseas",
+      "amount_pence": 146624093
+    },
+    {
+      "event_id": "dft-row-154",
+      "source_ordinal": 154,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "Capital Subs To Tocs",
+      "amount_pence": 144571429
+    },
+    {
+      "event_id": "dft-row-158",
+      "source_ordinal": 158,
+      "effective_on": "2025-12-01",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 140934100
+    },
+    {
+      "event_id": "dft-row-161",
+      "source_ordinal": 161,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "Capital Subs To Tocs",
+      "amount_pence": 136953200
+    },
+    {
+      "event_id": "dft-row-165",
+      "source_ordinal": 165,
+      "effective_on": "2025-12-09",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Grt Aid to NDPBs",
+      "amount_pence": 130380600
+    },
+    {
+      "event_id": "dft-row-166",
+      "source_ordinal": 166,
+      "effective_on": "2025-12-04",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 128710500
+    },
+    {
+      "event_id": "dft-row-168",
+      "source_ordinal": 168,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "Capital Subs To Tocs",
+      "amount_pence": 127960400
+    },
+    {
+      "event_id": "dft-row-176",
+      "source_ordinal": 176,
+      "effective_on": "2025-12-22",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 124402652
+    },
+    {
+      "event_id": "dft-row-183",
+      "source_ordinal": 183,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 121561576
+    },
+    {
+      "event_id": "dft-row-184",
+      "source_ordinal": 184,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 120770332
+    },
+    {
+      "event_id": "dft-row-187",
+      "source_ordinal": 187,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCSeasnTickts(Pub)",
+      "amount_pence": 116764872
+    },
+    {
+      "event_id": "dft-row-193",
+      "source_ordinal": 193,
+      "effective_on": "2025-12-22",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 113250000
+    },
+    {
+      "event_id": "dft-row-196",
+      "source_ordinal": 196,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "Capital Subs To Tocs",
+      "amount_pence": 111536063
+    },
+    {
+      "event_id": "dft-row-197",
+      "source_ordinal": 197,
+      "effective_on": "2025-12-19",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 110250000
+    },
+    {
+      "event_id": "dft-row-198",
+      "source_ordinal": 198,
+      "effective_on": "2025-12-29",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 109720479
+    },
+    {
+      "event_id": "dft-row-204",
+      "source_ordinal": 204,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "Pte Cost Of Servs Ch",
+      "amount_pence": 105621624
+    },
+    {
+      "event_id": "dft-row-205",
+      "source_ordinal": 205,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "Pte Cost Of Servs Ch",
+      "amount_pence": 105621624
+    },
+    {
+      "event_id": "dft-row-206",
+      "source_ordinal": 206,
+      "effective_on": "2025-12-04",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 105300000
+    },
+    {
+      "event_id": "dft-row-207",
+      "source_ordinal": 207,
+      "effective_on": "2025-12-29",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 105189128
+    },
+    {
+      "event_id": "dft-row-209",
+      "source_ordinal": 209,
+      "effective_on": "2025-12-29",
+      "account": "DG Rail Services Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 104645999
+    },
+    {
+      "event_id": "dft-row-210",
+      "source_ordinal": 210,
+      "effective_on": "2025-12-17",
+      "account": "DG Road Transport Group",
+      "expense_type": "Support Services",
+      "amount_pence": 104300000
+    },
+    {
+      "event_id": "dft-row-224",
+      "source_ordinal": 224,
+      "effective_on": "2025-12-03",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 92769400
+    },
+    {
+      "event_id": "dft-row-227",
+      "source_ordinal": 227,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCRevenue(Pub)",
+      "amount_pence": 89854497
+    },
+    {
+      "event_id": "dft-row-228",
+      "source_ordinal": 228,
+      "effective_on": "2025-12-29",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Corporate Subscripti",
+      "amount_pence": 89833200
+    },
+    {
+      "event_id": "dft-row-231",
+      "source_ordinal": 231,
+      "effective_on": "2025-12-24",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Curr Grt Overseas",
+      "amount_pence": 86549888
+    },
+    {
+      "event_id": "dft-row-232",
+      "source_ordinal": 232,
+      "effective_on": "2025-12-29",
+      "account": "DG Road Transport Group",
+      "expense_type": "CurrGrt LAs out AEF/",
+      "amount_pence": 86264000
+    },
+    {
+      "event_id": "dft-row-236",
+      "source_ordinal": 236,
+      "effective_on": "2025-12-04",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Cap Research-CG",
+      "amount_pence": 83791970
+    },
+    {
+      "event_id": "dft-row-238",
+      "source_ordinal": 238,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 83022000
+    },
+    {
+      "event_id": "dft-row-242",
+      "source_ordinal": 242,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 81330759
+    },
+    {
+      "event_id": "dft-row-248",
+      "source_ordinal": 248,
+      "effective_on": "2025-12-01",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "CurrGrtOth to NDPBs",
+      "amount_pence": 78339294
+    },
+    {
+      "event_id": "dft-row-256",
+      "source_ordinal": 256,
+      "effective_on": "2025-12-11",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 74000000
+    },
+    {
+      "event_id": "dft-row-260",
+      "source_ordinal": 260,
+      "effective_on": "2025-12-03",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Research Grant-PS",
+      "amount_pence": 72000000
+    },
+    {
+      "event_id": "dft-row-271",
+      "source_ordinal": 271,
+      "effective_on": "2025-12-11",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 67500000
+    },
+    {
+      "event_id": "dft-row-283",
+      "source_ordinal": 283,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 62845758
+    },
+    {
+      "event_id": "dft-row-286",
+      "source_ordinal": 286,
+      "effective_on": "2025-12-19",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 62306600
+    },
+    {
+      "event_id": "dft-row-291",
+      "source_ordinal": 291,
+      "effective_on": "2025-12-03",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 59927312
+    },
+    {
+      "event_id": "dft-row-295",
+      "source_ordinal": 295,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 58312546
+    },
+    {
+      "event_id": "dft-row-297",
+      "source_ordinal": 297,
+      "effective_on": "2025-12-15",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 58151626
+    },
+    {
+      "event_id": "dft-row-303",
+      "source_ordinal": 303,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 56447765
+    },
+    {
+      "event_id": "dft-row-309",
+      "source_ordinal": 309,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "Capital Subs To Tocs",
+      "amount_pence": 55571429
+    },
+    {
+      "event_id": "dft-row-314",
+      "source_ordinal": 314,
+      "effective_on": "2025-12-24",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 54300000
+    },
+    {
+      "event_id": "dft-row-322",
+      "source_ordinal": 322,
+      "effective_on": "2025-12-23",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 52950000
+    },
+    {
+      "event_id": "dft-row-326",
+      "source_ordinal": 326,
+      "effective_on": "2025-12-05",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Travel Expenses UK",
+      "amount_pence": 51976124
+    },
+    {
+      "event_id": "dft-row-329",
+      "source_ordinal": 329,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 50502361
+    },
+    {
+      "event_id": "dft-row-332",
+      "source_ordinal": 332,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "Pte Cost Of Servs Ch",
+      "amount_pence": 49945063
+    },
+    {
+      "event_id": "dft-row-333",
+      "source_ordinal": 333,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "Pte Cost Of Servs Ch",
+      "amount_pence": 49945063
+    },
+    {
+      "event_id": "dft-row-334",
+      "source_ordinal": 334,
+      "effective_on": "2025-12-23",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 49855600
+    },
+    {
+      "event_id": "dft-row-342",
+      "source_ordinal": 342,
+      "effective_on": "2025-12-17",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Grt Aid to NDPBs",
+      "amount_pence": 48500000
+    },
+    {
+      "event_id": "dft-row-344",
+      "source_ordinal": 344,
+      "effective_on": "2025-12-05",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 47900000
+    },
+    {
+      "event_id": "dft-row-346",
+      "source_ordinal": 346,
+      "effective_on": "2025-12-19",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Publicity",
+      "amount_pence": 46950121
+    },
+    {
+      "event_id": "dft-row-359",
+      "source_ordinal": 359,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCSeasnTickts(Pub)",
+      "amount_pence": 45122985
+    },
+    {
+      "event_id": "dft-row-360",
+      "source_ordinal": 360,
+      "effective_on": "2025-12-16",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 44700000
+    },
+    {
+      "event_id": "dft-row-367",
+      "source_ordinal": 367,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 44252044
+    },
+    {
+      "event_id": "dft-row-369",
+      "source_ordinal": 369,
+      "effective_on": "2025-12-24",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 43945940
+    },
+    {
+      "event_id": "dft-row-371",
+      "source_ordinal": 371,
+      "effective_on": "2025-12-19",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Secondments",
+      "amount_pence": 43321300
+    },
+    {
+      "event_id": "dft-row-373",
+      "source_ordinal": 373,
+      "effective_on": "2025-12-11",
+      "account": "DG Road Transport Group",
+      "expense_type": "IT Consultancy",
+      "amount_pence": 42340834
+    },
+    {
+      "event_id": "dft-row-382",
+      "source_ordinal": 382,
+      "effective_on": "2025-12-15",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 41027926
+    },
+    {
+      "event_id": "dft-row-383",
+      "source_ordinal": 383,
+      "effective_on": "2025-12-16",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Building Service Cha",
+      "amount_pence": 40992171
+    },
+    {
+      "event_id": "dft-row-388",
+      "source_ordinal": 388,
+      "effective_on": "2025-12-29",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 40612243
+    },
+    {
+      "event_id": "dft-row-396",
+      "source_ordinal": 396,
+      "effective_on": "2025-12-15",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 39250000
+    },
+    {
+      "event_id": "dft-row-406",
+      "source_ordinal": 406,
+      "effective_on": "2025-12-29",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 37845745
+    },
+    {
+      "event_id": "dft-row-407",
+      "source_ordinal": 407,
+      "effective_on": "2025-12-09",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 37700000
+    },
+    {
+      "event_id": "dft-row-414",
+      "source_ordinal": 414,
+      "effective_on": "2025-12-09",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 36482810
+    },
+    {
+      "event_id": "dft-row-415",
+      "source_ordinal": 415,
+      "effective_on": "2025-12-15",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 36450000
+    },
+    {
+      "event_id": "dft-row-417",
+      "source_ordinal": 417,
+      "effective_on": "2025-12-04",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Cap Research-CG",
+      "amount_pence": 36326065
+    },
+    {
+      "event_id": "dft-row-418",
+      "source_ordinal": 418,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 36218007
+    },
+    {
+      "event_id": "dft-row-419",
+      "source_ordinal": 419,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCSeasnTickts(Pub)",
+      "amount_pence": 36184932
+    },
+    {
+      "event_id": "dft-row-421",
+      "source_ordinal": 421,
+      "effective_on": "2025-12-17",
+      "account": "DG Road Transport Group",
+      "expense_type": "Support Services",
+      "amount_pence": 36107639
+    },
+    {
+      "event_id": "dft-row-422",
+      "source_ordinal": 422,
+      "effective_on": "2025-12-17",
+      "account": "DG Road Transport Group",
+      "expense_type": "Support Services",
+      "amount_pence": 36107639
+    },
+    {
+      "event_id": "dft-row-429",
+      "source_ordinal": 429,
+      "effective_on": "2025-12-16",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Financial Consultanc",
+      "amount_pence": 35564500
+    },
+    {
+      "event_id": "dft-row-435",
+      "source_ordinal": 435,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 35162606
+    },
+    {
+      "event_id": "dft-row-436",
+      "source_ordinal": 436,
+      "effective_on": "2025-12-04",
+      "account": "DG Road Transport Group",
+      "expense_type": "Support Services",
+      "amount_pence": 35030550
+    },
+    {
+      "event_id": "dft-row-438",
+      "source_ordinal": 438,
+      "effective_on": "2025-12-04",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Cap Research-CG",
+      "amount_pence": 34738895
+    },
+    {
+      "event_id": "dft-row-439",
+      "source_ordinal": 439,
+      "effective_on": "2025-12-01",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "CurrGrtOth to NDPBs",
+      "amount_pence": 34674634
+    },
+    {
+      "event_id": "dft-row-441",
+      "source_ordinal": 441,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 34611884
+    },
+    {
+      "event_id": "dft-row-442",
+      "source_ordinal": 442,
+      "effective_on": "2025-12-29",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 34600000
+    },
+    {
+      "event_id": "dft-row-448",
+      "source_ordinal": 448,
+      "effective_on": "2025-12-09",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Curr Grt Other CG Bo",
+      "amount_pence": 34064540
+    },
+    {
+      "event_id": "dft-row-457",
+      "source_ordinal": 457,
+      "effective_on": "2025-12-15",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 33226775
+    },
+    {
+      "event_id": "dft-row-466",
+      "source_ordinal": 466,
+      "effective_on": "2025-12-23",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 32000000
+    },
+    {
+      "event_id": "dft-row-472",
+      "source_ordinal": 472,
+      "effective_on": "2025-12-30",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Support Services",
+      "amount_pence": 31563275
+    },
+    {
+      "event_id": "dft-row-473",
+      "source_ordinal": 473,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Other Professional F",
+      "amount_pence": 31540440
+    },
+    {
+      "event_id": "dft-row-482",
+      "source_ordinal": 482,
+      "effective_on": "2025-12-03",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Research",
+      "amount_pence": 30916400
+    },
+    {
+      "event_id": "dft-row-489",
+      "source_ordinal": 489,
+      "effective_on": "2025-12-29",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 30268360
+    },
+    {
+      "event_id": "dft-row-494",
+      "source_ordinal": 494,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 29405310
+    },
+    {
+      "event_id": "dft-row-498",
+      "source_ordinal": 498,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 29287940
+    },
+    {
+      "event_id": "dft-row-502",
+      "source_ordinal": 502,
+      "effective_on": "2025-12-29",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 28718041
+    },
+    {
+      "event_id": "dft-row-504",
+      "source_ordinal": 504,
+      "effective_on": "2025-12-11",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Small Software",
+      "amount_pence": 28682400
+    },
+    {
+      "event_id": "dft-row-508",
+      "source_ordinal": 508,
+      "effective_on": "2025-12-19",
+      "account": "DG Rail Services Group",
+      "expense_type": "Legal Consultancy",
+      "amount_pence": 28374138
+    },
+    {
+      "event_id": "dft-row-531",
+      "source_ordinal": 531,
+      "effective_on": "2025-12-01",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Cap Grt NDPBs & CG",
+      "amount_pence": 26580000
+    },
+    {
+      "event_id": "dft-row-535",
+      "source_ordinal": 535,
+      "effective_on": "2025-12-01",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "CurrGrtOth to NDPBs",
+      "amount_pence": 26395798
+    },
+    {
+      "event_id": "dft-row-538",
+      "source_ordinal": 538,
+      "effective_on": "2025-12-15",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 26352686
+    },
+    {
+      "event_id": "dft-row-549",
+      "source_ordinal": 549,
+      "effective_on": "2025-12-16",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Support Services",
+      "amount_pence": 25211143
+    },
+    {
+      "event_id": "dft-row-551",
+      "source_ordinal": 551,
+      "effective_on": "2025-12-16",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 25000000
+    },
+    {
+      "event_id": "dft-row-552",
+      "source_ordinal": 552,
+      "effective_on": "2025-12-18",
+      "account": "DG Rail Services Group",
+      "expense_type": "Financial Consultanc",
+      "amount_pence": 25000000
+    },
+    {
+      "event_id": "dft-row-563",
+      "source_ordinal": 563,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "Capital Subs To Tocs",
+      "amount_pence": 24300000
+    },
+    {
+      "event_id": "dft-row-566",
+      "source_ordinal": 566,
+      "effective_on": "2025-12-03",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 24186775
+    },
+    {
+      "event_id": "dft-row-568",
+      "source_ordinal": 568,
+      "effective_on": "2025-12-04",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Rent - L&B (non-PFI)",
+      "amount_pence": 24140580
+    },
+    {
+      "event_id": "dft-row-574",
+      "source_ordinal": 574,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "Capital Subs To Tocs",
+      "amount_pence": 23929711
+    },
+    {
+      "event_id": "dft-row-575",
+      "source_ordinal": 575,
+      "effective_on": "2025-12-22",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 23902000
+    },
+    {
+      "event_id": "dft-row-582",
+      "source_ordinal": 582,
+      "effective_on": "2025-12-03",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Research Grant-PS",
+      "amount_pence": 23491100
+    },
+    {
+      "event_id": "dft-row-584",
+      "source_ordinal": 584,
+      "effective_on": "2025-12-19",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "CurrGrt Las in AEF/A",
+      "amount_pence": 23200000
+    },
+    {
+      "event_id": "dft-row-587",
+      "source_ordinal": 587,
+      "effective_on": "2025-12-15",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 22923678
+    },
+    {
+      "event_id": "dft-row-589",
+      "source_ordinal": 589,
+      "effective_on": "2025-12-12",
+      "account": "DG Road Transport Group",
+      "expense_type": "Research Grant-PS",
+      "amount_pence": 22869600
+    },
+    {
+      "event_id": "dft-row-592",
+      "source_ordinal": 592,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCSeasnTickts(Pub)",
+      "amount_pence": 22700573
+    },
+    {
+      "event_id": "dft-row-596",
+      "source_ordinal": 596,
+      "effective_on": "2025-12-03",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 22500000
+    },
+    {
+      "event_id": "dft-row-597",
+      "source_ordinal": 597,
+      "effective_on": "2025-12-15",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 22500000
+    },
+    {
+      "event_id": "dft-row-598",
+      "source_ordinal": 598,
+      "effective_on": "2025-12-19",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Rent - L&B (non-PFI)",
+      "amount_pence": 22499870
+    },
+    {
+      "event_id": "dft-row-608",
+      "source_ordinal": 608,
+      "effective_on": "2025-12-03",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Support Services",
+      "amount_pence": 22011680
+    },
+    {
+      "event_id": "dft-row-610",
+      "source_ordinal": 610,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 21815668
+    },
+    {
+      "event_id": "dft-row-612",
+      "source_ordinal": 612,
+      "effective_on": "2025-12-29",
+      "account": "DG Road Transport Group",
+      "expense_type": "CurrGrt LAs out AEF/",
+      "amount_pence": 21730000
+    },
+    {
+      "event_id": "dft-row-616",
+      "source_ordinal": 616,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 21469207
+    },
+    {
+      "event_id": "dft-row-619",
+      "source_ordinal": 619,
+      "effective_on": "2025-12-29",
+      "account": "DG Road Transport Group",
+      "expense_type": "CurrGrt LAs out AEF/",
+      "amount_pence": 21402000
+    },
+    {
+      "event_id": "dft-row-620",
+      "source_ordinal": 620,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 21268369
+    },
+    {
+      "event_id": "dft-row-623",
+      "source_ordinal": 623,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 21132964
+    },
+    {
+      "event_id": "dft-row-624",
+      "source_ordinal": 624,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 21132964
+    },
+    {
+      "event_id": "dft-row-625",
+      "source_ordinal": 625,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 21132964
+    },
+    {
+      "event_id": "dft-row-626",
+      "source_ordinal": 626,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 21132964
+    },
+    {
+      "event_id": "dft-row-627",
+      "source_ordinal": 627,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 21132964
+    },
+    {
+      "event_id": "dft-row-628",
+      "source_ordinal": 628,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 21132964
+    },
+    {
+      "event_id": "dft-row-629",
+      "source_ordinal": 629,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 21132964
+    },
+    {
+      "event_id": "dft-row-630",
+      "source_ordinal": 630,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 21132964
+    },
+    {
+      "event_id": "dft-row-632",
+      "source_ordinal": 632,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCSeasnTickts(Pub)",
+      "amount_pence": 21115219
+    },
+    {
+      "event_id": "dft-row-635",
+      "source_ordinal": 635,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "Capital Subs To Tocs",
+      "amount_pence": 20980000
+    },
+    {
+      "event_id": "dft-row-636",
+      "source_ordinal": 636,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 20977146
+    },
+    {
+      "event_id": "dft-row-653",
+      "source_ordinal": 653,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 20183684
+    },
+    {
+      "event_id": "dft-row-658",
+      "source_ordinal": 658,
+      "effective_on": "2025-12-10",
+      "account": "DG Road Transport Group",
+      "expense_type": "Research",
+      "amount_pence": 20000000
+    },
+    {
+      "event_id": "dft-row-659",
+      "source_ordinal": 659,
+      "effective_on": "2025-12-12",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Grt Aid to NDPBs",
+      "amount_pence": 20000000
+    },
+    {
+      "event_id": "dft-row-663",
+      "source_ordinal": 663,
+      "effective_on": "2025-12-24",
+      "account": "DG Road Transport Group",
+      "expense_type": "Support Services",
+      "amount_pence": 19803595
+    },
+    {
+      "event_id": "dft-row-671",
+      "source_ordinal": 671,
+      "effective_on": "2025-12-04",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 19578500
+    },
+    {
+      "event_id": "dft-row-684",
+      "source_ordinal": 684,
+      "effective_on": "2025-12-18",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "CurrGrtPriSec-P&NPIS",
+      "amount_pence": 19237500
+    },
+    {
+      "event_id": "dft-row-685",
+      "source_ordinal": 685,
+      "effective_on": "2025-12-12",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 19200000
+    },
+    {
+      "event_id": "dft-row-688",
+      "source_ordinal": 688,
+      "effective_on": "2025-12-16",
+      "account": "DG Rail Reform and Strategy Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 18860000
+    },
+    {
+      "event_id": "dft-row-689",
+      "source_ordinal": 689,
+      "effective_on": "2025-12-11",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 18800000
+    },
+    {
+      "event_id": "dft-row-694",
+      "source_ordinal": 694,
+      "effective_on": "2025-12-04",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Agents Fees",
+      "amount_pence": 18681125
+    },
+    {
+      "event_id": "dft-row-702",
+      "source_ordinal": 702,
+      "effective_on": "2025-12-16",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Curr Grt Overseas",
+      "amount_pence": 18549072
+    },
+    {
+      "event_id": "dft-row-704",
+      "source_ordinal": 704,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 18516591
+    },
+    {
+      "event_id": "dft-row-705",
+      "source_ordinal": 705,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 18480742
+    },
+    {
+      "event_id": "dft-row-710",
+      "source_ordinal": 710,
+      "effective_on": "2025-12-29",
+      "account": "DG Road Transport Group",
+      "expense_type": "CurrGrt LAs out AEF/",
+      "amount_pence": 18409000
+    },
+    {
+      "event_id": "dft-row-711",
+      "source_ordinal": 711,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 18325410
+    },
+    {
+      "event_id": "dft-row-713",
+      "source_ordinal": 713,
+      "effective_on": "2025-12-15",
+      "account": "DG Road Transport Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 18237500
+    },
+    {
+      "event_id": "dft-row-724",
+      "source_ordinal": 724,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 17927500
+    },
+    {
+      "event_id": "dft-row-730",
+      "source_ordinal": 730,
+      "effective_on": "2025-12-24",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 17600000
+    },
+    {
+      "event_id": "dft-row-733",
+      "source_ordinal": 733,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 17519114
+    },
+    {
+      "event_id": "dft-row-735",
+      "source_ordinal": 735,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 17459064
+    },
+    {
+      "event_id": "dft-row-740",
+      "source_ordinal": 740,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 17374991
+    },
+    {
+      "event_id": "dft-row-741",
+      "source_ordinal": 741,
+      "effective_on": "2025-12-18",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 17316000
+    },
+    {
+      "event_id": "dft-row-742",
+      "source_ordinal": 742,
+      "effective_on": "2025-12-04",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Rent - L&B (non-PFI)",
+      "amount_pence": 17281140
+    },
+    {
+      "event_id": "dft-row-743",
+      "source_ordinal": 743,
+      "effective_on": "2025-12-15",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Research",
+      "amount_pence": 17227700
+    },
+    {
+      "event_id": "dft-row-744",
+      "source_ordinal": 744,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "Capital Subs To Tocs",
+      "amount_pence": 17214520
+    },
+    {
+      "event_id": "dft-row-746",
+      "source_ordinal": 746,
+      "effective_on": "2025-12-24",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 17200000
+    },
+    {
+      "event_id": "dft-row-747",
+      "source_ordinal": 747,
+      "effective_on": "2025-12-29",
+      "account": "DG Road Transport Group",
+      "expense_type": "CurrGrt LAs out AEF/",
+      "amount_pence": 17179000
+    },
+    {
+      "event_id": "dft-row-761",
+      "source_ordinal": 761,
+      "effective_on": "2025-12-29",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 16800000
+    },
+    {
+      "event_id": "dft-row-763",
+      "source_ordinal": 763,
+      "effective_on": "2025-12-09",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "CurrGrt Las in AEF/A",
+      "amount_pence": 16700000
+    },
+    {
+      "event_id": "dft-row-769",
+      "source_ordinal": 769,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 16573061
+    },
+    {
+      "event_id": "dft-row-771",
+      "source_ordinal": 771,
+      "effective_on": "2025-12-09",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 16541000
+    },
+    {
+      "event_id": "dft-row-772",
+      "source_ordinal": 772,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 16412330
+    },
+    {
+      "event_id": "dft-row-777",
+      "source_ordinal": 777,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCSeasnTickts(Pub)",
+      "amount_pence": 16252812
+    },
+    {
+      "event_id": "dft-row-790",
+      "source_ordinal": 790,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 16016262
+    },
+    {
+      "event_id": "dft-row-799",
+      "source_ordinal": 799,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 15840264
+    },
+    {
+      "event_id": "dft-row-807",
+      "source_ordinal": 807,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 15616080
+    },
+    {
+      "event_id": "dft-row-811",
+      "source_ordinal": 811,
+      "effective_on": "2025-12-17",
+      "account": "DG Road Transport Group",
+      "expense_type": "Grt Aid to NDPBs",
+      "amount_pence": 15500000
+    },
+    {
+      "event_id": "dft-row-812",
+      "source_ordinal": 812,
+      "effective_on": "2025-12-24",
+      "account": "DG Road Transport Group",
+      "expense_type": "Support Services",
+      "amount_pence": 15492804
+    },
+    {
+      "event_id": "dft-row-814",
+      "source_ordinal": 814,
+      "effective_on": "2025-12-18",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Support Services",
+      "amount_pence": 15457109
+    },
+    {
+      "event_id": "dft-row-815",
+      "source_ordinal": 815,
+      "effective_on": "2025-12-29",
+      "account": "DG Road Transport Group",
+      "expense_type": "CurrGrt LAs out AEF/",
+      "amount_pence": 15457000
+    },
+    {
+      "event_id": "dft-row-828",
+      "source_ordinal": 828,
+      "effective_on": "2025-12-16",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Support Services",
+      "amount_pence": 15073274
+    },
+    {
+      "event_id": "dft-row-830",
+      "source_ordinal": 830,
+      "effective_on": "2025-12-03",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "CurrGrt Las in AEF/A",
+      "amount_pence": 15041600
+    },
+    {
+      "event_id": "dft-row-839",
+      "source_ordinal": 839,
+      "effective_on": "2025-12-04",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Cap Research-CG",
+      "amount_pence": 14857869
+    },
+    {
+      "event_id": "dft-row-850",
+      "source_ordinal": 850,
+      "effective_on": "2025-12-22",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Support Services",
+      "amount_pence": 14579910
+    },
+    {
+      "event_id": "dft-row-854",
+      "source_ordinal": 854,
+      "effective_on": "2025-12-29",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 14500000
+    },
+    {
+      "event_id": "dft-row-861",
+      "source_ordinal": 861,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 14348781
+    },
+    {
+      "event_id": "dft-row-862",
+      "source_ordinal": 862,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 14334038
+    },
+    {
+      "event_id": "dft-row-869",
+      "source_ordinal": 869,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 14243266
+    },
+    {
+      "event_id": "dft-row-873",
+      "source_ordinal": 873,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 14057652
+    },
+    {
+      "event_id": "dft-row-874",
+      "source_ordinal": 874,
+      "effective_on": "2025-12-30",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 14031000
+    },
+    {
+      "event_id": "dft-row-877",
+      "source_ordinal": 877,
+      "effective_on": "2025-12-11",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 14000000
+    },
+    {
+      "event_id": "dft-row-879",
+      "source_ordinal": 879,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCSeasnTickts(Pub)",
+      "amount_pence": 13995811
+    },
+    {
+      "event_id": "dft-row-902",
+      "source_ordinal": 902,
+      "effective_on": "2025-12-15",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 13432396
+    },
+    {
+      "event_id": "dft-row-904",
+      "source_ordinal": 904,
+      "effective_on": "2025-12-19",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Transport  Consult",
+      "amount_pence": 13398498
+    },
+    {
+      "event_id": "dft-row-905",
+      "source_ordinal": 905,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 13369637
+    },
+    {
+      "event_id": "dft-row-907",
+      "source_ordinal": 907,
+      "effective_on": "2025-12-15",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 13359277
+    },
+    {
+      "event_id": "dft-row-913",
+      "source_ordinal": 913,
+      "effective_on": "2025-12-10",
+      "account": "DG Rail Reform and Strategy Group",
+      "expense_type": "Management Consultan",
+      "amount_pence": 13222040
+    },
+    {
+      "event_id": "dft-row-938",
+      "source_ordinal": 938,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 12645351
+    },
+    {
+      "event_id": "dft-row-939",
+      "source_ordinal": 939,
+      "effective_on": "2025-12-17",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Management Consultan",
+      "amount_pence": 12634500
+    },
+    {
+      "event_id": "dft-row-941",
+      "source_ordinal": 941,
+      "effective_on": "2025-12-30",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Property Consultancy",
+      "amount_pence": 12619030
+    },
+    {
+      "event_id": "dft-row-950",
+      "source_ordinal": 950,
+      "effective_on": "2025-12-15",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 12500000
+    },
+    {
+      "event_id": "dft-row-951",
+      "source_ordinal": 951,
+      "effective_on": "2025-12-18",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Financial Consultanc",
+      "amount_pence": 12500000
+    },
+    {
+      "event_id": "dft-row-960",
+      "source_ordinal": 960,
+      "effective_on": "2025-12-10",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Mobile Phone charges",
+      "amount_pence": 12278008
+    },
+    {
+      "event_id": "dft-row-970",
+      "source_ordinal": 970,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 12040976
+    },
+    {
+      "event_id": "dft-row-985",
+      "source_ordinal": 985,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 11774759
+    },
+    {
+      "event_id": "dft-row-987",
+      "source_ordinal": 987,
+      "effective_on": "2025-12-02",
+      "account": "DG Road Transport Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 11744833
+    },
+    {
+      "event_id": "dft-row-988",
+      "source_ordinal": 988,
+      "effective_on": "2025-12-10",
+      "account": "DG Road Transport Group",
+      "expense_type": "Support Services",
+      "amount_pence": 11712200
+    },
+    {
+      "event_id": "dft-row-991",
+      "source_ordinal": 991,
+      "effective_on": "2025-12-29",
+      "account": "DG Rail Services Group",
+      "expense_type": "Financial Consultanc",
+      "amount_pence": 11644001
+    },
+    {
+      "event_id": "dft-row-995",
+      "source_ordinal": 995,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Reform and Strategy Group",
+      "expense_type": "Pte Cost Of Servs Ch",
+      "amount_pence": 11583125
+    },
+    {
+      "event_id": "dft-row-998",
+      "source_ordinal": 998,
+      "effective_on": "2025-12-09",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 11500000
+    },
+    {
+      "event_id": "dft-row-999",
+      "source_ordinal": 999,
+      "effective_on": "2025-12-15",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 11500000
+    },
+    {
+      "event_id": "dft-row-1000",
+      "source_ordinal": 1000,
+      "effective_on": "2025-12-19",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 11500000
+    },
+    {
+      "event_id": "dft-row-1004",
+      "source_ordinal": 1004,
+      "effective_on": "2025-12-29",
+      "account": "DG Road Transport Group",
+      "expense_type": "CurrGrt LAs out AEF/",
+      "amount_pence": 11439000
+    },
+    {
+      "event_id": "dft-row-1006",
+      "source_ordinal": 1006,
+      "effective_on": "2025-12-03",
+      "account": "DG Road Transport Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 11426605
+    },
+    {
+      "event_id": "dft-row-1011",
+      "source_ordinal": 1011,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 11319178
+    },
+    {
+      "event_id": "dft-row-1022",
+      "source_ordinal": 1022,
+      "effective_on": "2025-12-01",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "CurrGrtOth to NDPBs",
+      "amount_pence": 11199301
+    },
+    {
+      "event_id": "dft-row-1029",
+      "source_ordinal": 1029,
+      "effective_on": "2025-12-29",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 11100000
+    },
+    {
+      "event_id": "dft-row-1031",
+      "source_ordinal": 1031,
+      "effective_on": "2025-12-29",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 11071158
+    },
+    {
+      "event_id": "dft-row-1038",
+      "source_ordinal": 1038,
+      "effective_on": "2025-12-03",
+      "account": "DG Road Transport Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 10951375
+    },
+    {
+      "event_id": "dft-row-1041",
+      "source_ordinal": 1041,
+      "effective_on": "2025-12-08",
+      "account": "DG Road Transport Group",
+      "expense_type": "Research",
+      "amount_pence": 10906356
+    },
+    {
+      "event_id": "dft-row-1043",
+      "source_ordinal": 1043,
+      "effective_on": "2025-12-19",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Support Services",
+      "amount_pence": 10886730
+    },
+    {
+      "event_id": "dft-row-1047",
+      "source_ordinal": 1047,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 10822594
+    },
+    {
+      "event_id": "dft-row-1055",
+      "source_ordinal": 1055,
+      "effective_on": "2025-12-10",
+      "account": "DG Road Transport Group",
+      "expense_type": "Support Services",
+      "amount_pence": 10739400
+    },
+    {
+      "event_id": "dft-row-1074",
+      "source_ordinal": 1074,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 10479401
+    },
+    {
+      "event_id": "dft-row-1089",
+      "source_ordinal": 1089,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 10238372
+    },
+    {
+      "event_id": "dft-row-1104",
+      "source_ordinal": 1104,
+      "effective_on": "2025-12-19",
+      "account": "DG Road Transport Group",
+      "expense_type": "Research",
+      "amount_pence": 10051747
+    },
+    {
+      "event_id": "dft-row-1107",
+      "source_ordinal": 1107,
+      "effective_on": "2025-12-22",
+      "account": "DG Road Transport Group",
+      "expense_type": "Support Services",
+      "amount_pence": 10014395
+    },
+    {
+      "event_id": "dft-row-1108",
+      "source_ordinal": 1108,
+      "effective_on": "2025-12-09",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "CurrGrt Las in AEF/A",
+      "amount_pence": 10000000
+    },
+    {
+      "event_id": "dft-row-1109",
+      "source_ordinal": 1109,
+      "effective_on": "2025-12-11",
+      "account": "DG Road Transport Group",
+      "expense_type": "CapGrtPriSec-P&NPISH",
+      "amount_pence": 10000000
+    },
+    {
+      "event_id": "dft-row-1110",
+      "source_ordinal": 1110,
+      "effective_on": "2025-12-22",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 10000000
+    },
+    {
+      "event_id": "dft-row-1117",
+      "source_ordinal": 1117,
+      "effective_on": "2025-12-15",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 9929009
+    },
+    {
+      "event_id": "dft-row-1119",
+      "source_ordinal": 1119,
+      "effective_on": "2025-12-29",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 9927500
+    },
+    {
+      "event_id": "dft-row-1120",
+      "source_ordinal": 1120,
+      "effective_on": "2025-12-01",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "CurrGrtOth to NDPBs",
+      "amount_pence": 9923231
+    },
+    {
+      "event_id": "dft-row-1121",
+      "source_ordinal": 1121,
+      "effective_on": "2025-12-11",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 9900000
+    },
+    {
+      "event_id": "dft-row-1123",
+      "source_ordinal": 1123,
+      "effective_on": "2025-12-12",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Prog&ProjMgmt Consul",
+      "amount_pence": 9888780
+    },
+    {
+      "event_id": "dft-row-1126",
+      "source_ordinal": 1126,
+      "effective_on": "2025-12-23",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Property Consultancy",
+      "amount_pence": 9872244
+    },
+    {
+      "event_id": "dft-row-1128",
+      "source_ordinal": 1128,
+      "effective_on": "2025-12-02",
+      "account": "DG Road Transport Group",
+      "expense_type": "Research",
+      "amount_pence": 9861000
+    },
+    {
+      "event_id": "dft-row-1134",
+      "source_ordinal": 1134,
+      "effective_on": "2025-12-15",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Transport  Consult",
+      "amount_pence": 9779381
+    },
+    {
+      "event_id": "dft-row-1138",
+      "source_ordinal": 1138,
+      "effective_on": "2025-12-15",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 9727765
+    },
+    {
+      "event_id": "dft-row-1148",
+      "source_ordinal": 1148,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "Capital Subs To Tocs",
+      "amount_pence": 9588008
+    },
+    {
+      "event_id": "dft-row-1159",
+      "source_ordinal": 1159,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 9462951
+    },
+    {
+      "event_id": "dft-row-1166",
+      "source_ordinal": 1166,
+      "effective_on": "2025-12-22",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Support Services",
+      "amount_pence": 9405836
+    },
+    {
+      "event_id": "dft-row-1171",
+      "source_ordinal": 1171,
+      "effective_on": "2025-12-22",
+      "account": "DG Rail Services Group",
+      "expense_type": "Market&Comm Consul",
+      "amount_pence": 9360263
+    },
+    {
+      "event_id": "dft-row-1172",
+      "source_ordinal": 1172,
+      "effective_on": "2025-12-16",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 9300000
+    },
+    {
+      "event_id": "dft-row-1176",
+      "source_ordinal": 1176,
+      "effective_on": "2025-12-04",
+      "account": "DG Road Transport Group",
+      "expense_type": "CapGrtPriSec-P&NPISH",
+      "amount_pence": 9250000
+    },
+    {
+      "event_id": "dft-row-1184",
+      "source_ordinal": 1184,
+      "effective_on": "2025-12-15",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 9100000
+    },
+    {
+      "event_id": "dft-row-1185",
+      "source_ordinal": 1185,
+      "effective_on": "2025-12-24",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 9100000
+    },
+    {
+      "event_id": "dft-row-1192",
+      "source_ordinal": 1192,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 9023834
+    },
+    {
+      "event_id": "dft-row-1193",
+      "source_ordinal": 1193,
+      "effective_on": "2025-12-31",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Research",
+      "amount_pence": 9018018
+    },
+    {
+      "event_id": "dft-row-1195",
+      "source_ordinal": 1195,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 8996944
+    },
+    {
+      "event_id": "dft-row-1197",
+      "source_ordinal": 1197,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 8991229
+    },
+    {
+      "event_id": "dft-row-1209",
+      "source_ordinal": 1209,
+      "effective_on": "2025-12-03",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "CurrGrt Las in AEF/A",
+      "amount_pence": 8892300
+    },
+    {
+      "event_id": "dft-row-1216",
+      "source_ordinal": 1216,
+      "effective_on": "2025-12-16",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Building Service Cha",
+      "amount_pence": 8754520
+    },
+    {
+      "event_id": "dft-row-1235",
+      "source_ordinal": 1235,
+      "effective_on": "2025-12-01",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "CurrGrtOth to NDPBs",
+      "amount_pence": 8547786
+    },
+    {
+      "event_id": "dft-row-1241",
+      "source_ordinal": 1241,
+      "effective_on": "2025-12-15",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 8516945
+    },
+    {
+      "event_id": "dft-row-1243",
+      "source_ordinal": 1243,
+      "effective_on": "2025-12-18",
+      "account": "DG Road Transport Group",
+      "expense_type": "CapGrtPriSec-P&NPISH",
+      "amount_pence": 8500000
+    },
+    {
+      "event_id": "dft-row-1247",
+      "source_ordinal": 1247,
+      "effective_on": "2025-12-29",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Research",
+      "amount_pence": 8459525
+    },
+    {
+      "event_id": "dft-row-1252",
+      "source_ordinal": 1252,
+      "effective_on": "2025-12-23",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Mobile Phone charges",
+      "amount_pence": 8409956
+    },
+    {
+      "event_id": "dft-row-1258",
+      "source_ordinal": 1258,
+      "effective_on": "2025-12-12",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "CurrGrt Las in AEF/A",
+      "amount_pence": 8333333
+    },
+    {
+      "event_id": "dft-row-1272",
+      "source_ordinal": 1272,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 8181709
+    },
+    {
+      "event_id": "dft-row-1273",
+      "source_ordinal": 1273,
+      "effective_on": "2025-12-04",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Mobile Phone charges",
+      "amount_pence": 8175751
+    },
+    {
+      "event_id": "dft-row-1281",
+      "source_ordinal": 1281,
+      "effective_on": "2025-12-09",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Support Services",
+      "amount_pence": 8080300
+    },
+    {
+      "event_id": "dft-row-1284",
+      "source_ordinal": 1284,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 8042540
+    },
+    {
+      "event_id": "dft-row-1292",
+      "source_ordinal": 1292,
+      "effective_on": "2025-12-18",
+      "account": "DG Road Transport Group",
+      "expense_type": "Research",
+      "amount_pence": 7999824
+    },
+    {
+      "event_id": "dft-row-1295",
+      "source_ordinal": 1295,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 7982542
+    },
+    {
+      "event_id": "dft-row-1301",
+      "source_ordinal": 1301,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 7902136
+    },
+    {
+      "event_id": "dft-row-1302",
+      "source_ordinal": 1302,
+      "effective_on": "2025-12-22",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 7900000
+    },
+    {
+      "event_id": "dft-row-1305",
+      "source_ordinal": 1305,
+      "effective_on": "2025-12-09",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Support Services",
+      "amount_pence": 7833400
+    },
+    {
+      "event_id": "dft-row-1307",
+      "source_ordinal": 1307,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 7824670
+    },
+    {
+      "event_id": "dft-row-1309",
+      "source_ordinal": 1309,
+      "effective_on": "2025-12-04",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 7805000
+    },
+    {
+      "event_id": "dft-row-1312",
+      "source_ordinal": 1312,
+      "effective_on": "2025-12-18",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 7772923
+    },
+    {
+      "event_id": "dft-row-1343",
+      "source_ordinal": 1343,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 7506539
+    },
+    {
+      "event_id": "dft-row-1350",
+      "source_ordinal": 1350,
+      "effective_on": "2025-12-04",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 7425000
+    },
+    {
+      "event_id": "dft-row-1352",
+      "source_ordinal": 1352,
+      "effective_on": "2025-12-29",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 7418682
+    },
+    {
+      "event_id": "dft-row-1354",
+      "source_ordinal": 1354,
+      "effective_on": "2025-12-15",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 7404479
+    },
+    {
+      "event_id": "dft-row-1355",
+      "source_ordinal": 1355,
+      "effective_on": "2025-12-15",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 7395800
+    },
+    {
+      "event_id": "dft-row-1365",
+      "source_ordinal": 1365,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 7304979
+    },
+    {
+      "event_id": "dft-row-1373",
+      "source_ordinal": 1373,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 7157598
+    },
+    {
+      "event_id": "dft-row-1382",
+      "source_ordinal": 1382,
+      "effective_on": "2025-12-02",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Support Services",
+      "amount_pence": 7109554
+    },
+    {
+      "event_id": "dft-row-1385",
+      "source_ordinal": 1385,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 7095824
+    },
+    {
+      "event_id": "dft-row-1386",
+      "source_ordinal": 1386,
+      "effective_on": "2025-12-10",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Support Services",
+      "amount_pence": 7092663
+    },
+    {
+      "event_id": "dft-row-1390",
+      "source_ordinal": 1390,
+      "effective_on": "2025-12-22",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Property Consultancy",
+      "amount_pence": 7050000
+    },
+    {
+      "event_id": "dft-row-1394",
+      "source_ordinal": 1394,
+      "effective_on": "2025-12-04",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 7022602
+    },
+    {
+      "event_id": "dft-row-1396",
+      "source_ordinal": 1396,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 7008413
+    },
+    {
+      "event_id": "dft-row-1398",
+      "source_ordinal": 1398,
+      "effective_on": "2025-12-03",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 7000000
+    },
+    {
+      "event_id": "dft-row-1406",
+      "source_ordinal": 1406,
+      "effective_on": "2025-12-15",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 6960079
+    },
+    {
+      "event_id": "dft-row-1413",
+      "source_ordinal": 1413,
+      "effective_on": "2025-12-02",
+      "account": "DG Road Transport Group",
+      "expense_type": "Research",
+      "amount_pence": 6940689
+    },
+    {
+      "event_id": "dft-row-1416",
+      "source_ordinal": 1416,
+      "effective_on": "2025-12-31",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Curr Grt Overseas",
+      "amount_pence": 6926764
+    },
+    {
+      "event_id": "dft-row-1469",
+      "source_ordinal": 1469,
+      "effective_on": "2025-12-15",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Support Services",
+      "amount_pence": 6524306
+    },
+    {
+      "event_id": "dft-row-1488",
+      "source_ordinal": 1488,
+      "effective_on": "2025-12-01",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Research Grant-PS",
+      "amount_pence": 6400000
+    },
+    {
+      "event_id": "dft-row-1498",
+      "source_ordinal": 1498,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 6301229
+    },
+    {
+      "event_id": "dft-row-1503",
+      "source_ordinal": 1503,
+      "effective_on": "2025-12-16",
+      "account": "DG Road Transport Group",
+      "expense_type": "Transport  Consult",
+      "amount_pence": 6273061
+    },
+    {
+      "event_id": "dft-row-1508",
+      "source_ordinal": 1508,
+      "effective_on": "2025-12-02",
+      "account": "DG Road Transport Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 6257251
+    },
+    {
+      "event_id": "dft-row-1524",
+      "source_ordinal": 1524,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 6142338
+    },
+    {
+      "event_id": "dft-row-1528",
+      "source_ordinal": 1528,
+      "effective_on": "2025-12-11",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 6125000
+    },
+    {
+      "event_id": "dft-row-1530",
+      "source_ordinal": 1530,
+      "effective_on": "2025-12-15",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 6118871
+    },
+    {
+      "event_id": "dft-row-1544",
+      "source_ordinal": 1544,
+      "effective_on": "2025-12-15",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 6037763
+    },
+    {
+      "event_id": "dft-row-1547",
+      "source_ordinal": 1547,
+      "effective_on": "2025-12-23",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Research",
+      "amount_pence": 6019852
+    },
+    {
+      "event_id": "dft-row-1552",
+      "source_ordinal": 1552,
+      "effective_on": "2025-12-11",
+      "account": "DG Road Transport Group",
+      "expense_type": "Support Services",
+      "amount_pence": 6000000
+    },
+    {
+      "event_id": "dft-row-1565",
+      "source_ordinal": 1565,
+      "effective_on": "2025-12-23",
+      "account": "DG Road Transport Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 5903200
+    },
+    {
+      "event_id": "dft-row-1570",
+      "source_ordinal": 1570,
+      "effective_on": "2025-12-11",
+      "account": "DG Rail Services Group",
+      "expense_type": "Transport  Consult",
+      "amount_pence": 5875289
+    },
+    {
+      "event_id": "dft-row-1578",
+      "source_ordinal": 1578,
+      "effective_on": "2025-12-10",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 5800000
+    },
+    {
+      "event_id": "dft-row-1583",
+      "source_ordinal": 1583,
+      "effective_on": "2025-12-12",
+      "account": "DG Road Transport Group",
+      "expense_type": "Maintenance Other",
+      "amount_pence": 5786000
+    },
+    {
+      "event_id": "dft-row-1584",
+      "source_ordinal": 1584,
+      "effective_on": "2025-12-11",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Support Services",
+      "amount_pence": 5783929
+    },
+    {
+      "event_id": "dft-row-1587",
+      "source_ordinal": 1587,
+      "effective_on": "2025-12-17",
+      "account": "DG Road Transport Group",
+      "expense_type": "CapGrtPriSec-P&NPISH",
+      "amount_pence": 5750000
+    },
+    {
+      "event_id": "dft-row-1596",
+      "source_ordinal": 1596,
+      "effective_on": "2025-12-29",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 5700000
+    },
+    {
+      "event_id": "dft-row-1608",
+      "source_ordinal": 1608,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 5650054
+    },
+    {
+      "event_id": "dft-row-1617",
+      "source_ordinal": 1617,
+      "effective_on": "2025-12-22",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Research",
+      "amount_pence": 5597500
+    },
+    {
+      "event_id": "dft-row-1634",
+      "source_ordinal": 1634,
+      "effective_on": "2025-12-22",
+      "account": "DG Road Transport Group",
+      "expense_type": "Research",
+      "amount_pence": 5526067
+    },
+    {
+      "event_id": "dft-row-1635",
+      "source_ordinal": 1635,
+      "effective_on": "2025-12-19",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 5522500
+    },
+    {
+      "event_id": "dft-row-1638",
+      "source_ordinal": 1638,
+      "effective_on": "2025-12-03",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 5500000
+    },
+    {
+      "event_id": "dft-row-1639",
+      "source_ordinal": 1639,
+      "effective_on": "2025-12-23",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Property Consultancy",
+      "amount_pence": 5500000
+    },
+    {
+      "event_id": "dft-row-1651",
+      "source_ordinal": 1651,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 5456858
+    },
+    {
+      "event_id": "dft-row-1664",
+      "source_ordinal": 1664,
+      "effective_on": "2025-12-12",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 5406000
+    },
+    {
+      "event_id": "dft-row-1669",
+      "source_ordinal": 1669,
+      "effective_on": "2025-12-18",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Research",
+      "amount_pence": 5388000
+    },
+    {
+      "event_id": "dft-row-1670",
+      "source_ordinal": 1670,
+      "effective_on": "2025-12-15",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 5383688
+    },
+    {
+      "event_id": "dft-row-1675",
+      "source_ordinal": 1675,
+      "effective_on": "2025-12-18",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Computer equipment",
+      "amount_pence": 5325000
+    },
+    {
+      "event_id": "dft-row-1678",
+      "source_ordinal": 1678,
+      "effective_on": "2025-12-08",
+      "account": "DG Rail Services Group",
+      "expense_type": "Legal Consultancy",
+      "amount_pence": 5289550
+    },
+    {
+      "event_id": "dft-row-1682",
+      "source_ordinal": 1682,
+      "effective_on": "2025-12-23",
+      "account": "DG Rail Services Group",
+      "expense_type": "Transport  Consult",
+      "amount_pence": 5268709
+    },
+    {
+      "event_id": "dft-row-1700",
+      "source_ordinal": 1700,
+      "effective_on": "2025-12-17",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 5145000
+    },
+    {
+      "event_id": "dft-row-1705",
+      "source_ordinal": 1705,
+      "effective_on": "2025-12-11",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Transport  Consult",
+      "amount_pence": 5130962
+    },
+    {
+      "event_id": "dft-row-1724",
+      "source_ordinal": 1724,
+      "effective_on": "2025-12-04",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 5049000
+    },
+    {
+      "event_id": "dft-row-1732",
+      "source_ordinal": 1732,
+      "effective_on": "2025-12-03",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 5000000
+    },
+    {
+      "event_id": "dft-row-1733",
+      "source_ordinal": 1733,
+      "effective_on": "2025-12-18",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 5000000
+    },
+    {
+      "event_id": "dft-row-1734",
+      "source_ordinal": 1734,
+      "effective_on": "2025-12-29",
+      "account": "DG Rail Reform and Strategy Group",
+      "expense_type": "Research",
+      "amount_pence": 5000000
+    },
+    {
+      "event_id": "dft-row-1736",
+      "source_ordinal": 1736,
+      "effective_on": "2025-12-03",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 4999992
+    },
+    {
+      "event_id": "dft-row-1745",
+      "source_ordinal": 1745,
+      "effective_on": "2025-12-03",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Research",
+      "amount_pence": 4975100
+    },
+    {
+      "event_id": "dft-row-1749",
+      "source_ordinal": 1749,
+      "effective_on": "2025-12-31",
+      "account": "DG Rail Services Group",
+      "expense_type": "Capital Subs To Tocs",
+      "amount_pence": 4969235
+    },
+    {
+      "event_id": "dft-row-1753",
+      "source_ordinal": 1753,
+      "effective_on": "2025-12-23",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Other Professional F",
+      "amount_pence": 4937730
+    },
+    {
+      "event_id": "dft-row-1756",
+      "source_ordinal": 1756,
+      "effective_on": "2025-12-22",
+      "account": "DG Road Transport Group",
+      "expense_type": "Research",
+      "amount_pence": 4920288
+    },
+    {
+      "event_id": "dft-row-1757",
+      "source_ordinal": 1757,
+      "effective_on": "2025-12-01",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Cap Grt NDPBs & CG",
+      "amount_pence": 4914027
+    },
+    {
+      "event_id": "dft-row-1761",
+      "source_ordinal": 1761,
+      "effective_on": "2025-12-12",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Research",
+      "amount_pence": 4899909
+    },
+    {
+      "event_id": "dft-row-1763",
+      "source_ordinal": 1763,
+      "effective_on": "2025-12-19",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Curr Grt Other CG Bo",
+      "amount_pence": 4889762
+    },
+    {
+      "event_id": "dft-row-1765",
+      "source_ordinal": 1765,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 4870352
+    },
+    {
+      "event_id": "dft-row-1769",
+      "source_ordinal": 1769,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 4841598
+    },
+    {
+      "event_id": "dft-row-1773",
+      "source_ordinal": 1773,
+      "effective_on": "2025-12-22",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Transport  Consult",
+      "amount_pence": 4820850
+    },
+    {
+      "event_id": "dft-row-1776",
+      "source_ordinal": 1776,
+      "effective_on": "2025-12-02",
+      "account": "DG Road Transport Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 4804667
+    },
+    {
+      "event_id": "dft-row-1778",
+      "source_ordinal": 1778,
+      "effective_on": "2025-12-10",
+      "account": "DG Road Transport Group",
+      "expense_type": "Research",
+      "amount_pence": 4800000
+    },
+    {
+      "event_id": "dft-row-1785",
+      "source_ordinal": 1785,
+      "effective_on": "2025-12-18",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Research",
+      "amount_pence": 4778300
+    },
+    {
+      "event_id": "dft-row-1786",
+      "source_ordinal": 1786,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 4774899
+    },
+    {
+      "event_id": "dft-row-1796",
+      "source_ordinal": 1796,
+      "effective_on": "2025-12-29",
+      "account": "DG Rail Services Group",
+      "expense_type": "Legal Consultancy",
+      "amount_pence": 4744455
+    },
+    {
+      "event_id": "dft-row-1798",
+      "source_ordinal": 1798,
+      "effective_on": "2025-12-19",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Curr Grt Other CG Bo",
+      "amount_pence": 4741077
+    },
+    {
+      "event_id": "dft-row-1802",
+      "source_ordinal": 1802,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Other Professional F",
+      "amount_pence": 4716000
+    },
+    {
+      "event_id": "dft-row-1817",
+      "source_ordinal": 1817,
+      "effective_on": "2025-12-15",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 4646123
+    },
+    {
+      "event_id": "dft-row-1843",
+      "source_ordinal": 1843,
+      "effective_on": "2025-12-03",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Transport  Consult",
+      "amount_pence": 4613250
+    },
+    {
+      "event_id": "dft-row-1845",
+      "source_ordinal": 1845,
+      "effective_on": "2025-12-19",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Transport  Consult",
+      "amount_pence": 4611568
+    },
+    {
+      "event_id": "dft-row-1847",
+      "source_ordinal": 1847,
+      "effective_on": "2025-12-11",
+      "account": "DG Rail Services Group",
+      "expense_type": "Transport  Consult",
+      "amount_pence": 4602376
+    },
+    {
+      "event_id": "dft-row-1866",
+      "source_ordinal": 1866,
+      "effective_on": "2025-12-15",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Publicity",
+      "amount_pence": 4545909
+    },
+    {
+      "event_id": "dft-row-1875",
+      "source_ordinal": 1875,
+      "effective_on": "2025-12-15",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 4522443
+    },
+    {
+      "event_id": "dft-row-1878",
+      "source_ordinal": 1878,
+      "effective_on": "2025-12-18",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Support Services",
+      "amount_pence": 4502581
+    },
+    {
+      "event_id": "dft-row-1879",
+      "source_ordinal": 1879,
+      "effective_on": "2025-12-23",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Support Services",
+      "amount_pence": 4502581
+    },
+    {
+      "event_id": "dft-row-1886",
+      "source_ordinal": 1886,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 4464961
+    },
+    {
+      "event_id": "dft-row-1896",
+      "source_ordinal": 1896,
+      "effective_on": "2025-12-18",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Publicity",
+      "amount_pence": 4430524
+    },
+    {
+      "event_id": "dft-row-1898",
+      "source_ordinal": 1898,
+      "effective_on": "2025-12-15",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Support Services",
+      "amount_pence": 4417651
+    },
+    {
+      "event_id": "dft-row-1902",
+      "source_ordinal": 1902,
+      "effective_on": "2025-12-24",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 4410000
+    },
+    {
+      "event_id": "dft-row-1903",
+      "source_ordinal": 1903,
+      "effective_on": "2025-12-29",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 4409750
+    },
+    {
+      "event_id": "dft-row-1906",
+      "source_ordinal": 1906,
+      "effective_on": "2025-12-02",
+      "account": "DG Road Transport Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 4394375
+    },
+    {
+      "event_id": "dft-row-1907",
+      "source_ordinal": 1907,
+      "effective_on": "2025-12-29",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 4393208
+    },
+    {
+      "event_id": "dft-row-1910",
+      "source_ordinal": 1910,
+      "effective_on": "2025-12-12",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Research",
+      "amount_pence": 4375902
+    },
+    {
+      "event_id": "dft-row-1912",
+      "source_ordinal": 1912,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 4371456
+    },
+    {
+      "event_id": "dft-row-1913",
+      "source_ordinal": 1913,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 4370737
+    },
+    {
+      "event_id": "dft-row-1915",
+      "source_ordinal": 1915,
+      "effective_on": "2025-12-23",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Other Professional F",
+      "amount_pence": 4357516
+    },
+    {
+      "event_id": "dft-row-1924",
+      "source_ordinal": 1924,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 4325898
+    },
+    {
+      "event_id": "dft-row-1942",
+      "source_ordinal": 1942,
+      "effective_on": "2025-12-19",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Legal Consultancy",
+      "amount_pence": 4271131
+    },
+    {
+      "event_id": "dft-row-1944",
+      "source_ordinal": 1944,
+      "effective_on": "2025-12-15",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 4266836
+    },
+    {
+      "event_id": "dft-row-1945",
+      "source_ordinal": 1945,
+      "effective_on": "2025-12-16",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Transport  Consult",
+      "amount_pence": 4262489
+    },
+    {
+      "event_id": "dft-row-1950",
+      "source_ordinal": 1950,
+      "effective_on": "2025-12-15",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 4250000
+    },
+    {
+      "event_id": "dft-row-1951",
+      "source_ordinal": 1951,
+      "effective_on": "2025-12-22",
+      "account": "DG Road Transport Group",
+      "expense_type": "CapGrtPriSec-P&NPISH",
+      "amount_pence": 4250000
+    },
+    {
+      "event_id": "dft-row-1956",
+      "source_ordinal": 1956,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCSeasnTickts(Pub)",
+      "amount_pence": 4221759
+    },
+    {
+      "event_id": "dft-row-1957",
+      "source_ordinal": 1957,
+      "effective_on": "2025-12-05",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Recruitment",
+      "amount_pence": 4220500
+    },
+    {
+      "event_id": "dft-row-1958",
+      "source_ordinal": 1958,
+      "effective_on": "2025-12-02",
+      "account": "DG Road Transport Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 4220000
+    },
+    {
+      "event_id": "dft-row-1964",
+      "source_ordinal": 1964,
+      "effective_on": "2025-12-30",
+      "account": "DG Road Transport Group",
+      "expense_type": "Research",
+      "amount_pence": 4200000
+    },
+    {
+      "event_id": "dft-row-1966",
+      "source_ordinal": 1966,
+      "effective_on": "2025-12-02",
+      "account": "DG Rail Services Group",
+      "expense_type": "Financial Consultanc",
+      "amount_pence": 4194688
+    },
+    {
+      "event_id": "dft-row-1972",
+      "source_ordinal": 1972,
+      "effective_on": "2025-12-03",
+      "account": "DG Rail Services Group",
+      "expense_type": "Legal Consultancy",
+      "amount_pence": 4177560
+    },
+    {
+      "event_id": "dft-row-1982",
+      "source_ordinal": 1982,
+      "effective_on": "2025-12-12",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Research",
+      "amount_pence": 4140000
+    },
+    {
+      "event_id": "dft-row-1983",
+      "source_ordinal": 1983,
+      "effective_on": "2025-12-01",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Childcare Voucher Co",
+      "amount_pence": 4137500
+    },
+    {
+      "event_id": "dft-row-1990",
+      "source_ordinal": 1990,
+      "effective_on": "2025-12-08",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Electricity",
+      "amount_pence": 4112979
+    },
+    {
+      "event_id": "dft-row-1997",
+      "source_ordinal": 1997,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 4086263
+    },
+    {
+      "event_id": "dft-row-2002",
+      "source_ordinal": 2002,
+      "effective_on": "2025-12-17",
+      "account": "DG Rail Reform and Strategy Group",
+      "expense_type": "Legal Consultancy",
+      "amount_pence": 4069080
+    },
+    {
+      "event_id": "dft-row-2008",
+      "source_ordinal": 2008,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 4048462
+    },
+    {
+      "event_id": "dft-row-2013",
+      "source_ordinal": 2013,
+      "effective_on": "2025-12-29",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Loc Auth",
+      "amount_pence": 4032000
+    },
+    {
+      "event_id": "dft-row-2019",
+      "source_ordinal": 2019,
+      "effective_on": "2025-12-02",
+      "account": "DG Road Transport Group",
+      "expense_type": "CapGrtPriSec-P&NPISH",
+      "amount_pence": 4000000
+    },
+    {
+      "event_id": "dft-row-2020",
+      "source_ordinal": 2020,
+      "effective_on": "2025-12-08",
+      "account": "DG Road Transport Group",
+      "expense_type": "CapGrtPriSec-P&NPISH",
+      "amount_pence": 4000000
+    },
+    {
+      "event_id": "dft-row-2021",
+      "source_ordinal": 2021,
+      "effective_on": "2025-12-10",
+      "account": "DG Rail Reform and Strategy Group",
+      "expense_type": "Research",
+      "amount_pence": 4000000
+    },
+    {
+      "event_id": "dft-row-2022",
+      "source_ordinal": 2022,
+      "effective_on": "2025-12-11",
+      "account": "DG Road Transport Group",
+      "expense_type": "CapGrtPriSec-P&NPISH",
+      "amount_pence": 4000000
+    },
+    {
+      "event_id": "dft-row-2037",
+      "source_ordinal": 2037,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 3966163
+    },
+    {
+      "event_id": "dft-row-2038",
+      "source_ordinal": 2038,
+      "effective_on": "2025-12-11",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Support Services",
+      "amount_pence": 3960677
+    },
+    {
+      "event_id": "dft-row-2039",
+      "source_ordinal": 2039,
+      "effective_on": "2025-12-11",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Support Services",
+      "amount_pence": 3960677
+    },
+    {
+      "event_id": "dft-row-2040",
+      "source_ordinal": 2040,
+      "effective_on": "2025-12-11",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Support Services",
+      "amount_pence": 3960677
+    },
+    {
+      "event_id": "dft-row-2041",
+      "source_ordinal": 2041,
+      "effective_on": "2025-12-12",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Support Services",
+      "amount_pence": 3960677
+    },
+    {
+      "event_id": "dft-row-2065",
+      "source_ordinal": 2065,
+      "effective_on": "2025-12-11",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Water",
+      "amount_pence": 3910585
+    },
+    {
+      "event_id": "dft-row-2068",
+      "source_ordinal": 2068,
+      "effective_on": "2025-12-19",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "L&B Excl Dwellings",
+      "amount_pence": 3896958
+    },
+    {
+      "event_id": "dft-row-2071",
+      "source_ordinal": 2071,
+      "effective_on": "2025-12-30",
+      "account": "DG Rail Services Group",
+      "expense_type": "Secondments",
+      "amount_pence": 3890983
+    },
+    {
+      "event_id": "dft-row-2082",
+      "source_ordinal": 2082,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 3845650
+    },
+    {
+      "event_id": "dft-row-2083",
+      "source_ordinal": 2083,
+      "effective_on": "2025-12-02",
+      "account": "DG Road Transport Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 3843000
+    },
+    {
+      "event_id": "dft-row-2086",
+      "source_ordinal": 2086,
+      "effective_on": "2025-12-04",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Agency Staff Costs",
+      "amount_pence": 3833405
+    },
+    {
+      "event_id": "dft-row-2092",
+      "source_ordinal": 2092,
+      "effective_on": "2025-12-01",
+      "account": "DG Rail Services Group",
+      "expense_type": "Transport  Consult",
+      "amount_pence": 3816960
+    },
+    {
+      "event_id": "dft-row-2097",
+      "source_ordinal": 2097,
+      "effective_on": "2025-12-19",
+      "account": "DG Rail Reform and Strategy Group",
+      "expense_type": "Transport  Consult",
+      "amount_pence": 3785600
+    },
+    {
+      "event_id": "dft-row-2112",
+      "source_ordinal": 2112,
+      "effective_on": "2025-12-11",
+      "account": "DG Rail Reform and Strategy Group",
+      "expense_type": "Translation Services",
+      "amount_pence": 3745011
+    },
+    {
+      "event_id": "dft-row-2114",
+      "source_ordinal": 2114,
+      "effective_on": "2025-12-18",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Legal Consultancy",
+      "amount_pence": 3738133
+    },
+    {
+      "event_id": "dft-row-2115",
+      "source_ordinal": 2115,
+      "effective_on": "2025-12-03",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Rent - L&B (non-PFI)",
+      "amount_pence": 3725959
+    },
+    {
+      "event_id": "dft-row-2116",
+      "source_ordinal": 2116,
+      "effective_on": "2025-12-04",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Rent - L&B (non-PFI)",
+      "amount_pence": 3725959
+    },
+    {
+      "event_id": "dft-row-2117",
+      "source_ordinal": 2117,
+      "effective_on": "2025-12-24",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Rent - L&B (non-PFI)",
+      "amount_pence": 3725959
+    },
+    {
+      "event_id": "dft-row-2123",
+      "source_ordinal": 2123,
+      "effective_on": "2025-12-23",
+      "account": "DG Road Transport Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 3695000
+    },
+    {
+      "event_id": "dft-row-2136",
+      "source_ordinal": 2136,
+      "effective_on": "2025-12-03",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "CurrGrt Las in AEF/A",
+      "amount_pence": 3635400
+    },
+    {
+      "event_id": "dft-row-2156",
+      "source_ordinal": 2156,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 3598204
+    },
+    {
+      "event_id": "dft-row-2168",
+      "source_ordinal": 2168,
+      "effective_on": "2025-12-16",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Building Service Cha",
+      "amount_pence": 3568105
+    },
+    {
+      "event_id": "dft-row-2169",
+      "source_ordinal": 2169,
+      "effective_on": "2025-12-03",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Research Grant-PS",
+      "amount_pence": 3566400
+    },
+    {
+      "event_id": "dft-row-2182",
+      "source_ordinal": 2182,
+      "effective_on": "2025-12-02",
+      "account": "DG Road Transport Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 3527500
+    },
+    {
+      "event_id": "dft-row-2188",
+      "source_ordinal": 2188,
+      "effective_on": "2025-12-15",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Agency Staff Costs",
+      "amount_pence": 3512818
+    },
+    {
+      "event_id": "dft-row-2191",
+      "source_ordinal": 2191,
+      "effective_on": "2025-12-02",
+      "account": "DG Road Transport Group",
+      "expense_type": "CapGrtPriSec-P&NPISH",
+      "amount_pence": 3500000
+    },
+    {
+      "event_id": "dft-row-2192",
+      "source_ordinal": 2192,
+      "effective_on": "2025-12-02",
+      "account": "DG Road Transport Group",
+      "expense_type": "Services prov by OGD",
+      "amount_pence": 3500000
+    },
+    {
+      "event_id": "dft-row-2193",
+      "source_ordinal": 2193,
+      "effective_on": "2025-12-11",
+      "account": "DG Road Transport Group",
+      "expense_type": "CapGrtPriSec-P&NPISH",
+      "amount_pence": 3500000
+    },
+    {
+      "event_id": "dft-row-2194",
+      "source_ordinal": 2194,
+      "effective_on": "2025-12-11",
+      "account": "DG Road Transport Group",
+      "expense_type": "CapGrtPriSec-P&NPISH",
+      "amount_pence": 3500000
+    },
+    {
+      "event_id": "dft-row-2195",
+      "source_ordinal": 2195,
+      "effective_on": "2025-12-12",
+      "account": "DG Road Transport Group",
+      "expense_type": "CapGrtPriSec-P&NPISH",
+      "amount_pence": 3500000
+    },
+    {
+      "event_id": "dft-row-2196",
+      "source_ordinal": 2196,
+      "effective_on": "2025-12-17",
+      "account": "DG Road Transport Group",
+      "expense_type": "CapGrtPriSec-P&NPISH",
+      "amount_pence": 3500000
+    },
+    {
+      "event_id": "dft-row-2204",
+      "source_ordinal": 2204,
+      "effective_on": "2025-12-02",
+      "account": "DG Road Transport Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 3474485
+    },
+    {
+      "event_id": "dft-row-2210",
+      "source_ordinal": 2210,
+      "effective_on": "2025-12-11",
+      "account": "DG Road Transport Group",
+      "expense_type": "IT Consultancy",
+      "amount_pence": 3457669
+    },
+    {
+      "event_id": "dft-row-2214",
+      "source_ordinal": 2214,
+      "effective_on": "2025-12-11",
+      "account": "DG Road Transport Group",
+      "expense_type": "IT Consultancy",
+      "amount_pence": 3438906
+    },
+    {
+      "event_id": "dft-row-2218",
+      "source_ordinal": 2218,
+      "effective_on": "2025-12-23",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Management Consultan",
+      "amount_pence": 3420500
+    },
+    {
+      "event_id": "dft-row-2234",
+      "source_ordinal": 2234,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCOpCosts(Pub)",
+      "amount_pence": 3372225
+    },
+    {
+      "event_id": "dft-row-2244",
+      "source_ordinal": 2244,
+      "effective_on": "2025-12-17",
+      "account": "DG Road Transport Group",
+      "expense_type": "CapGrtPriSec-P&NPISH",
+      "amount_pence": 3322002
+    },
+    {
+      "event_id": "dft-row-2247",
+      "source_ordinal": 2247,
+      "effective_on": "2025-12-15",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Training",
+      "amount_pence": 3315824
+    },
+    {
+      "event_id": "dft-row-2261",
+      "source_ordinal": 2261,
+      "effective_on": "2025-12-19",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 3274750
+    },
+    {
+      "event_id": "dft-row-2269",
+      "source_ordinal": 2269,
+      "effective_on": "2025-12-12",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Prog&ProjMgmt Consul",
+      "amount_pence": 3259350
+    },
+    {
+      "event_id": "dft-row-2273",
+      "source_ordinal": 2273,
+      "effective_on": "2025-12-09",
+      "account": "DG Road Transport Group",
+      "expense_type": "Research",
+      "amount_pence": 3251500
+    },
+    {
+      "event_id": "dft-row-2274",
+      "source_ordinal": 2274,
+      "effective_on": "2025-12-17",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 3250000
+    },
+    {
+      "event_id": "dft-row-2293",
+      "source_ordinal": 2293,
+      "effective_on": "2025-12-19",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Research",
+      "amount_pence": 3194438
+    },
+    {
+      "event_id": "dft-row-2306",
+      "source_ordinal": 2306,
+      "effective_on": "2025-12-16",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Research",
+      "amount_pence": 3165329
+    },
+    {
+      "event_id": "dft-row-2309",
+      "source_ordinal": 2309,
+      "effective_on": "2025-12-23",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Medical Advisory Ser",
+      "amount_pence": 3160700
+    },
+    {
+      "event_id": "dft-row-2323",
+      "source_ordinal": 2323,
+      "effective_on": "2025-12-24",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Car Hire and Leasing",
+      "amount_pence": 3123508
+    },
+    {
+      "event_id": "dft-row-2337",
+      "source_ordinal": 2337,
+      "effective_on": "2025-12-03",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Training",
+      "amount_pence": 3095050
+    },
+    {
+      "event_id": "dft-row-2345",
+      "source_ordinal": 2345,
+      "effective_on": "2025-12-04",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 3060000
+    },
+    {
+      "event_id": "dft-row-2351",
+      "source_ordinal": 2351,
+      "effective_on": "2025-12-03",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Training",
+      "amount_pence": 3050000
+    },
+    {
+      "event_id": "dft-row-2359",
+      "source_ordinal": 2359,
+      "effective_on": "2025-12-12",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Prog&ProjMgmt Consul",
+      "amount_pence": 3036168
+    },
+    {
+      "event_id": "dft-row-2364",
+      "source_ordinal": 2364,
+      "effective_on": "2025-12-23",
+      "account": "DG Rail Services Group",
+      "expense_type": "Management Consultan",
+      "amount_pence": 3017599
+    },
+    {
+      "event_id": "dft-row-2372",
+      "source_ordinal": 2372,
+      "effective_on": "2025-12-04",
+      "account": "DG Road Transport Group",
+      "expense_type": "CapGrtPriSec-P&NPISH",
+      "amount_pence": 3000000
+    },
+    {
+      "event_id": "dft-row-2373",
+      "source_ordinal": 2373,
+      "effective_on": "2025-12-08",
+      "account": "DG Road Transport Group",
+      "expense_type": "CapGrtPriSec-P&NPISH",
+      "amount_pence": 3000000
+    },
+    {
+      "event_id": "dft-row-2374",
+      "source_ordinal": 2374,
+      "effective_on": "2025-12-10",
+      "account": "DG Rail Reform and Strategy Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 3000000
+    },
+    {
+      "event_id": "dft-row-2375",
+      "source_ordinal": 2375,
+      "effective_on": "2025-12-15",
+      "account": "DG Road Transport Group",
+      "expense_type": "CurrGrtPriSec-P&NPIS",
+      "amount_pence": 3000000
+    },
+    {
+      "event_id": "dft-row-2376",
+      "source_ordinal": 2376,
+      "effective_on": "2025-12-24",
+      "account": "DG Road Transport Group",
+      "expense_type": "CapGrtPriSec-P&NPISH",
+      "amount_pence": 3000000
+    },
+    {
+      "event_id": "dft-row-2377",
+      "source_ordinal": 2377,
+      "effective_on": "2025-12-29",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Research",
+      "amount_pence": 3000000
+    },
+    {
+      "event_id": "dft-row-2383",
+      "source_ordinal": 2383,
+      "effective_on": "2025-12-04",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Building Service Cha",
+      "amount_pence": 2995780
+    },
+    {
+      "event_id": "dft-row-2397",
+      "source_ordinal": 2397,
+      "effective_on": "2025-12-04",
+      "account": "DG Road Transport Group",
+      "expense_type": "Cap Grt Pri Sec-Cos.",
+      "amount_pence": 2975000
+    },
+    {
+      "event_id": "dft-row-2412",
+      "source_ordinal": 2412,
+      "effective_on": "2025-12-12",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Prog&ProjMgmt Consul",
+      "amount_pence": 2948400
+    },
+    {
+      "event_id": "dft-row-2425",
+      "source_ordinal": 2425,
+      "effective_on": "2025-12-02",
+      "account": "DG Rail Reform and Strategy Group",
+      "expense_type": "Transport  Consult",
+      "amount_pence": 2923200
+    },
+    {
+      "event_id": "dft-row-2427",
+      "source_ordinal": 2427,
+      "effective_on": "2025-12-11",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 2919300
+    },
+    {
+      "event_id": "dft-row-2435",
+      "source_ordinal": 2435,
+      "effective_on": "2025-12-03",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Research",
+      "amount_pence": 2891088
+    },
+    {
+      "event_id": "dft-row-2443",
+      "source_ordinal": 2443,
+      "effective_on": "2025-12-29",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 2865342
+    },
+    {
+      "event_id": "dft-row-2450",
+      "source_ordinal": 2450,
+      "effective_on": "2025-12-03",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Travel Expenses UK",
+      "amount_pence": 2836686
+    },
+    {
+      "event_id": "dft-row-2468",
+      "source_ordinal": 2468,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 2798609
+    },
+    {
+      "event_id": "dft-row-2470",
+      "source_ordinal": 2470,
+      "effective_on": "2025-12-10",
+      "account": "DG Rail Reform and Strategy Group",
+      "expense_type": "Research",
+      "amount_pence": 2798300
+    },
+    {
+      "event_id": "dft-row-2502",
+      "source_ordinal": 2502,
+      "effective_on": "2025-12-11",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "IT Ser Running Costs",
+      "amount_pence": 2744640
+    },
+    {
+      "event_id": "dft-row-2510",
+      "source_ordinal": 2510,
+      "effective_on": "2025-12-15",
+      "account": "DG Road Transport Group",
+      "expense_type": "Legal Consultancy",
+      "amount_pence": 2729605
+    },
+    {
+      "event_id": "dft-row-2522",
+      "source_ordinal": 2522,
+      "effective_on": "2025-12-19",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Agency Staff Costs",
+      "amount_pence": 2713144
+    },
+    {
+      "event_id": "dft-row-2530",
+      "source_ordinal": 2530,
+      "effective_on": "2025-12-03",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Minor Developments",
+      "amount_pence": 2700000
+    },
+    {
+      "event_id": "dft-row-2538",
+      "source_ordinal": 2538,
+      "effective_on": "2025-12-16",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Support Services",
+      "amount_pence": 2684536
+    },
+    {
+      "event_id": "dft-row-2551",
+      "source_ordinal": 2551,
+      "effective_on": "2025-12-29",
+      "account": "DG Road Transport Group",
+      "expense_type": "CurrGrt LAs out AEF/",
+      "amount_pence": 2666700
+    },
+    {
+      "event_id": "dft-row-2558",
+      "source_ordinal": 2558,
+      "effective_on": "2025-12-12",
+      "account": "DG Aviation, Maritime & Security Group",
+      "expense_type": "Support Services",
+      "amount_pence": 2647773
+    },
+    {
+      "event_id": "dft-row-2563",
+      "source_ordinal": 2563,
+      "effective_on": "2025-12-04",
+      "account": "DG Rail Services Group",
+      "expense_type": "TOCSeasnTickts(Pub)",
+      "amount_pence": 2637016
+    },
+    {
+      "event_id": "dft-row-2568",
+      "source_ordinal": 2568,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 2625026
+    },
+    {
+      "event_id": "dft-row-2569",
+      "source_ordinal": 2569,
+      "effective_on": "2025-12-18",
+      "account": "DG Decarbonisation, Technology & Strategy",
+      "expense_type": "Training",
+      "amount_pence": 2619350
+    },
+    {
+      "event_id": "dft-row-2571",
+      "source_ordinal": 2571,
+      "effective_on": "2025-12-02",
+      "account": "DG Corporate Delivery Group",
+      "expense_type": "Agency Staff Costs",
+      "amount_pence": 2617862
+    },
+    {
+      "event_id": "dft-row-2574",
+      "source_ordinal": 2574,
+      "effective_on": "2025-12-22",
+      "account": "DG Rail Services Group",
+      "expense_type": "Financial Consultanc",
+      "amount_pence": 2609000
+    },
+    {
+      "event_id": "dft-row-2582",
+      "source_ordinal": 2582,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 2591375
+    },
+    {
+      "event_id": "dft-row-2615",
+      "source_ordinal": 2615,
+      "effective_on": "2025-12-10",
+      "account": "DG Rail Services Group",
+      "expense_type": "Financial Consultanc",
+      "amount_pence": 2516500
+    },
+    {
+      "event_id": "dft-row-2623",
+      "source_ordinal": 2623,
+      "effective_on": "2025-12-18",
+      "account": "DG Rail Services Group",
+      "expense_type": "Research",
+      "amount_pence": 2504625
+    },
+    {
+      "event_id": "dft-row-2626",
+      "source_ordinal": 2626,
+      "effective_on": "2025-12-10",
+      "account": "DG Public Transport and Local Group",
+      "expense_type": "Subsidies Private Se",
+      "amount_pence": 2501982
+    }
+  ]
+}

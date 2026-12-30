@@ -1,0 +1,12 @@
+-- OPTIONAL: review after migration, do not run automatically.
+-- This system audit is a real independent reconstruction for active study data,
+-- not a generic health poll or intentional free-tier keepalive. Run only where
+-- the project's scheduler extension is authorized and free.
+-- Supabase PostgreSQL pg_cron must be installed by an authorized owner first.
+-- The job is owned by the trusted migration/operator role; no browser writes,
+-- arbitrary SQL, network calls or model inference are involved.
+-- SELECT cron.schedule('portfolio-v3-chronos-full-audit', '0 3 * * *',
+--   'SELECT portfolio_v3_chronos.audit_head();');
+-- Verify cron.job details and cron.job_run_details after its real first run.
+-- For test/staging, manual equivalent (works without cron installation):
+-- SELECT portfolio_v3_chronos.audit_head();

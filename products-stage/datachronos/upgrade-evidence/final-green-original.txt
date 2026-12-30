@@ -1,0 +1,22 @@
+test_compound_batch (__main__.DataChronosTests.test_compound_batch) ... ok
+test_delete_last_event_in_empty_cell (__main__.DataChronosTests.test_delete_last_event_in_empty_cell) ... ok
+test_delete_unknown (__main__.DataChronosTests.test_delete_unknown) ... ok
+test_duplicate_cdc_rejected (__main__.DataChronosTests.test_duplicate_cdc_rejected) ... ok
+test_incompatible_schema_rejected (__main__.DataChronosTests.test_incompatible_schema_rejected) ... ok
+test_insert_existing (__main__.DataChronosTests.test_insert_existing) ... ok
+test_last_day_boundary (__main__.DataChronosTests.test_last_day_boundary) ... ok
+test_late_event_first_day_exact_30 (__main__.DataChronosTests.test_late_event_first_day_exact_30) ... ok
+test_move_old_and_new_account (__main__.DataChronosTests.test_move_old_and_new_account) ... ok
+test_move_same_key_late_value (__main__.DataChronosTests.test_move_same_key_late_value) ... ok
+test_no_op (__main__.DataChronosTests.test_no_op) ... ok
+test_projection_preserving_schema_drift (__main__.DataChronosTests.test_projection_preserving_schema_drift) ... ok
+test_rollback_on_oracle_mismatch (__main__.DataChronosTests.test_rollback_on_oracle_mismatch) ... ok
+test_seeded_heldout_fuzz (__main__.DataChronosTests.test_seeded_heldout_fuzz) ... ok
+test_stale_parent (__main__.DataChronosTests.test_stale_parent) ... ok
+test_successive_snapshots_stable (__main__.DataChronosTests.test_successive_snapshots_stable) ... ok
+test_unknown_fields_and_wrong_types (__main__.DataChronosTests.test_unknown_fields_and_wrong_types) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 10.305s
+
+OK

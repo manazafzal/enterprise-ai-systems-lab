@@ -1,0 +1,332 @@
+{
+  "scope": "Python/SQLite file-backed WAL synchronous=FULL local 100k synthetic events, one late insert, 3 fresh repeats per mode, excludes initialization; candidate/oracle measure uses existing tracemalloc. No hosted throughput or historical performance claim. Deferred and touched-account verification are not equivalent to immediate whole-ledger detection; affected mode obtains legacy global SHA only after timed commit during independent audit.",
+  "events": 100000,
+  "seed": 812,
+  "operation": {
+    "op": "insert",
+    "id": 101000,
+    "account": 3,
+    "day": 0,
+    "amount_cents": 12345
+  },
+  "medians_ms": {
+    "original": {
+      "end_to_end_ms": 1282.019,
+      "candidate_ms": 7.067,
+      "full_oracle_candidate_measure_ms": 189.437
+    },
+    "patched_full": {
+      "end_to_end_ms": 750.108,
+      "candidate_ms": 2.391,
+      "full_oracle_candidate_measure_ms": 163.173,
+      "stages": {
+        "lock_retries": 0,
+        "lock_wait_ms": 0.015,
+        "preflight_ms": 2.139,
+        "revision_write_ms": 0.114,
+        "candidate_ms": 2.391,
+        "account_digest_ms": 5.081,
+        "account_root_ms": 1.018,
+        "global_hashes_ms": 516.662,
+        "independent_oracle_ms": 219.883,
+        "receipt_commit_ms": 0.325,
+        "total_apply_ms": 748.011
+      }
+    },
+    "patched_deferred": {
+      "end_to_end_ms": 404.723,
+      "candidate_ms": 1.949,
+      "separate_audit_ms": 1052.532,
+      "stages": {
+        "lock_retries": 0,
+        "lock_wait_ms": 0.014,
+        "preflight_ms": 2.357,
+        "revision_write_ms": 0.106,
+        "candidate_ms": 1.949,
+        "account_digest_ms": 4.683,
+        "account_root_ms": 1.156,
+        "global_hashes_ms": 393.342,
+        "independent_oracle_ms": 0.001,
+        "receipt_commit_ms": 0.239,
+        "total_apply_ms": 403.427
+      }
+    },
+    "patched_affected": {
+      "end_to_end_ms": 12.526,
+      "candidate_ms": 2.122,
+      "separate_audit_ms": 1042.536,
+      "stages": {
+        "lock_retries": 0,
+        "lock_wait_ms": 0.012,
+        "preflight_ms": 2.017,
+        "revision_write_ms": 0.096,
+        "candidate_ms": 2.122,
+        "account_digest_ms": 4.713,
+        "account_root_ms": 1.512,
+        "global_hashes_ms": 0.0,
+        "independent_oracle_ms": 1.298,
+        "receipt_commit_ms": 0.225,
+        "total_apply_ms": 12.482
+      }
+    }
+  },
+  "runs": {
+    "original": [
+      {
+        "end_to_end_ms": 1704.966,
+        "candidate_ms": 7.082,
+        "full_oracle_candidate_measure_ms": 189.437,
+        "source_sha256": "b2c1be4ed903d099dfb8fc351425eb036c7e762a12052e17a5cde1ea2e49be19",
+        "feature_sha256": "4bce59c703d8d4d4b26849f4a21f384a5b5d51e6537fd3e52db03257dcfc79b6",
+        "oracle_sha256": "4bce59c703d8d4d4b26849f4a21f384a5b5d51e6537fd3e52db03257dcfc79b6",
+        "verified_at_commit": true,
+        "profile": null
+      },
+      {
+        "end_to_end_ms": 1242.128,
+        "candidate_ms": 7.067,
+        "full_oracle_candidate_measure_ms": 374.513,
+        "source_sha256": "b2c1be4ed903d099dfb8fc351425eb036c7e762a12052e17a5cde1ea2e49be19",
+        "feature_sha256": "4bce59c703d8d4d4b26849f4a21f384a5b5d51e6537fd3e52db03257dcfc79b6",
+        "oracle_sha256": "4bce59c703d8d4d4b26849f4a21f384a5b5d51e6537fd3e52db03257dcfc79b6",
+        "verified_at_commit": true,
+        "profile": null
+      },
+      {
+        "end_to_end_ms": 1282.019,
+        "candidate_ms": 1.987,
+        "full_oracle_candidate_measure_ms": 169.962,
+        "source_sha256": "b2c1be4ed903d099dfb8fc351425eb036c7e762a12052e17a5cde1ea2e49be19",
+        "feature_sha256": "4bce59c703d8d4d4b26849f4a21f384a5b5d51e6537fd3e52db03257dcfc79b6",
+        "oracle_sha256": "4bce59c703d8d4d4b26849f4a21f384a5b5d51e6537fd3e52db03257dcfc79b6",
+        "verified_at_commit": true,
+        "profile": null
+      }
+    ],
+    "patched_full": [
+      {
+        "end_to_end_ms": 1185.394,
+        "candidate_ms": 5.851,
+        "full_oracle_candidate_measure_ms": 234.827,
+        "source_sha256": "b2c1be4ed903d099dfb8fc351425eb036c7e762a12052e17a5cde1ea2e49be19",
+        "feature_sha256": "4bce59c703d8d4d4b26849f4a21f384a5b5d51e6537fd3e52db03257dcfc79b6",
+        "oracle_sha256": "4bce59c703d8d4d4b26849f4a21f384a5b5d51e6537fd3e52db03257dcfc79b6",
+        "verified_at_commit": true,
+        "profile": {
+          "lock_retries": 0,
+          "lock_wait_ms": 0.015,
+          "preflight_ms": 2.139,
+          "revision_write_ms": 0.099,
+          "candidate_ms": 5.851,
+          "account_digest_ms": 8.153,
+          "account_root_ms": 1.016,
+          "global_hashes_ms": 893.072,
+          "independent_oracle_ms": 273.406,
+          "receipt_commit_ms": 0.341,
+          "total_apply_ms": 1184.155
+        }
+      },
+      {
+        "end_to_end_ms": 750.108,
+        "candidate_ms": 2.391,
+        "full_oracle_candidate_measure_ms": 163.173,
+        "source_sha256": "b2c1be4ed903d099dfb8fc351425eb036c7e762a12052e17a5cde1ea2e49be19",
+        "feature_sha256": "4bce59c703d8d4d4b26849f4a21f384a5b5d51e6537fd3e52db03257dcfc79b6",
+        "oracle_sha256": "4bce59c703d8d4d4b26849f4a21f384a5b5d51e6537fd3e52db03257dcfc79b6",
+        "verified_at_commit": true,
+        "profile": {
+          "lock_retries": 0,
+          "lock_wait_ms": 0.02,
+          "preflight_ms": 2.108,
+          "revision_write_ms": 0.114,
+          "candidate_ms": 2.391,
+          "account_digest_ms": 5.081,
+          "account_root_ms": 1.352,
+          "global_hashes_ms": 516.662,
+          "independent_oracle_ms": 219.883,
+          "receipt_commit_ms": 0.325,
+          "total_apply_ms": 748.011
+        }
+      },
+      {
+        "end_to_end_ms": 506.982,
+        "candidate_ms": 1.713,
+        "full_oracle_candidate_measure_ms": 103.777,
+        "source_sha256": "b2c1be4ed903d099dfb8fc351425eb036c7e762a12052e17a5cde1ea2e49be19",
+        "feature_sha256": "4bce59c703d8d4d4b26849f4a21f384a5b5d51e6537fd3e52db03257dcfc79b6",
+        "oracle_sha256": "4bce59c703d8d4d4b26849f4a21f384a5b5d51e6537fd3e52db03257dcfc79b6",
+        "verified_at_commit": true,
+        "profile": {
+          "lock_retries": 0,
+          "lock_wait_ms": 0.008,
+          "preflight_ms": 2.167,
+          "revision_write_ms": 0.166,
+          "candidate_ms": 1.713,
+          "account_digest_ms": 4.367,
+          "account_root_ms": 1.018,
+          "global_hashes_ms": 358.216,
+          "independent_oracle_ms": 137.886,
+          "receipt_commit_ms": 0.212,
+          "total_apply_ms": 505.805
+        }
+      }
+    ],
+    "patched_deferred": [
+      {
+        "end_to_end_ms": 474.326,
+        "candidate_ms": 3.507,
+        "full_oracle_candidate_measure_ms": null,
+        "source_sha256": "b2c1be4ed903d099dfb8fc351425eb036c7e762a12052e17a5cde1ea2e49be19",
+        "feature_sha256": "4bce59c703d8d4d4b26849f4a21f384a5b5d51e6537fd3e52db03257dcfc79b6",
+        "oracle_sha256": null,
+        "verified_at_commit": null,
+        "profile": {
+          "lock_retries": 0,
+          "lock_wait_ms": 0.023,
+          "preflight_ms": 3.098,
+          "revision_write_ms": 0.206,
+          "candidate_ms": 3.507,
+          "account_digest_ms": 7.913,
+          "account_root_ms": 1.981,
+          "global_hashes_ms": 456.399,
+          "independent_oracle_ms": 0.001,
+          "receipt_commit_ms": 0.308,
+          "total_apply_ms": 473.5
+        },
+        "separate_audit_ms": 1105.288,
+        "audit_result": "PASS"
+      },
+      {
+        "end_to_end_ms": 404.723,
+        "candidate_ms": 1.928,
+        "full_oracle_candidate_measure_ms": null,
+        "source_sha256": "b2c1be4ed903d099dfb8fc351425eb036c7e762a12052e17a5cde1ea2e49be19",
+        "feature_sha256": "4bce59c703d8d4d4b26849f4a21f384a5b5d51e6537fd3e52db03257dcfc79b6",
+        "oracle_sha256": null,
+        "verified_at_commit": null,
+        "profile": {
+          "lock_retries": 0,
+          "lock_wait_ms": 0.014,
+          "preflight_ms": 2.034,
+          "revision_write_ms": 0.106,
+          "candidate_ms": 1.928,
+          "account_digest_ms": 4.683,
+          "account_root_ms": 1.03,
+          "global_hashes_ms": 393.342,
+          "independent_oracle_ms": 0.002,
+          "receipt_commit_ms": 0.239,
+          "total_apply_ms": 403.427
+        },
+        "separate_audit_ms": 937.574,
+        "audit_result": "PASS"
+      },
+      {
+        "end_to_end_ms": 390.79,
+        "candidate_ms": 1.949,
+        "full_oracle_candidate_measure_ms": null,
+        "source_sha256": "b2c1be4ed903d099dfb8fc351425eb036c7e762a12052e17a5cde1ea2e49be19",
+        "feature_sha256": "4bce59c703d8d4d4b26849f4a21f384a5b5d51e6537fd3e52db03257dcfc79b6",
+        "oracle_sha256": null,
+        "verified_at_commit": null,
+        "profile": {
+          "lock_retries": 0,
+          "lock_wait_ms": 0.011,
+          "preflight_ms": 2.357,
+          "revision_write_ms": 0.104,
+          "candidate_ms": 1.949,
+          "account_digest_ms": 4.537,
+          "account_root_ms": 1.156,
+          "global_hashes_ms": 379.563,
+          "independent_oracle_ms": 0.001,
+          "receipt_commit_ms": 0.235,
+          "total_apply_ms": 389.959
+        },
+        "separate_audit_ms": 1052.532,
+        "audit_result": "PASS"
+      }
+    ],
+    "patched_affected": [
+      {
+        "end_to_end_ms": 12.757,
+        "candidate_ms": 1.771,
+        "full_oracle_candidate_measure_ms": null,
+        "source_sha256": "b2c1be4ed903d099dfb8fc351425eb036c7e762a12052e17a5cde1ea2e49be19",
+        "feature_sha256": "4bce59c703d8d4d4b26849f4a21f384a5b5d51e6537fd3e52db03257dcfc79b6",
+        "oracle_sha256": null,
+        "verified_at_commit": null,
+        "profile": {
+          "lock_retries": 0,
+          "lock_wait_ms": 0.011,
+          "preflight_ms": 1.871,
+          "revision_write_ms": 0.096,
+          "candidate_ms": 1.771,
+          "account_digest_ms": 5.375,
+          "account_root_ms": 1.512,
+          "global_hashes_ms": 0.0,
+          "independent_oracle_ms": 1.804,
+          "receipt_commit_ms": 0.216,
+          "total_apply_ms": 12.699
+        },
+        "separate_audit_ms": 1107.319,
+        "audit_result": "PASS",
+        "global_sha_omitted_at_commit": true,
+        "ordered_source_root": "226dd9e7a0fcf3092ee339a163a975d982ad02486cd6bdb1bc349f557a2fb5a2",
+        "ordered_feature_root": "2591ee6b70472cc332a2429f9ed79de4252ec05e3135b630213e3b8823997353"
+      },
+      {
+        "end_to_end_ms": 12.526,
+        "candidate_ms": 2.231,
+        "full_oracle_candidate_measure_ms": null,
+        "source_sha256": "b2c1be4ed903d099dfb8fc351425eb036c7e762a12052e17a5cde1ea2e49be19",
+        "feature_sha256": "4bce59c703d8d4d4b26849f4a21f384a5b5d51e6537fd3e52db03257dcfc79b6",
+        "oracle_sha256": null,
+        "verified_at_commit": null,
+        "profile": {
+          "lock_retries": 0,
+          "lock_wait_ms": 0.014,
+          "preflight_ms": 2.017,
+          "revision_write_ms": 0.096,
+          "candidate_ms": 2.231,
+          "account_digest_ms": 4.713,
+          "account_root_ms": 1.787,
+          "global_hashes_ms": 0.0,
+          "independent_oracle_ms": 1.298,
+          "receipt_commit_ms": 0.284,
+          "total_apply_ms": 12.482
+        },
+        "separate_audit_ms": 1042.536,
+        "audit_result": "PASS",
+        "global_sha_omitted_at_commit": true,
+        "ordered_source_root": "226dd9e7a0fcf3092ee339a163a975d982ad02486cd6bdb1bc349f557a2fb5a2",
+        "ordered_feature_root": "2591ee6b70472cc332a2429f9ed79de4252ec05e3135b630213e3b8823997353"
+      },
+      {
+        "end_to_end_ms": 11.151,
+        "candidate_ms": 2.122,
+        "full_oracle_candidate_measure_ms": null,
+        "source_sha256": "b2c1be4ed903d099dfb8fc351425eb036c7e762a12052e17a5cde1ea2e49be19",
+        "feature_sha256": "4bce59c703d8d4d4b26849f4a21f384a5b5d51e6537fd3e52db03257dcfc79b6",
+        "oracle_sha256": null,
+        "verified_at_commit": null,
+        "profile": {
+          "lock_retries": 0,
+          "lock_wait_ms": 0.012,
+          "preflight_ms": 2.08,
+          "revision_write_ms": 0.094,
+          "candidate_ms": 2.122,
+          "account_digest_ms": 4.417,
+          "account_root_ms": 1.027,
+          "global_hashes_ms": 0.0,
+          "independent_oracle_ms": 1.093,
+          "receipt_commit_ms": 0.225,
+          "total_apply_ms": 11.109
+        },
+        "separate_audit_ms": 972.428,
+        "audit_result": "PASS",
+        "global_sha_omitted_at_commit": true,
+        "ordered_source_root": "226dd9e7a0fcf3092ee339a163a975d982ad02486cd6bdb1bc349f557a2fb5a2",
+        "ordered_feature_root": "2591ee6b70472cc332a2429f9ed79de4252ec05e3135b630213e3b8823997353"
+      }
+    ]
+  }
+}

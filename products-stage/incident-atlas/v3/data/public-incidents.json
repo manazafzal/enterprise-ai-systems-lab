@@ -1,0 +1,39 @@
+{
+  "dataset_version": "2026-12-30-v1",
+  "scope": "Curated factual timeline, not provider telemetry. Each row paraphrases a public status update. Provider causal attribution is not independently verified. No source prose or raw traces republished.",
+  "source_rights": "Google Cloud Service Health notices, Google copyright; extracted factual metadata and original analytical labels only, no assumed redistribution licence for provider prose, no verbatim notice text.",
+  "incidents": [
+    {
+      "id": "gcp-2025-06-12",
+      "title": "Global multi-product service disruption",
+      "publisher": "Google Cloud Service Health",
+      "source_url": "https://status.cloud.google.com/incidents/ow5i3PPK96RduMcb1SsW",
+      "observations": [
+        {"id":"j-01","published_at":"2025-06-12T18:46:00Z","kind":"SYMPTOM","phase":"INITIAL","signal_group":"broad_api_impact","scope":"global","asserted_class":null,"summary":"Provider announced impairment across multiple cloud products."},
+        {"id":"j-02","published_at":"2025-06-12T18:59:00Z","kind":"SYMPTOM","phase":"INITIAL","signal_group":"broad_api_impact","scope":"global","asserted_class":null,"summary":"API-request symptoms reported while investigation continued."},
+        {"id":"j-03","published_at":"2025-06-12T19:41:00Z","kind":"DEPENDENCY","phase":"MITIGATION","signal_group":"shared_recovery","scope":"global","asserted_class":null,"summary":"Provider identified a shared underlying dependency and differential regional recovery; precise cause not disclosed in this update."},
+        {"id":"j-04","published_at":"2025-06-12T20:16:00Z","kind":"RECOVERY","phase":"MITIGATION","signal_group":"shared_recovery","scope":"global","asserted_class":null,"summary":"Mitigation applied; primary infrastructure recovery still incomplete in one region."},
+        {"id":"j-05","published_at":"2025-06-12T23:13:00Z","kind":"RECOVERY","phase":"RESIDUAL","signal_group":"residual_impact","scope":"global","asserted_class":null,"summary":"Provider still reported residual data-processing, inference and health-dashboard effects."},
+        {"id":"j-06","published_at":"2025-06-13T01:27:00Z","kind":"RECOVERY","phase":"RECOVERED","signal_group":"residual_impact","scope":"global","asserted_class":null,"summary":"Provider announced service recovery after residual inference effects cleared."},
+        {"id":"j-07","published_at":"2025-06-13T06:34:00Z","kind":"ATTRIBUTION","phase":"PRELIMINARY","signal_group":"provider_cause","scope":"global","asserted_class":"SHARED_CONTROL_PLANE","summary":"Preliminary report attributed the disruption to the shared API-control platform."},
+        {"id":"j-08","published_at":"2025-06-13T23:45:00Z","kind":"ATTRIBUTION","phase":"FINAL","signal_group":"provider_cause","scope":"global","asserted_class":"SHARED_CONTROL_PLANE","summary":"Detailed report confirmed the provider's shared-control-plane attribution and explained residual recovery."}
+      ]
+    },
+    {
+      "id": "gcp-2026-08-20",
+      "title": "Oregon regional multi-product disruption",
+      "publisher": "Google Cloud Service Health",
+      "source_url": "https://status.cloud.google.com/incidents/utF3FMFdQfwBzJcGG6vf",
+      "observations": [
+        {"id":"a-01","published_at":"2026-08-20T16:44:00Z","kind":"SYMPTOM","phase":"INITIAL","signal_group":"regional_product_impact","scope":"regional","asserted_class":null,"summary":"Initial notice described degradation and latency in multiple Oregon-region products."},
+        {"id":"a-02","published_at":"2026-08-20T17:13:00Z","kind":"RECOVERY","phase":"MITIGATION","signal_group":"shared_recovery","scope":"regional","asserted_class":null,"summary":"Mitigation underway with infrastructure recovery trends reported."},
+        {"id":"a-03","published_at":"2026-08-20T17:32:00Z","kind":"RECOVERY","phase":"MITIGATION","signal_group":"shared_recovery","scope":"regional","asserted_class":null,"summary":"Recovery efforts continued across affected services."},
+        {"id":"a-04","published_at":"2026-08-20T18:03:00Z","kind":"RECOVERY","phase":"RESIDUAL","signal_group":"residual_impact","scope":"regional","asserted_class":null,"summary":"Broad mitigation reported while some individual products remained affected."},
+        {"id":"a-05","published_at":"2026-08-20T19:21:00Z","kind":"RECOVERY","phase":"RESIDUAL","signal_group":"residual_impact","scope":"regional","asserted_class":null,"summary":"Provider continued recovering remaining products."},
+        {"id":"a-06","published_at":"2026-08-20T19:37:00Z","kind":"ATTRIBUTION","phase":"PRELIMINARY","signal_group":"provider_cause","scope":"regional","asserted_class":"REGIONAL_NETWORK_CAPACITY","summary":"Status update attributed degradation to unexpected regional network capacity loss during planned maintenance."},
+        {"id":"a-07","published_at":"2026-08-25T06:20:00Z","kind":"ATTRIBUTION","phase":"PRELIMINARY","signal_group":"provider_cause","scope":"regional","asserted_class":"REGIONAL_NETWORK_CAPACITY","summary":"Preliminary report reaffirmed regional network capacity as the underlying explanation."},
+        {"id":"a-08","published_at":"2026-08-27T21:45:00Z","kind":"ATTRIBUTION","phase":"FINAL","signal_group":"provider_cause","scope":"regional","asserted_class":"REGIONAL_NETWORK_CAPACITY","summary":"Detailed report reaffirmed the network-capacity attribution and differentiated recovery phases."}
+      ]
+    }
+  ]
+}
