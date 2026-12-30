@@ -1,0 +1,1 @@
+PASS: git diff --stat -- checkpoint* returned no changed tracked files.

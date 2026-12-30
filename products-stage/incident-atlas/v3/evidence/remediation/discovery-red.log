@@ -1,0 +1,36 @@
+test_budget_counts_baseline_and_repeats (test_diagnosis.ActualProcesses.test_budget_counts_baseline_and_repeats) ... ok
+test_exhaustive_independent_small_oracle (test_diagnosis.ActualProcesses.test_exhaustive_independent_small_oracle) ... ok
+test_healthy_and_broken_parent_marker (test_diagnosis.ActualProcesses.test_healthy_and_broken_parent_marker) ... ok
+test_missing_and_flaky_review (test_diagnosis.ActualProcesses.test_missing_and_flaky_review) ... ok
+test_stateful_order_and_nonmonotonic_counterexamples (test_diagnosis.ActualProcesses.test_stateful_order_and_nonmonotonic_counterexamples) ... ok
+test_twenty_process_masked_chain_and_repeat_confidence (test_diagnosis.ActualProcesses.test_twenty_process_masked_chain_and_repeat_confidence) ... ok
+test_validation (test_diagnosis.ActualProcesses.test_validation) ... ok
+test_asof_prevents_future_attribution (test_diagnosis.PublicNoticeReplay.test_asof_prevents_future_attribution) ... ok
+test_bad_timestamps_and_duplicate_rows (test_diagnosis.PublicNoticeReplay.test_bad_timestamps_and_duplicate_rows) ... ok
+test_correlated_and_synthetic_contradiction (test_diagnosis.PublicNoticeReplay.test_correlated_and_synthetic_contradiction) ... ok
+test_alternatives_and_canonical_order (test_minimality.Minimality.test_alternatives_and_canonical_order) ... ok
+test_ordered_incomplete_ledger (test_minimality.Minimality.test_ordered_incomplete_ledger) ... ok
+test_postgres (unittest.loader._FailedTest.test_postgres) ... ERROR
+
+======================================================================
+ERROR: test_postgres (unittest.loader._FailedTest.test_postgres)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_postgres
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/6cf84cef6774/manaz-remediation/atlas-work/products-stage/incident-atlas/v3/tests/test_postgres.py", line 3, in <module>
+    DSN=os.environ['ATLAS_TEST_DSN']
+        ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "<frozen os>", line 715, in __getitem__
+KeyError: 'ATLAS_TEST_DSN'
+
+
+----------------------------------------------------------------------
+Ran 13 tests in 11.634s
+
+FAILED (errors=1)
+1

@@ -12,13 +12,16 @@ def investigate_ordered(run,repeats=3,max_executions=180):
         for k in range(repeats):
             packet=run(tuple(seq),k);count+=1;summary=inspect(packet);trials.append(summary)
             if reset is None:reset=summary['reset_sha256']
-            if reset!=summary['reset_sha256'] or not summary['complete']:raise RuntimeError('visibility or baseline reset failure')
+
             if not seq and 'baseline' not in examples:examples['baseline']=packet
             if seq==('s02','s04','s14') and 'verification' not in examples:examples['verification']=packet
-        successes=sum(t['failed_routes']==0 for t in trials)
-        state='SUCCESS' if successes==repeats else 'FAILURE' if successes==0 else 'UNCERTAIN'
+        valid=all(t['reset_sha256']==reset and t['complete'] for t in trials)
+        successes=sum(t['complete'] and t['reset_sha256']==reset and t['failed_routes']==0 for t in trials)
+        state='REVIEW' if not valid else 'SUCCESS' if successes==repeats else 'FAILURE' if successes==0 else 'UNCERTAIN'
         groups.append({'repairs':list(seq),'successes':successes,'repeats':repeats,'success_rate':successes/repeats,
            'wilson95_descriptive':wilson(successes,repeats),'state':state,'trials':trials})
+        if not valid:
+            raise RuntimeError('visibility or baseline reset failure')
         if state=='UNCERTAIN':raise RuntimeError('mixed ordered outcomes')
         return state
     base={'scope':'Ordered local stateful fixture transitions only; no production actions. Finite distinct sequence registry.',

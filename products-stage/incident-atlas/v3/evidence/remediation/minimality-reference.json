@@ -1,0 +1,5778 @@
+{
+  "alternative": {
+    "status": "EXHAUSTIVE_FIXTURE_PROOF",
+    "ordered": false,
+    "registry": [
+      "s02",
+      "s04",
+      "s14"
+    ],
+    "domain_size": 8,
+    "tested": 8,
+    "executions": 24,
+    "budget": 24,
+    "remaining_candidates": 0,
+    "minimum_count": 1,
+    "minimum_witnesses": [
+      [
+        "s02"
+      ]
+    ],
+    "one_minimal_witnesses": [
+      [
+        "s02"
+      ],
+      [
+        "s04",
+        "s14"
+      ]
+    ],
+    "trials": [
+      {
+        "candidate": [],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "d29a42bb01aa43acb1869b171c5a76d62f4e0502339fc78f634e05e06729359a",
+            "elapsed_ms": 46.728
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "eeec93a71bc76d25e9e2953f54d7ed509f86a592b926751811385267136edfdf",
+            "elapsed_ms": 50.265
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "39034ab15fbb2ee5eda4728911c7b2ca538f8b7e23cf49bf13471ed2e711a8a5",
+            "elapsed_ms": 36.133
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s02"
+        ],
+        "state": "SUCCESS",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "ad13b411d74b3674209c353ee2c1a339f89b62a0ff982325316b5cd6cb727e9f",
+            "elapsed_ms": 31.142
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "c54e9fb2d3297bd918b7e6e64227090e25d4b558c75940f337795c1a7bda02ca",
+            "elapsed_ms": 25.472
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "1181da58b40c0352fbcacbc437768f0eb42a6741e9cd5164be773f30a2fdc7d7",
+            "elapsed_ms": 30.294
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s04"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "1189a952a46a65dc053e69c4dc477cf7cad29a5e75e0ca3ba6aa7e411b8f4c3c",
+            "elapsed_ms": 23.619
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "1e43ddcdb63161080831e7e666087c798d5ccdb2e3dbd604b3ade718d02c3653",
+            "elapsed_ms": 22.162
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "c15d87a387ee98a4db17e2bcdf552192ce4ba88669ac560b445d07093c4934c3",
+            "elapsed_ms": 28.263
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s14"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "715d553affb0471c6fdc0fcc1574cb2f5fb70bcb931a47c643cedeb3a680c8e6",
+            "elapsed_ms": 25.029
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "95108f132b2bf111959ab0ad14cae7e694614f51fa506c49b07fc154307afddc",
+            "elapsed_ms": 32.818
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "7c0494493928fd2411e36ed3fe78a494e944fbd1b857a0aa56fe6207893598bb",
+            "elapsed_ms": 27.979
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s02",
+          "s04"
+        ],
+        "state": "SUCCESS",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "023480b639e7a9c776fc60ebbf27c904c7bf1dbe9c398268ef0bf3fb42861ad4",
+            "elapsed_ms": 25.668
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "373b463e623341c64ec33b505a8a8ae08e5f3e72dab50c44013167066bfe33bd",
+            "elapsed_ms": 23.34
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "8bce5c8952cea1fb664056ac4d51544885bcf5de35147d3fcdefec0f504ab11c",
+            "elapsed_ms": 37.763
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s02",
+          "s14"
+        ],
+        "state": "SUCCESS",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "583f9b9fb902e80117c08f8172278163536490fe7cc9e0c3bf4b2648f542f7bb",
+            "elapsed_ms": 33.89
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "91365fe3d56fe7d3da267d126705d67aa5661e1bcc9e5724ec035ddffb811782",
+            "elapsed_ms": 22.844
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "98389888736be5f8237f2e1b78478475c586a355a75830a4204e0f9ae360e1c4",
+            "elapsed_ms": 23.465
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s04",
+          "s14"
+        ],
+        "state": "SUCCESS",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "444453ba744afc9366d5fb10ccce3895646888b0b715cfb92199407b8d844b94",
+            "elapsed_ms": 28.527
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "44f1450f13fe0b7d763f00bdc3c13d02ccab261bb850e70b0ca9d311223552d8",
+            "elapsed_ms": 36.013
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "a8848901ae3fbb12cfe8b842454173eed50e95ba23298971bc6036232d7ddec3",
+            "elapsed_ms": 94.299
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s02",
+          "s04",
+          "s14"
+        ],
+        "state": "SUCCESS",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "5b4320ebf09eefa868a1370b97eb31cf4d9677bb6ee7f459f6f857a3cb8d7830",
+            "elapsed_ms": 41.588
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "3431da9df73987c5d8f99b754e71f00cbd275360201f150a179a95dbd3edd0a5",
+            "elapsed_ms": 42.66
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "2cdf4883a7ba2bb26de048d1f0da40c1898d303b1986fcae4be34c91465d4d4a",
+            "elapsed_ms": 92.894
+          }
+        ]
+      }
+    ],
+    "scope": "Owned resettable fixture only; ordered domain excludes repeated actions."
+  },
+  "two_input_orders": [
+    {
+      "input_order": [
+        "s02",
+        "s04",
+        "s14"
+      ],
+      "canonical_order": [
+        "s02",
+        "s04",
+        "s14"
+      ],
+      "result": [
+        "s02"
+      ],
+      "executions": 24,
+      "trial_groups": [
+        {
+          "repairs": [],
+          "successes": 0,
+          "repeats": 3,
+          "success_rate": 0.0,
+          "wilson95_descriptive": [
+            0,
+            0.561497
+          ],
+          "trials": [
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 1,
+              "leaf_baseline": [
+                "s02"
+              ],
+              "span_count": 18,
+              "elapsed_ms": 56.428,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "7b4ec7d2def170165d4044b8ed390fc08df4a41d2fba79deadbad7ca43f9968d"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 1,
+              "leaf_baseline": [
+                "s02"
+              ],
+              "span_count": 18,
+              "elapsed_ms": 29.681,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "e9121ab1a495e757baaa1885f95b0dbfa97128c870318cb33ea30c1a2ec81db3"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 1,
+              "leaf_baseline": [
+                "s02"
+              ],
+              "span_count": 18,
+              "elapsed_ms": 33.637,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "8119edabc80db1ac851cc3bd96a1204dc4a3bec3a8f8716b7a1d5a50e8a872ae"
+            }
+          ],
+          "state": "FAILURE"
+        },
+        {
+          "repairs": [
+            "s02"
+          ],
+          "successes": 3,
+          "repeats": 3,
+          "success_rate": 1.0,
+          "wilson95_descriptive": [
+            0.438503,
+            1
+          ],
+          "trials": [
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 0,
+              "leaf_baseline": [],
+              "span_count": 20,
+              "elapsed_ms": 26.995,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "2ab81b70a410bf13b0bff5e06bbc6f2825797b445976ec4957d941d198f468ed"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 0,
+              "leaf_baseline": [],
+              "span_count": 20,
+              "elapsed_ms": 27.674,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "825a7c943d661c7e9e2ea5042144c2495fa15313c7c945b6f41d2b1acf9f769d"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 0,
+              "leaf_baseline": [],
+              "span_count": 20,
+              "elapsed_ms": 40.491,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "30021ef41dd409df9ec512a3f8d8c5bb6d28af2946c4289f85950cca73b069f9"
+            }
+          ],
+          "state": "SUCCESS"
+        },
+        {
+          "repairs": [
+            "s02",
+            "s04",
+            "s14"
+          ],
+          "successes": 3,
+          "repeats": 3,
+          "success_rate": 1.0,
+          "wilson95_descriptive": [
+            0.438503,
+            1
+          ],
+          "trials": [
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 0,
+              "leaf_baseline": [],
+              "span_count": 20,
+              "elapsed_ms": 35.776,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "c717485f5910e08290b8b01597cbc196dbd87f71f6ee915d8f215b163f054824"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 0,
+              "leaf_baseline": [],
+              "span_count": 20,
+              "elapsed_ms": 31.922,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "1712f5ccfe8e5fd0c09edbdd4dd386797a82fb28bf2e8492b9865e8baecfa77d"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 0,
+              "leaf_baseline": [],
+              "span_count": 20,
+              "elapsed_ms": 40.653,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "7fa79b917f43b7328cfd9134e18da12610c6a25061645c3791b79ada7a62e741"
+            }
+          ],
+          "state": "SUCCESS"
+        },
+        {
+          "repairs": [
+            "s14"
+          ],
+          "successes": 0,
+          "repeats": 3,
+          "success_rate": 0.0,
+          "wilson95_descriptive": [
+            0,
+            0.561497
+          ],
+          "trials": [
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 1,
+              "leaf_baseline": [
+                "s02"
+              ],
+              "span_count": 18,
+              "elapsed_ms": 64.443,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "358c8e8d5418b83d4ff3f9a1df1b2de8f476a2b6ae1aa0e8844a55e82972e5b1"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 1,
+              "leaf_baseline": [
+                "s02"
+              ],
+              "span_count": 18,
+              "elapsed_ms": 36.435,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "72c0bc07fb45d5ec93594135e131ebd6475df1eedb8951aed3636b90598a6a7b"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 1,
+              "leaf_baseline": [
+                "s02"
+              ],
+              "span_count": 18,
+              "elapsed_ms": 27.947,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "a80abd4ae7cf294b159e77d7541a14be195a90b6fa6fdf5643ca143a49d8d903"
+            }
+          ],
+          "state": "FAILURE"
+        },
+        {
+          "repairs": [
+            "s02",
+            "s04"
+          ],
+          "successes": 3,
+          "repeats": 3,
+          "success_rate": 1.0,
+          "wilson95_descriptive": [
+            0.438503,
+            1
+          ],
+          "trials": [
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 0,
+              "leaf_baseline": [],
+              "span_count": 20,
+              "elapsed_ms": 43.659,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "bb7a2a90193ed98ebbd8648bb1224b3f365ffd3c4b43961a128bdf323e3c6bb0"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 0,
+              "leaf_baseline": [],
+              "span_count": 20,
+              "elapsed_ms": 64.23,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "49b8737aea711ea62ddbd95dc56c25081516e2c37d962d0b7f2a2b19f5beb7d3"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 0,
+              "leaf_baseline": [],
+              "span_count": 20,
+              "elapsed_ms": 38.924,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "e15bd31c74f20d3a85b203daf8908dd36c84a9dedbbd5b5f9f009bcd9a986c29"
+            }
+          ],
+          "state": "SUCCESS"
+        },
+        {
+          "repairs": [
+            "s04"
+          ],
+          "successes": 0,
+          "repeats": 3,
+          "success_rate": 0.0,
+          "wilson95_descriptive": [
+            0,
+            0.561497
+          ],
+          "trials": [
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 1,
+              "leaf_baseline": [
+                "s02"
+              ],
+              "span_count": 18,
+              "elapsed_ms": 32.313,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "72dd67135e7574056e5c67283699a50d554fcb172fd699085c56f2eb77d02d7e"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 1,
+              "leaf_baseline": [
+                "s02"
+              ],
+              "span_count": 18,
+              "elapsed_ms": 35.283,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "6cdc39875a788eadcfaa4674161e41a216f2d6bfa586ba22917903690457649d"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 1,
+              "leaf_baseline": [
+                "s02"
+              ],
+              "span_count": 18,
+              "elapsed_ms": 48.323,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "fa53f2ec4505eb8ac9936872380d5a6bf2ddfa097a730e7bbea37a8a835e9146"
+            }
+          ],
+          "state": "FAILURE"
+        },
+        {
+          "repairs": [
+            "s02"
+          ],
+          "successes": 3,
+          "repeats": 3,
+          "success_rate": 1.0,
+          "wilson95_descriptive": [
+            0.438503,
+            1
+          ],
+          "trials": [
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 0,
+              "leaf_baseline": [],
+              "span_count": 20,
+              "elapsed_ms": 80.848,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "78fdbe3241403df79890c9f3fe4094399379f77cac1cc8b8ba2b33d3f1e4fb84"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 0,
+              "leaf_baseline": [],
+              "span_count": 20,
+              "elapsed_ms": 81.611,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "89fb9f809d788efdbc922a4359743f7b6a63b3d42e802843619a9cdb9ba2f8d3"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 0,
+              "leaf_baseline": [],
+              "span_count": 20,
+              "elapsed_ms": 46.959,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "753ee4c2ef50fe3e2d435ff2dad4d54ffec48b80ab7a09f0d520d191c5397296"
+            }
+          ],
+          "state": "SUCCESS"
+        },
+        {
+          "repairs": [],
+          "successes": 0,
+          "repeats": 3,
+          "success_rate": 0.0,
+          "wilson95_descriptive": [
+            0,
+            0.561497
+          ],
+          "trials": [
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 1,
+              "leaf_baseline": [
+                "s02"
+              ],
+              "span_count": 18,
+              "elapsed_ms": 34.402,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "74703ff0a83cf1f7bf3d14dd8722d684a901e8fdc83bf84aad9b4331dcd8ce7f"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 1,
+              "leaf_baseline": [
+                "s02"
+              ],
+              "span_count": 18,
+              "elapsed_ms": 91.845,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "94f99c3126157dc9e8390d9467a5e479bca4c2214abffc040eb4d83a756b5707"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 1,
+              "leaf_baseline": [
+                "s02"
+              ],
+              "span_count": 18,
+              "elapsed_ms": 47.677,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "872bb3a57ef590e85f4f263c9f80556d763bcafa065f646d12e6619d6448f058"
+            }
+          ],
+          "state": "FAILURE"
+        }
+      ],
+      "count_regret": 0
+    },
+    {
+      "input_order": [
+        "s14",
+        "s04",
+        "s02"
+      ],
+      "canonical_order": [
+        "s02",
+        "s04",
+        "s14"
+      ],
+      "result": [
+        "s02"
+      ],
+      "executions": 24,
+      "trial_groups": [
+        {
+          "repairs": [],
+          "successes": 0,
+          "repeats": 3,
+          "success_rate": 0.0,
+          "wilson95_descriptive": [
+            0,
+            0.561497
+          ],
+          "trials": [
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 1,
+              "leaf_baseline": [
+                "s02"
+              ],
+              "span_count": 18,
+              "elapsed_ms": 40.414,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "a841329cf833b1b4d11f77da416a51df787447fd41b20be45eee8cbd299d651c"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 1,
+              "leaf_baseline": [
+                "s02"
+              ],
+              "span_count": 18,
+              "elapsed_ms": 39.142,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "0c3a9ae9d1ed724818e28af2957abb56751c757d2deb2ab3a770213aa7c7d7cf"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 1,
+              "leaf_baseline": [
+                "s02"
+              ],
+              "span_count": 18,
+              "elapsed_ms": 35.142,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "834863b3aa6820c0dbfbed6f7ec8a5172f2d08579ffab865b00cd46b9390a7b9"
+            }
+          ],
+          "state": "FAILURE"
+        },
+        {
+          "repairs": [
+            "s02"
+          ],
+          "successes": 3,
+          "repeats": 3,
+          "success_rate": 1.0,
+          "wilson95_descriptive": [
+            0.438503,
+            1
+          ],
+          "trials": [
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 0,
+              "leaf_baseline": [],
+              "span_count": 20,
+              "elapsed_ms": 42.033,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "9705cb0aebee2a14ff43a613aeb278d8399dfd99516b07bd49aab0810bbd54e8"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 0,
+              "leaf_baseline": [],
+              "span_count": 20,
+              "elapsed_ms": 101.888,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "89a43bc2fde1fd0ec5c571352c48956dbe56e2c7e150e028705dd65e29a9d2dd"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 0,
+              "leaf_baseline": [],
+              "span_count": 20,
+              "elapsed_ms": 57.713,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "416f00d6d65fa0b3563863d29f85f617fc813eeac7288888c2589c8e83853685"
+            }
+          ],
+          "state": "SUCCESS"
+        },
+        {
+          "repairs": [
+            "s02",
+            "s04",
+            "s14"
+          ],
+          "successes": 3,
+          "repeats": 3,
+          "success_rate": 1.0,
+          "wilson95_descriptive": [
+            0.438503,
+            1
+          ],
+          "trials": [
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 0,
+              "leaf_baseline": [],
+              "span_count": 20,
+              "elapsed_ms": 54.235,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "ac5951957dfc37e08e7d8c376e87488e35e5a1f514ab37d6c0b168dd3ceb0fa2"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 0,
+              "leaf_baseline": [],
+              "span_count": 20,
+              "elapsed_ms": 94.0,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "359f52e96453bd3aa125f5dbba69aa93df5bde06e98942ccb872ed00ed1748a5"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 0,
+              "leaf_baseline": [],
+              "span_count": 20,
+              "elapsed_ms": 123.666,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "1c35e6880cb6e1f6d3abfd70391d01994eb709c99467968abdd509227fd93834"
+            }
+          ],
+          "state": "SUCCESS"
+        },
+        {
+          "repairs": [
+            "s14"
+          ],
+          "successes": 0,
+          "repeats": 3,
+          "success_rate": 0.0,
+          "wilson95_descriptive": [
+            0,
+            0.561497
+          ],
+          "trials": [
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 1,
+              "leaf_baseline": [
+                "s02"
+              ],
+              "span_count": 18,
+              "elapsed_ms": 40.261,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "d9b36b95874a1436d9138063952995c4da15f674fb89281255b438e2390580f3"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 1,
+              "leaf_baseline": [
+                "s02"
+              ],
+              "span_count": 18,
+              "elapsed_ms": 38.327,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "7af8bca44f7f54ae7ef6af074668427b6980d6d4aaede35cf6f757ec4afae463"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 1,
+              "leaf_baseline": [
+                "s02"
+              ],
+              "span_count": 18,
+              "elapsed_ms": 40.528,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "23e7623e0efd1815143cdfb8138e9e57bd74ae736af1b88c2d82682316d7fe05"
+            }
+          ],
+          "state": "FAILURE"
+        },
+        {
+          "repairs": [
+            "s02",
+            "s04"
+          ],
+          "successes": 3,
+          "repeats": 3,
+          "success_rate": 1.0,
+          "wilson95_descriptive": [
+            0.438503,
+            1
+          ],
+          "trials": [
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 0,
+              "leaf_baseline": [],
+              "span_count": 20,
+              "elapsed_ms": 55.746,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "acd78679a0187d3b1e08702b8338109d8d188c956bf4788069578e1d03e1dc07"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 0,
+              "leaf_baseline": [],
+              "span_count": 20,
+              "elapsed_ms": 51.303,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "bd1971edd9b1f4741753f48fdc8fd2feeb3dec4cd8a5357fe6459b83f93a38a4"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 0,
+              "leaf_baseline": [],
+              "span_count": 20,
+              "elapsed_ms": 45.006,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "ac29180447b6d1cee8dabb917718263ae42b5f45db038a9bda23b559ce5e764f"
+            }
+          ],
+          "state": "SUCCESS"
+        },
+        {
+          "repairs": [
+            "s04"
+          ],
+          "successes": 0,
+          "repeats": 3,
+          "success_rate": 0.0,
+          "wilson95_descriptive": [
+            0,
+            0.561497
+          ],
+          "trials": [
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 1,
+              "leaf_baseline": [
+                "s02"
+              ],
+              "span_count": 18,
+              "elapsed_ms": 34.69,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "540b087d2fcfc396afd671d3cba2098fde0a55738e99bb05b66f7f6feb5e705d"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 1,
+              "leaf_baseline": [
+                "s02"
+              ],
+              "span_count": 18,
+              "elapsed_ms": 43.867,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "d5ee871cd8cfbc6c69322803b19736c96c022b2fd09029ef250627728eec654e"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 1,
+              "leaf_baseline": [
+                "s02"
+              ],
+              "span_count": 18,
+              "elapsed_ms": 78.216,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "65fb5091cc16d6959a73fea74d824a32c9c18fabbc41d0d70dd4149698bf7caf"
+            }
+          ],
+          "state": "FAILURE"
+        },
+        {
+          "repairs": [
+            "s02"
+          ],
+          "successes": 3,
+          "repeats": 3,
+          "success_rate": 1.0,
+          "wilson95_descriptive": [
+            0.438503,
+            1
+          ],
+          "trials": [
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 0,
+              "leaf_baseline": [],
+              "span_count": 20,
+              "elapsed_ms": 46.954,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "8c5ba7fa6b5d99b09b8b2b0b090a666c310fbce2db560f4d5eb27d81c80d2cf1"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 0,
+              "leaf_baseline": [],
+              "span_count": 20,
+              "elapsed_ms": 39.81,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "4994e09be1457028522b832d72ef5cd315684e38912a613b94d4cd17b72a2b3a"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 0,
+              "leaf_baseline": [],
+              "span_count": 20,
+              "elapsed_ms": 38.578,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "adb002d1c60159d4dc0ee7b409bd06d7f99f2126829e3612613aca3e98d24732"
+            }
+          ],
+          "state": "SUCCESS"
+        },
+        {
+          "repairs": [],
+          "successes": 0,
+          "repeats": 3,
+          "success_rate": 0.0,
+          "wilson95_descriptive": [
+            0,
+            0.561497
+          ],
+          "trials": [
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 1,
+              "leaf_baseline": [
+                "s02"
+              ],
+              "span_count": 18,
+              "elapsed_ms": 37.023,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "3149ab33a356364012717e24dbf9c44641065af7c1d71b8736e1ee6a111be97d"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 1,
+              "leaf_baseline": [
+                "s02"
+              ],
+              "span_count": 18,
+              "elapsed_ms": 35.432,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "c949fbb358c735ef558fa5a788773a265b6af7b8ed831cdd9eab99bcbf56a120"
+            },
+            {
+              "complete": true,
+              "issues": [],
+              "failed_routes": 1,
+              "leaf_baseline": [
+                "s02"
+              ],
+              "span_count": 18,
+              "elapsed_ms": 39.785,
+              "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+              "transition_count": 0,
+              "trace_sha256": "d9a0565b6abe36980299d659260e1883643856f134fb1889d2b2b02c21c28bb1"
+            }
+          ],
+          "state": "FAILURE"
+        }
+      ],
+      "count_regret": 0
+    }
+  ],
+  "truncated": {
+    "status": "REVIEW",
+    "ordered": false,
+    "registry": [
+      "s02",
+      "s04",
+      "s14"
+    ],
+    "domain_size": 8,
+    "tested": 2,
+    "executions": 6,
+    "budget": 6,
+    "remaining_candidates": 6,
+    "minimum_count": null,
+    "minimum_witnesses": [],
+    "one_minimal_witnesses": null,
+    "trials": [
+      {
+        "candidate": [],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "a7cefe224e04da8126cd8e6f4c3a72e0430b70c59d90cbc6af88e21b3f0b1b94",
+            "elapsed_ms": 46.092
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "3ca0b4e5ab87a5496a9a1b66f72828386bc6f3acf774a1cfe7136c16dc3db3ca",
+            "elapsed_ms": 81.863
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "e38a6e17b34f9fa850c43928798da4cf9c5d1643709ccce5071d90573d9cce63",
+            "elapsed_ms": 94.45
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s02"
+        ],
+        "state": "SUCCESS",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "67770ba48c642535c5af15c4636b4193893661b3b7566a79bbbf6edc453b8033",
+            "elapsed_ms": 36.414
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "dbfdee7d26805be46972a57ed03cffa16097a8c1ab90a22201c8c90c0c58962c",
+            "elapsed_ms": 55.188
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "d406218aae1c8af4e72f3c05cdf60e045149dbc0dd7215b148392e99c247dd7a",
+            "elapsed_ms": 42.226
+          }
+        ]
+      }
+    ],
+    "scope": "Owned resettable fixture only; ordered domain excludes repeated actions."
+  },
+  "ordered_oracle": {
+    "status": "EXHAUSTIVE_FIXTURE_PROOF",
+    "ordered": true,
+    "registry": [
+      "s02",
+      "s04",
+      "s07",
+      "s14"
+    ],
+    "domain_size": 65,
+    "tested": 65,
+    "executions": 195,
+    "budget": 195,
+    "remaining_candidates": 0,
+    "minimum_count": 3,
+    "minimum_witnesses": [
+      [
+        "s02",
+        "s04",
+        "s14"
+      ]
+    ],
+    "one_minimal_witnesses": null,
+    "trials": [
+      {
+        "candidate": [],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "edd99346aaa99241f096cb57bc1161da3dadc1db926a936494394007606f1126",
+            "elapsed_ms": 41.593
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "b53320ea9593ad1c69b5b715fcd54cd236ba3bf2d5f3d1622e1500b8da6be1e6",
+            "elapsed_ms": 36.473
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "c87bfbe47e99b14fda6e97e936c6761b26ddf51397fcdc739c6b91664fb009bc",
+            "elapsed_ms": 47.713
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s02"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "1a6cd1181b66a3fdf6878eee856b71400a9e0892bf32e047bef7b7e8038bd878",
+            "elapsed_ms": 61.088
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "e0de0c6df00b48c444e0ad07088b3f6a9ec04128ae73d8876d8224953de05e2b",
+            "elapsed_ms": 42.492
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "bcf9fd1a322a534c4975c346e5333eeb47fc294e30f1ba0db860c404b7cc4c03",
+            "elapsed_ms": 50.518
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s04"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "ac6a17796487cfc6e44bbd5207db17e2818b05a0939e8ac4c875c9c60876e925",
+            "elapsed_ms": 43.25
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "6d403305f110146b55124f3effec104ceb1d9b7d26c99d613567cd203517e5d0",
+            "elapsed_ms": 61.845
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "b17e2b902684d46a9f4e7b08774b133b2fe977067b640c8f80d102afac1c3407",
+            "elapsed_ms": 44.611
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s07"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "fe7e1a146a19fad00f41249ac25a1407cf2ab78b83f9c213f4c910b77d63c191",
+            "elapsed_ms": 65.015
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "7333ea352eeac4723aebf3a075ebe789c6d8d117d81532f08d2d32e0eb23319f",
+            "elapsed_ms": 47.77
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "5fba6db8ddacfd4005c94b2cfec2b3a2070a4b7c2205d3b6306568f94a237e4b",
+            "elapsed_ms": 35.035
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s14"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "a1bdbe2f8f9a8e77e08d3e8461b35683f976ba55e71b575b6c25a67c26e6a493",
+            "elapsed_ms": 33.428
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "a18ca67da9ed3596794f7f25ecdd596db92b37b12eb8390852f65963e531da81",
+            "elapsed_ms": 34.312
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "3b17e217ecaf7278d132b0492cf9135d43ed8531df5288c8b62d4473e95467ac",
+            "elapsed_ms": 35.595
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s02",
+          "s04"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "9a30f83c57339527b93ea252f211fe189541d30f2ed7e8de37672cdb443007d5",
+            "elapsed_ms": 34.637
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "0d02914ba8fe13b5f5357b569491c6e889228764fc956dc6f78b01b0ae40d7c8",
+            "elapsed_ms": 36.192
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "ff67729ab749faacc924c4179c6afd26a1fa15123ed343dff790a952090fcdac",
+            "elapsed_ms": 36.332
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s02",
+          "s07"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "dcdf62865322f9adf5c5a37d738612fde542a7385aa5066908fac273dca0d1d2",
+            "elapsed_ms": 47.673
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "84ddea97bac3d7c45f481dd246ca1552e9ae6edbb40e80fdd5e5fa2d9d22d7e1",
+            "elapsed_ms": 42.168
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "38515da7958f2d92c045a22a72c1cac048a70c86ac39b103cea12cf59fab71ff",
+            "elapsed_ms": 35.43
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s02",
+          "s14"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "0cc0e3e272ef9431cc7ff5e598dca1e0ede7d994b262a547d84f8da8a7ef6bba",
+            "elapsed_ms": 38.688
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "c7005bdf1b556e2e6077f49da2fab987c584209e637e5c785ccb6cb65c8bea8a",
+            "elapsed_ms": 61.171
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "20cea92070c34ab5c7119a371c7a797aaf03a975dd22a0a9e13c822c8e9c6267",
+            "elapsed_ms": 49.897
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s04",
+          "s02"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "170268b11c4bb30c1d41b844ccfcfa91df3e4853d1cf5998dd7697d2768c3380",
+            "elapsed_ms": 59.836
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "5d0720b508afc564e68cfad48e0915ca27dbcc33266aae04d37330fc83ffa25f",
+            "elapsed_ms": 65.137
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "2eb677bd68640e481c4a222480646a4297d692199bf8d9353abf90ae70956e4a",
+            "elapsed_ms": 58.124
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s04",
+          "s07"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "b30e25c5ebb869cd74e960da226d106332d1dda751c4388d29ea7a8e1443b956",
+            "elapsed_ms": 30.625
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "5c146a423f03357b3e262d8b66b603d33443e733eee50804d0d465b7a46f73b5",
+            "elapsed_ms": 32.622
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "f75049c5a0290ec4da06da9d305a0e5c437450b9be334baf8c7ebd1840ae533e",
+            "elapsed_ms": 31.975
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s04",
+          "s14"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "2a3249509371b3c30a619db1cebbf7c92f6912a46252ba864779a3073da1a026",
+            "elapsed_ms": 34.505
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "67d5e6a5fc494b2c41cd06c26567e721322895fb6a0d88153d11e9fc85a75ba3",
+            "elapsed_ms": 32.671
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "217417b684645749d691ec1e5fd439e1dc8a8378f9d713ae5085d5fa4d86734b",
+            "elapsed_ms": 26.815
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s07",
+          "s02"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "c823d5e539ca3a3f6a6eec431ffafbf7b57e00d8244419ab85b5a4019b69bccb",
+            "elapsed_ms": 38.063
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "c76ecc052d0c366afd12336c90abe3a49c6cf14fb3d20b322ed0792666fc13eb",
+            "elapsed_ms": 34.522
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "51de685f138d61743e3f15b85ac0568caf085a1db161fd1ec16399aa99863f93",
+            "elapsed_ms": 40.492
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s07",
+          "s04"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "15d944e6132257107ba11ece7d8f2ef264845669ba8e5aeeb29aef59e10c9c95",
+            "elapsed_ms": 43.909
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "8902042d0a4daa3e7823845637b712da94e1c5cc512a68f03f30e6a01064b3d2",
+            "elapsed_ms": 31.078
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "34f0f84b2e30657d5e9acb698856052c4bcaee1ecb083914e6aef8b2916de9c8",
+            "elapsed_ms": 32.594
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s07",
+          "s14"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "ed383ca4f7f94d55e621ad9f59f35198d8d665dfad53d358a0fec9200c0d699e",
+            "elapsed_ms": 47.982
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "94fc0828cfb661def25ece1628091a5be0e1535f4f61f6bd355c911acf00d43a",
+            "elapsed_ms": 97.396
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "c0008958a07a08ee2b6df8157028985fb30a1a61d81edb13baf09f4ec0c61c89",
+            "elapsed_ms": 204.625
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s14",
+          "s02"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "fb4849d99ebd005275d1672e066fe6726ad18ccd8bfd905680c2cd9e935a8063",
+            "elapsed_ms": 86.397
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "2a2f66391a3c1545d0ac1f83347b2f51f7c788b7342a1700557139dd8273de13",
+            "elapsed_ms": 58.815
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "5ae8f5e2b4fd103b79db7a2d3c0681a2faad19c175e767e3d8c6df91087acb30",
+            "elapsed_ms": 34.074
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s14",
+          "s04"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "5daca97f38618548f0c4f706d2437f03496c7baec33bd732f0ca96435cb1d44c",
+            "elapsed_ms": 44.09
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "8678273c7e9366c73676ef86da70b7f210bbbecc07e686a67dc59810b783267f",
+            "elapsed_ms": 65.217
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "78a6fb8aee94c12a3488c39aa5c9215e6e13bd9526ece757af53cb80b4cfb45d",
+            "elapsed_ms": 30.788
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s14",
+          "s07"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "5ba3429e7d71bd53274adbe300faebfcf7c1c8d0d8be66ebf900dfc012ff1694",
+            "elapsed_ms": 45.454
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "c0e002af7fe0568a7f52a4109a96f44be4975be0dbd5e934ca5a06f36f5de861",
+            "elapsed_ms": 75.351
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "7aee8a85ba45b9f66b47bdc2bde51e438ff94663a9471fe9f2dc7c5ffb67776a",
+            "elapsed_ms": 61.228
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s02",
+          "s04",
+          "s07"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "5bc33be924d5247da4cbc68b80f01afabe0edf5396263c78faf6466173397618",
+            "elapsed_ms": 51.399
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "952316522f3e09859003876886c15b962ac7dd2a2922765591575e4edbc8db4f",
+            "elapsed_ms": 33.968
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "4b927ff3d7d55c7df387a4504f01845c28fe407bdba4a7d9e89b767d82c031a1",
+            "elapsed_ms": 56.211
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s02",
+          "s04",
+          "s14"
+        ],
+        "state": "SUCCESS",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "68a3b6dd5a4e6a51364e52cb19864716d02af99eccf6e67e153def6a1416aca3",
+            "elapsed_ms": 35.356
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "42259f679aa2d6ba5e155a9801668981fa29c127d1c681a30477d8ab374bbddf",
+            "elapsed_ms": 36.713
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "131baa6819761dc7fe855890a931a55a08fec0a7349451108a7f6157a9ae3aae",
+            "elapsed_ms": 38.605
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s02",
+          "s07",
+          "s04"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "c31115ee7987fe3c1b4135637ee885dc440dc3fa0194e40db30b8834993f2d3a",
+            "elapsed_ms": 44.239
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "46b8f74fb2f1622d705d04dc636dfc3e5b4f1a9d1cdec45d995a105a2ff6d860",
+            "elapsed_ms": 72.248
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "f4c61723ede115ce6ddf87b045e8aff7241c0c3c60220e7431158d2eefc67584",
+            "elapsed_ms": 40.023
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s02",
+          "s07",
+          "s14"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "ff0f4836c575177451980dc402a169c7a0dd549d318b50aba68a94eed1e722ae",
+            "elapsed_ms": 34.756
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "ff6bdf48eb4b01b4bcdd04fe89a57bd4b93568b5460045b8c9cdfa0240bd3683",
+            "elapsed_ms": 47.917
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "2f3fbbc0560e2a9d4d8da5a9959b7ad152f1eafa2f7639a795eb80963dc8083e",
+            "elapsed_ms": 47.235
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s02",
+          "s14",
+          "s04"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "d6eeee13dcc6455686df0f2758c0d54e4be78cfc2a31bc37561d44a389b17179",
+            "elapsed_ms": 41.939
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "d337f413aab983b4bbe018d916356e57c5dd255cf6db51077c8d7447caed85fc",
+            "elapsed_ms": 35.727
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "c974925ffc7efcdd9af18b95e435b2f904dc26e349b94d0cf05e1683a5bcce69",
+            "elapsed_ms": 42.179
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s02",
+          "s14",
+          "s07"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "b12ef826be972ae6aa13e112b4c8063f273e80f43c0ad4ec8d88fde430463195",
+            "elapsed_ms": 48.383
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "aef3579d08c50ea49fd31e0e3479b15b743435a1d299b613af3c37fdb81dbced",
+            "elapsed_ms": 53.744
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "a7e6b362739c1ea171f191b5da330c9c2632e0221fa8b81a5fa7b9b984ce9a67",
+            "elapsed_ms": 40.858
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s04",
+          "s02",
+          "s07"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "5bbdcef1d0cd6bd1da4f0f4f94615d8815ad78cf9550c3e03f3928bb3cb6740b",
+            "elapsed_ms": 61.462
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "721dba944897d1f5aa4173ca7cc68ff015140c227b7d68c398da2173a1200dcf",
+            "elapsed_ms": 46.948
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "dbde1ed009eee94b82f114910d71d80f804bfe770b36b60c1f3d2b3354656a35",
+            "elapsed_ms": 30.485
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s04",
+          "s02",
+          "s14"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "6718eb3a8cedc4b725eb19c88e8f03ab4c82774e89bf93b5962d3916e2d4bc19",
+            "elapsed_ms": 32.503
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "fd351caaad74792531cfaf12bc082cb76273ddc241199da35a4900a88c634873",
+            "elapsed_ms": 54.988
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "ff42fd04d7ac511917defc25fdd49cde3db78c4719a4161abed74c53a407f32d",
+            "elapsed_ms": 43.413
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s04",
+          "s07",
+          "s02"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "709c690473d82fc1b1064efc5ace65af985be060d4a1c3890b01db2e863b0da3",
+            "elapsed_ms": 50.697
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "511bab68c7f7154e698ab5501c763e215e545476b5298e32bf01e859b5823e0b",
+            "elapsed_ms": 54.786
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "bb2351cee7da0f4dc1975ea7479acc8e890eaa3b34f034a2fad490ae8f9ce35b",
+            "elapsed_ms": 46.733
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s04",
+          "s07",
+          "s14"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "61724466f56543c9ffff7f4d6446a934884dd4a7351592c6616618c7ba62f7a9",
+            "elapsed_ms": 45.8
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "5ff3666afebc8c2148d69545f1ec8cc826b6a68b7f09167c289001c64a52a59b",
+            "elapsed_ms": 37.952
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "0e49662484b9f487b1c2ee01f99fb5c4914768ace56874f736c5792d5ed8b212",
+            "elapsed_ms": 29.225
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s04",
+          "s14",
+          "s02"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "f804aea4861f14a5f09cbc83d3e4cc447614a29de6b366428d43406526c5e019",
+            "elapsed_ms": 34.238
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "5ff90204443ebf64f95dd1f8f7863a2d8b0fccfbb94c21f7e2764555c29310b9",
+            "elapsed_ms": 37.844
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "1aa4c7c45c022ab4d1069541c11123485e981b61b12fad403d43909f2b0c7b1b",
+            "elapsed_ms": 50.155
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s04",
+          "s14",
+          "s07"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "b7b4c94fb11b20408069fd2a5b5435dbec4ea6e4392b21ba5b40544eb6399ef4",
+            "elapsed_ms": 133.714
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "3bb010e3f74e078c3dac54aa4e4f55c688b12fa762a9bb4a0a7211c54a4f8d18",
+            "elapsed_ms": 80.032
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "f20b062005a336e7b2d714cf07a7ce6964220a7049ac6f7385a0b09e54b8d350",
+            "elapsed_ms": 42.742
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s07",
+          "s02",
+          "s04"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "beef1f65d4aca77fbc42fad94410319ea8425f17013af17f6a10e353a939b15a",
+            "elapsed_ms": 64.827
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "b80e1c8800458b62783c005eb0e0a485eec47444556e1f6ba3592a889118f424",
+            "elapsed_ms": 69.005
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "6cfe58baa9182e3c39b53fc429e11962708ca13e7a9d3862baaa205f258e8f95",
+            "elapsed_ms": 42.832
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s07",
+          "s02",
+          "s14"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "4f74cced341e0993f173edd81cb2372ee16e90e933a8331992364fcbfc4c4391",
+            "elapsed_ms": 45.968
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "aa35e2601f40aeea37cc101ff185960c2ad7ac412d5603c3e2ca3de88ae46707",
+            "elapsed_ms": 55.829
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "58c505fa24c4b13bee85bfe1616a3b9f129b39cdd36ef0d23d1505e8a3cdf8e9",
+            "elapsed_ms": 31.708
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s07",
+          "s04",
+          "s02"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "829b2d688a0154dc01010e7ac370e5fdc21f492ee538ebc9becafa106780527b",
+            "elapsed_ms": 34.38
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "f10d6baacc3f55ed0f101bcb6c5afd4f82258d4a624381d77b1c699877181df5",
+            "elapsed_ms": 147.599
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "8c5b5fe319648b9d7964f1f70212be2da31ecddac571dfef2709171ea731498a",
+            "elapsed_ms": 196.044
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s07",
+          "s04",
+          "s14"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "2d3dc5fd2c7e3f3dd1170476b97a7526a446e2f0c9c6e47e799b8103a74ad3fb",
+            "elapsed_ms": 76.265
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "80987bd818497d054dc94514279264b1c1fb2408faf38afaa4fdd79d8b32120b",
+            "elapsed_ms": 147.695
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "cb50ba39dfe4a0fd30f62e2b1756dcee677ee3c502afd7a33b377ab297e3ffc3",
+            "elapsed_ms": 74.311
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s07",
+          "s14",
+          "s02"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "57a7d8073f9ba872b6688c536a25830a3c81a0a3a900b41c4d843986879c8875",
+            "elapsed_ms": 37.766
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "77fdbdd0226516de7b34aae5b4c482a536cf8b83c506b3a05aef8494b91e8cf6",
+            "elapsed_ms": 53.826
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "8b5648633801077e608b36d584490076f526b2cd003ca98cc9ed1b4b5e72f521",
+            "elapsed_ms": 46.768
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s07",
+          "s14",
+          "s04"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "1892c6c6b52df21bb2f8dae324f0ebb4b2f3af1e7ce5e974308aa53aa2806f9a",
+            "elapsed_ms": 54.556
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "242f696f6e99f5ff86ea717f7b08365c584f4fd07538abdca643c647eaf21637",
+            "elapsed_ms": 39.847
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "40417e177dc2290d59488f52ca10d55e26e3207a4bbdc0254451eaece930ba25",
+            "elapsed_ms": 39.1
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s14",
+          "s02",
+          "s04"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "21770826d2385663e5272f2f4b50c6076d012fc340b7629fecd1895057b81734",
+            "elapsed_ms": 40.458
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "42c784c748418f66f77de5eb2fa5810c9436352e3b59264fdfccd34a2a84c263",
+            "elapsed_ms": 39.976
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "4b267b591aff5c9656bbb20b1f69a3ffaf2b234745a7a7ea7c2a7f4da5b3dd36",
+            "elapsed_ms": 60.232
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s14",
+          "s02",
+          "s07"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "70fdded6a88b72aad2e43ff23832b5a758795e5b0a61c74e69b97d0e682ac1ad",
+            "elapsed_ms": 34.956
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "e7a519e580f6ac76c42e4eb485778104c63ca8b0c2932dbd6e414dca404a939b",
+            "elapsed_ms": 38.898
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "b25fc1a55585bca9fd10a55662ac157026639313d58b4940c95c5c36c5173e22",
+            "elapsed_ms": 35.837
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s14",
+          "s04",
+          "s02"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "19be175f4a848d8d622f619041aaa7b36e74645714b9b7e093d55f3fd7649020",
+            "elapsed_ms": 35.697
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "a03f203bce3f6a6ef965d19e097a5d75a519debf06a0c577ad4ecf1ba09b9a9f",
+            "elapsed_ms": 34.832
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "92f66659a96049c9d56402df13904b0594d8ae206292802b3ddcbfdcdc7a4ddb",
+            "elapsed_ms": 42.841
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s14",
+          "s04",
+          "s07"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "8c98f8ca94c4cb3eb797778554359bee1cb4e612a31a7e96eb519faed17963d9",
+            "elapsed_ms": 45.891
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "9b6ff7ccd96462d8cfa50770495e7e2fbcf6e3faf17621cac5b98fdaefee2841",
+            "elapsed_ms": 74.018
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "ffc7a7034f22001616f66eb6bbc5e26757f5c84126a5b73c86a87d04a45aac08",
+            "elapsed_ms": 55.159
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s14",
+          "s07",
+          "s02"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "84107ca09fd39d844199c703183f2efae060c83d878a9ed36191be6836c1ccb1",
+            "elapsed_ms": 35.459
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "b3ba50172eb95bfcb1d7530d88cdbc0abfca50367e1a678962774756744b9002",
+            "elapsed_ms": 44.888
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "413e42ebf04174f99aee3e85b07e3e04667b6381731e6e389d0d52f52d9a8cc9",
+            "elapsed_ms": 42.015
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s14",
+          "s07",
+          "s04"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "7a293e51a2870945b9e706641bdf6858c04ec5454d58e0778669c4435dd85dc5",
+            "elapsed_ms": 42.039
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "7b3f3382f644a2b9c335f1fcbdc875f7e0a7d9f94c6434e58b934a288faa41ea",
+            "elapsed_ms": 39.699
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "1894a6e0e93dcaa493c9b458404f669a1a31ee0f6adfa036e02ef972dfe6b62b",
+            "elapsed_ms": 55.044
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s02",
+          "s04",
+          "s07",
+          "s14"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "f98ed29075b16682c5cccfad3003d6dfd41a0fca18bbff81c4f3b431c5fcb37c",
+            "elapsed_ms": 80.221
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "76e78340bd10be3f6dbbe7b045e22c2101d2c411419c39951cc8f08458554a2a",
+            "elapsed_ms": 57.382
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "415c7367795fd83f7f252b1e7c5cb9c1fd026ab6e309eb9cbd8e55c4f6e71955",
+            "elapsed_ms": 44.75
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s02",
+          "s04",
+          "s14",
+          "s07"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "4800852eaf07cf8501386a323f2cd8ad93e714c13fa8a73e31a7264b1ac66337",
+            "elapsed_ms": 40.017
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "05bff78047db89a48fe862f1939ed4947e30566bfb66758a18fffdd32b4dc51c",
+            "elapsed_ms": 38.335
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "7ab226005e92c10bdad8855c72b7cc637c09978319444721cd934032a3b32af8",
+            "elapsed_ms": 52.126
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s02",
+          "s07",
+          "s04",
+          "s14"
+        ],
+        "state": "SUCCESS",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "8105f4fef7463ca3cb4513b714c5a085ae4190f93d98d63902b77cce63bb6001",
+            "elapsed_ms": 55.207
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "c6a9ba896005d5c79d77e9db7423db76623433564d813970de216d11ebfffc04",
+            "elapsed_ms": 60.495
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "2f0b134bd00e929228c23208cf8960c2e00d8c489a68cf50e65c5d1218097e6b",
+            "elapsed_ms": 44.978
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s02",
+          "s07",
+          "s14",
+          "s04"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "9b021048ff78bcfbcce8837a450db1901ab2d9a03947d458326810148719a57e",
+            "elapsed_ms": 44.092
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "59394c374a6e52228aa251e54ed3c53ecce2e1d4d7ccfba65f51230c85303bd8",
+            "elapsed_ms": 53.961
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "e506c3ceb4b2696e66843a5e01de26b0234c8d29694f7684971c742279e57329",
+            "elapsed_ms": 48.314
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s02",
+          "s14",
+          "s04",
+          "s07"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "6198e27c703b07c4ffb89aa2b608dd5fd0c12c5acc8147e6a35a00fbe55899a2",
+            "elapsed_ms": 45.673
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "275aebf50cf88252ea076274b67db72ecf7bee3fa6386fe0704c54a2a0c154a2",
+            "elapsed_ms": 43.633
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "b51253ab72478788cac217f4ded761fa242358a6ff0e89254ff89455ac467482",
+            "elapsed_ms": 39.295
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s02",
+          "s14",
+          "s07",
+          "s04"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "d4a591e9e38f686185cd67014cc0cdfb66c9829c0ea5320d2b5b90b9748b1b32",
+            "elapsed_ms": 38.561
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "18b3d8eddfc4080376c3aad8ded010990ec3ab70241afb407e14f0791a4f53f3",
+            "elapsed_ms": 34.293
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "ee7c8bbc45b4f3a47ac10faf9caba09bed1d1f0b01ed04cbfe5f699c67d0374a",
+            "elapsed_ms": 34.805
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s04",
+          "s02",
+          "s07",
+          "s14"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "2e33708818320f7ffd845ad6b474ab71ae1c847c68a76d93c2548bcf35ce6feb",
+            "elapsed_ms": 35.476
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "7208b9a7edeeaa66a3cce40d59806edbea77841f20a271766debe2be8c1bc66b",
+            "elapsed_ms": 47.507
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "104dae946605b1585f3557bbde46ad59c3b1d6fffdf2e52cf41592c34030be90",
+            "elapsed_ms": 86.192
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s04",
+          "s02",
+          "s14",
+          "s07"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "f358b5df56d48b7e357716b33b5bb57f56ff8ca94f20732ffb35896b42552040",
+            "elapsed_ms": 50.851
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "b8d1b7cbed25d30a8ec40caf796574c605ee937fea28938664015a8e095d5a51",
+            "elapsed_ms": 77.338
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "a05df1e7ff953f45942a5576a3fe523d4f0f34d2c6ad9e2588a8cf5c94a12b5f",
+            "elapsed_ms": 35.055
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s04",
+          "s07",
+          "s02",
+          "s14"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "f920077b11d9688a8882fef7a0c86ce6b68a5594488b2ec651998e8b598c65ee",
+            "elapsed_ms": 34.783
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "f92ff6100a89502e94b78421f517fb20d8edfb1d21cf7fc65fdc98bc4d047294",
+            "elapsed_ms": 37.511
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "dd84ba2d847b5fedee1bcdca134ac4a680c35263feda33ff94a9a24da94dd4c3",
+            "elapsed_ms": 43.903
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s04",
+          "s07",
+          "s14",
+          "s02"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "310808daea26f71a8804b6cd1a5a5a686dbdf92ce0f4d5d8b10a8937f71d4ff4",
+            "elapsed_ms": 67.292
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "68d584b06b074b2f1edb058c83ec26b1415ee214932732e1b9252efef563dd5c",
+            "elapsed_ms": 69.136
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "fd2aace219d084e5cf077bfa7e5d06ab7992269c2f71c03b0243d5a71f420b9e",
+            "elapsed_ms": 42.236
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s04",
+          "s14",
+          "s02",
+          "s07"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "2be7a742ca7d0a6035d2b7cd7d201e6d47c2718bba9e8e439c1a906cf0c3ea9f",
+            "elapsed_ms": 45.094
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "29a7dc26ef782144a465c8194d584060f6244787bb5efd0975d3540935b4d147",
+            "elapsed_ms": 47.58
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "d1fdc585b895a16292af4ba1d98661ad19d104daeb4272c22e97480fe890b9a7",
+            "elapsed_ms": 49.518
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s04",
+          "s14",
+          "s07",
+          "s02"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "84e04e7f899836a2b07a7814ce85e0dba50cc20f78105ea6714999ab9cd499ce",
+            "elapsed_ms": 42.017
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "37deef85acd09a9e7706bbbb3e6363f8beb4ae41707726d7d63d8f613bfbb245",
+            "elapsed_ms": 74.775
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "f3e61504a2f681857152beaf77065231b3fbaf7364aed45b6c4c4fcea03a1b51",
+            "elapsed_ms": 45.502
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s07",
+          "s02",
+          "s04",
+          "s14"
+        ],
+        "state": "SUCCESS",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "af92c372e167fb8abec77a791abe52f307e3c17b6c1a594a465f78c28e1ba40b",
+            "elapsed_ms": 49.837
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "8eb74c54f502b541cd451c0c45a91fe5e7568dc9618ee4eb3d63c96942b62e79",
+            "elapsed_ms": 61.192
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              200,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "5ede2044780521c9cf762440d3dfd421cce17a788fffa43c4418eaf5baa67454",
+            "elapsed_ms": 32.026
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s07",
+          "s02",
+          "s14",
+          "s04"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "a7e2e98b06931fc3e353c011aaf2888aa693bf0ac8cf986f7cf6e20fbade1369",
+            "elapsed_ms": 38.048
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "cbdc3e46d8622d89033d021a201f0ae553e1f8a17c0ebe8d375d39cee4cc0cf8",
+            "elapsed_ms": 32.941
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "895e47231d9de007948e0ad900102b63aed2bd62dcf8d6fbaab9c5cae74aeb96",
+            "elapsed_ms": 31.137
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s07",
+          "s04",
+          "s02",
+          "s14"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "998b6af51af60761d37ffd8e727515477d26b32b8cd42f6facba8a6893b4d3f8",
+            "elapsed_ms": 38.982
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "348aa52a389d21274324194522579a3dfcaaa4bf1ca537ff6ab6195c21910fc2",
+            "elapsed_ms": 33.473
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "2285af7387fa5bc7af344b6ced6ba63597cb5b1df7c5b68df99a4618e77ddeb5",
+            "elapsed_ms": 33.592
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s07",
+          "s04",
+          "s14",
+          "s02"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "9049da3b1cf4646ea20cf9e95577e8b900ee07a9f726829fa80214c6da27f449",
+            "elapsed_ms": 40.307
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "51db581e8a628d81bc3caa712f7684777e3963f9ad514dc899259b9c32de0b59",
+            "elapsed_ms": 36.871
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "88fee8304f68a067fc9098153693421b8fba36489fcb462fd70d18fa4d1fdbc8",
+            "elapsed_ms": 68.151
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s07",
+          "s14",
+          "s02",
+          "s04"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "5a4bd0f6d25282acb784fbf34d602693e622e482be93d78524b6c89328051c4f",
+            "elapsed_ms": 38.696
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "4aca0890005ae71dbfc5a65dbe61354db8d6394f329bdedae0a482fe8fb76884",
+            "elapsed_ms": 31.204
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "22fa75a6a2c74d813f6de293f204ee1175834672c23df98b8e1948f63827908d",
+            "elapsed_ms": 38.654
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s07",
+          "s14",
+          "s04",
+          "s02"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "d0de5dcef21d0b68f3272b0a78f448023e585c2b96280dccb79ce8a2e25a52a1",
+            "elapsed_ms": 43.129
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "2afd75c1e0fba2ae7917bc33f1617f76f3d96c62cdbdb6fd8c1b17f36d68644f",
+            "elapsed_ms": 54.834
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "94d6af81f0b168c251a8a986c06a6c679a7c15f8158f1aa7f120f469e0ce226b",
+            "elapsed_ms": 37.144
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s14",
+          "s02",
+          "s04",
+          "s07"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "c1db6cfcbf0b3fc8c7d33884d4ff8ac3d1ce12ee8a9c16d1c35848da56bb539d",
+            "elapsed_ms": 50.351
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "7c08c4890e708d6aa10d880e4fbb86145040f0c87179021934bcbd6988c01822",
+            "elapsed_ms": 55.273
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "c410604b5ea767ab75dee7e9ab999a17f155889b95c7dbacc23a2b0addcee930",
+            "elapsed_ms": 59.407
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s14",
+          "s02",
+          "s07",
+          "s04"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "60a150a37648df3c84a60e767a2a41df90d86cbbe8549e2f57ec86e56cf104a4",
+            "elapsed_ms": 39.726
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "100de90b84fad4ea8d78022ac3e87e0c406e77d965d1ac01a94b2f95363e7edc",
+            "elapsed_ms": 34.859
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "5bbf3de6bf5c4f26dff6c5084a10db630cf5e785d958c8a461ab04f0532f8fa6",
+            "elapsed_ms": 31.584
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s14",
+          "s04",
+          "s02",
+          "s07"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "9dbf1a27496881fddd916baba572f0646694f9d65cb1cb9fdf24a358a2c9f7c2",
+            "elapsed_ms": 43.85
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "b318cab566588f8992eb22bee0c5ce1d6a970c76ba996fed06127deb893dc44a",
+            "elapsed_ms": 41.244
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "9f864b5bda5349a131192c003369ceacddcc1e7bcf9b1a318d4229fdd8c88b05",
+            "elapsed_ms": 47.06
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s14",
+          "s04",
+          "s07",
+          "s02"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "a38ef8fd191250ca02d6c9d736b45cf7068d84f3fca10163a2b54504b69e5e35",
+            "elapsed_ms": 39.492
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "b8459c66fbb4410c39058aaadd6b9902086c34503169b424b35e2aa1d3161075",
+            "elapsed_ms": 51.769
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "d1d2f888422845f391ccc82d3b643d12f21e71481de3dad25d0dcc9aac7d0490",
+            "elapsed_ms": 47.919
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s14",
+          "s07",
+          "s02",
+          "s04"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "442db071701504418634d955de84c22a538dbdc0a4097d73d7b64d0cc4db9beb",
+            "elapsed_ms": 53.185
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "e1bccd378b39f1ac65362088a5abe2e1ade9e680a852332668c66428ef37a490",
+            "elapsed_ms": 65.055
+          },
+          {
+            "complete": true,
+            "statuses": [
+              200,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "3231c4a4457976e3a32c60b26d04b192c4a4c86a7bb062138014084bc858be62",
+            "elapsed_ms": 58.041
+          }
+        ]
+      },
+      {
+        "candidate": [
+          "s14",
+          "s07",
+          "s04",
+          "s02"
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "462cfd2cb8c5370b2fd7aeac4f7a8e9374dda91f3b24423d1528afdf43508754",
+            "elapsed_ms": 36.345
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "16c59a35bfd601337bd434f586b76a679aede0f075c93b6b818f3c41379a8b38",
+            "elapsed_ms": 42.082
+          },
+          {
+            "complete": true,
+            "statuses": [
+              503,
+              200,
+              503,
+              200
+            ],
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "trace_sha256": "b1d8677b3c6dbeea36196a681837a27736edb126ca3e01dc6545aa3ef1ae52f7",
+            "elapsed_ms": 42.826
+          }
+        ]
+      }
+    ],
+    "scope": "Owned resettable fixture only; ordered domain excludes repeated actions."
+  },
+  "bounded_ordered": {
+    "scope": "Ordered local stateful fixture transitions only; no production actions. Finite distinct sequence registry.",
+    "repeats": 3,
+    "max_executions": 180,
+    "one_minimal": [
+      "s02",
+      "s04",
+      "s14"
+    ],
+    "order_sensitive": true,
+    "leaf_substitution_comparison": {
+      "substitutions": [
+        "s02",
+        "s14"
+      ],
+      "state": "FAILURE",
+      "executions": 3,
+      "substitution_count": 2,
+      "note": "Order uses sorted observed leaves only; no actual production risk claim."
+    },
+    "status": "REPEATED_ORDERED_SEQUENCE",
+    "ordered_sequence": [
+      "s02",
+      "s04",
+      "s14"
+    ],
+    "reverse_sequence": [
+      "s14",
+      "s04",
+      "s02"
+    ],
+    "reverse_state": "FAILURE",
+    "strict_superset_sequence": [
+      "s02",
+      "s04",
+      "s14",
+      "s07"
+    ],
+    "strict_superset_state": "FAILURE",
+    "baseline_reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+    "executions": 69,
+    "baseline": {
+      "repairs": [],
+      "successes": 0,
+      "repeats": 3,
+      "success_rate": 0.0,
+      "wilson95_descriptive": [
+        0,
+        0.561497
+      ],
+      "state": "FAILURE",
+      "trials": [
+        {
+          "complete": true,
+          "issues": [],
+          "failed_routes": 2,
+          "leaf_baseline": [
+            "s02",
+            "s14"
+          ],
+          "span_count": 18,
+          "elapsed_ms": 26.539,
+          "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+          "transition_count": 0,
+          "trace_sha256": "a4c8671fc7323feff51a9cc7b25218057ce122fc37f50a24121177deff8aa39e"
+        },
+        {
+          "complete": true,
+          "issues": [],
+          "failed_routes": 2,
+          "leaf_baseline": [
+            "s02",
+            "s14"
+          ],
+          "span_count": 18,
+          "elapsed_ms": 31.579,
+          "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+          "transition_count": 0,
+          "trace_sha256": "68ecee5ac0af0344a4f45915646e35f2d29116396a7e0b710534caf51a11123b"
+        },
+        {
+          "complete": true,
+          "issues": [],
+          "failed_routes": 2,
+          "leaf_baseline": [
+            "s02",
+            "s14"
+          ],
+          "span_count": 18,
+          "elapsed_ms": 33.832,
+          "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+          "transition_count": 0,
+          "trace_sha256": "c0be7182b6e7cbd6ad0b31f9b913a7aa0e3fa2ee9537207428af3a595188c3dd"
+        }
+      ]
+    },
+    "trial_groups": [
+      {
+        "repairs": [],
+        "successes": 0,
+        "repeats": 3,
+        "success_rate": 0.0,
+        "wilson95_descriptive": [
+          0,
+          0.561497
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 26.539,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 0,
+            "trace_sha256": "a4c8671fc7323feff51a9cc7b25218057ce122fc37f50a24121177deff8aa39e"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 31.579,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 0,
+            "trace_sha256": "68ecee5ac0af0344a4f45915646e35f2d29116396a7e0b710534caf51a11123b"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 33.832,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 0,
+            "trace_sha256": "c0be7182b6e7cbd6ad0b31f9b913a7aa0e3fa2ee9537207428af3a595188c3dd"
+          }
+        ]
+      },
+      {
+        "repairs": [
+          "s02",
+          "s14"
+        ],
+        "successes": 0,
+        "repeats": 3,
+        "success_rate": 0.0,
+        "wilson95_descriptive": [
+          0,
+          0.561497
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 33.319,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "33ed1ae1b5a8e2d3899f69c4730dfa72c99573607a00971c1cb71618ed347cb1"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 29.845,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "5a2e13521e5e45e95a17329c9c3e3db907f0e06f3ed512de13d806251e3bb67c"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 42.012,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "82e16aae6a0859aa8dcbe0b1ba2fcc4f26cbaca56fb46de923ed342f68e2828e"
+          }
+        ]
+      },
+      {
+        "repairs": [
+          "s02"
+        ],
+        "successes": 0,
+        "repeats": 3,
+        "success_rate": 0.0,
+        "wilson95_descriptive": [
+          0,
+          0.561497
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 39.298,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 1,
+            "trace_sha256": "719a2df1730c58988d8e2aeb53d43a9ee97f31d0c47ac278bc6c6f4997229a09"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 36.401,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 1,
+            "trace_sha256": "16cede484f40f773eb9ac9e7a0345788f384df5f4d22e94afcaecc40a3a02856"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 36.305,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 1,
+            "trace_sha256": "67d2b3b3dcc34ec65e7d50438d8958186b33fe76a0dd9195657844d0b75e46d5"
+          }
+        ]
+      },
+      {
+        "repairs": [
+          "s04"
+        ],
+        "successes": 0,
+        "repeats": 3,
+        "success_rate": 0.0,
+        "wilson95_descriptive": [
+          0,
+          0.561497
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 44.203,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 1,
+            "trace_sha256": "8709acf0e3681f5de3f9e74010ed51a374cc3843c302420c70f1a77ab26e77df"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 40.886,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 1,
+            "trace_sha256": "f78747f18da6b675f2e3185fcadcf3d54c0be55de37847fc5293d99cebb3805e"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 27.826,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 1,
+            "trace_sha256": "3eea08db8af45fe61ac98fa5f7d22d99e5dbc1352eee2bf6aebc77abf26a348d"
+          }
+        ]
+      },
+      {
+        "repairs": [
+          "s07"
+        ],
+        "successes": 0,
+        "repeats": 3,
+        "success_rate": 0.0,
+        "wilson95_descriptive": [
+          0,
+          0.561497
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 33.516,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 1,
+            "trace_sha256": "64c25074d1bfbebde627225e1653915c6c49b4e683b36ec94aea1dfb67dd58ff"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 35.99,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 1,
+            "trace_sha256": "7e8fbbb34641e81a928f42ffc3ad8f197557ee313ea62ca1e3c438ee81272b17"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 88.368,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 1,
+            "trace_sha256": "61e2e3b4961d3776d62e7e84919ae656d7fc2587289c1cb7a895214823ef202a"
+          }
+        ]
+      },
+      {
+        "repairs": [
+          "s14"
+        ],
+        "successes": 0,
+        "repeats": 3,
+        "success_rate": 0.0,
+        "wilson95_descriptive": [
+          0,
+          0.561497
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 29.649,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 1,
+            "trace_sha256": "183c5c541e1f80485c8b086c6f1730cf1e20d9a95e33ec82d824fc15a9337832"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 32.583,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 1,
+            "trace_sha256": "13d4160bc2e76dafeb9d19fb4e797f2fb30a0b0abda90d40b90d574dc15a0d97"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 30.412,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 1,
+            "trace_sha256": "86a81d190994c834adccd9c2ec007803771121887f0134578a113fc984a915d6"
+          }
+        ]
+      },
+      {
+        "repairs": [
+          "s02",
+          "s04"
+        ],
+        "successes": 0,
+        "repeats": 3,
+        "success_rate": 0.0,
+        "wilson95_descriptive": [
+          0,
+          0.561497
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 1,
+            "leaf_baseline": [
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 45.852,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "3be6d945a3d35f5d46cf0d5ed962fddeb39a22a6359677fc6ca7114e81af6c08"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 1,
+            "leaf_baseline": [
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 53.615,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "90a9d515df4078f7a942a351c33e86031bb6541ba7f3d18dee6c04007286fb13"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 1,
+            "leaf_baseline": [
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 52.848,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "b1701d49f78067550eec5a54b753eb8048c28263f1973f8f1e44329bd7bfe480"
+          }
+        ]
+      },
+      {
+        "repairs": [
+          "s02",
+          "s07"
+        ],
+        "successes": 0,
+        "repeats": 3,
+        "success_rate": 0.0,
+        "wilson95_descriptive": [
+          0,
+          0.561497
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 53.198,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "3f38183cb3937e1132c410e1ea77937d46beb10947eb9b4d2c0b698a4a176397"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 57.653,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "a4a053ccaea8768bf3520def8deb0ded5ae8c117bc89a58cc24a8b46a194e71a"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 99.35,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "42ec6ee187db4a2e40ded936dd8d52a402dc0273c45b1db6b541b04498ca5e52"
+          }
+        ]
+      },
+      {
+        "repairs": [
+          "s02",
+          "s14"
+        ],
+        "successes": 0,
+        "repeats": 3,
+        "success_rate": 0.0,
+        "wilson95_descriptive": [
+          0,
+          0.561497
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 90.675,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "13d6ceed6ef5d96e50236ccd2a17fa4984ef6a0a37572fd296810b6e35914477"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 47.65,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "b125928f0b0284af6e0ed9a8f756fbac38cf3c056bfc777133b5c627edb1e050"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 65.592,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "c6d96cbd9e38b49d5712dddcc0db5370dd76fa6e114cef750acb60424cf5273b"
+          }
+        ]
+      },
+      {
+        "repairs": [
+          "s04",
+          "s02"
+        ],
+        "successes": 0,
+        "repeats": 3,
+        "success_rate": 0.0,
+        "wilson95_descriptive": [
+          0,
+          0.561497
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 53.03,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "345f1cbb167e4d7029bb67ac21e7ab9a700f6b723ff2fd34082e7c40b62f63ce"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 40.16,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "b9d54a1a1522b24658bdd0a7dedaa364922940fe6bbca360bc7c2da3ee1f257e"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 34.587,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "c1dc99635186083b9dced83a6e8fb2c2c7a71a29e3b9021b898c9ef95c90046d"
+          }
+        ]
+      },
+      {
+        "repairs": [
+          "s04",
+          "s07"
+        ],
+        "successes": 0,
+        "repeats": 3,
+        "success_rate": 0.0,
+        "wilson95_descriptive": [
+          0,
+          0.561497
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 38.424,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "e33967770c943e751aad9b29bb54eda5550b1e093ed7342095391f59390c6a7a"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 33.923,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "e6dfdadb20941038b22a7d3921895c096a54bcf5038478b42ecb9b6378a5245f"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 44.375,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "0c9612b929484b679de78273630bc001ffee8f50a729f39deeb4ca94247eaad0"
+          }
+        ]
+      },
+      {
+        "repairs": [
+          "s04",
+          "s14"
+        ],
+        "successes": 0,
+        "repeats": 3,
+        "success_rate": 0.0,
+        "wilson95_descriptive": [
+          0,
+          0.561497
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 47.735,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "05c3d7e753f9d422b5ad125d25b2728a708898dad27c2778cc5144d20cdf5b1c"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 27.65,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "d3259fe05a11935243ac9ce8999a306a608678be2d6159ffd135e5360a8da9dd"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 25.95,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "f2f9dfa370be99d8c4da29adef66cd84948f9553600d8f5eebe737de3dcc0298"
+          }
+        ]
+      },
+      {
+        "repairs": [
+          "s07",
+          "s02"
+        ],
+        "successes": 0,
+        "repeats": 3,
+        "success_rate": 0.0,
+        "wilson95_descriptive": [
+          0,
+          0.561497
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 44.318,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "3214c6aa96b087c9fd7af1b3b04561664aaaf2e22e7220a921b83ee4578623b7"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 57.224,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "66139f20886e2cb1f4c3c3317b3cb057cdd714e9a9b49ff66a8e890908a402a2"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 47.744,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "b0bbef9ac921e867d1e7121066f8a4c4900e314540dc81e3250d36cab0ab34ac"
+          }
+        ]
+      },
+      {
+        "repairs": [
+          "s07",
+          "s04"
+        ],
+        "successes": 0,
+        "repeats": 3,
+        "success_rate": 0.0,
+        "wilson95_descriptive": [
+          0,
+          0.561497
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 32.734,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "22da03f0f9ffc59c95fcf2f270e446e6f967ea47eac27ded899be6264470f6e9"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 35.981,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "77d725745f84cd050bab09b7932a8676847f103229e975758269705ef4e90762"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 50.26,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "c10aaea118a21ca534da6216a5bb43bfd0ea45a9854fa3d8af62fd4d0dbde134"
+          }
+        ]
+      },
+      {
+        "repairs": [
+          "s07",
+          "s14"
+        ],
+        "successes": 0,
+        "repeats": 3,
+        "success_rate": 0.0,
+        "wilson95_descriptive": [
+          0,
+          0.561497
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 43.16,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "c226ba4916e81f14138be1550f0182412d38d5947bd30cd4ab36333c9c0ba876"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 27.466,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "c848f12b871defe6b209aba7b558d20df27ae1ffdeac8b2d0e44ce0cfde036f5"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 35.758,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "6a3371912679935f28715be38164e35fa3e123d4f308d09b1cd2e5706b727a6c"
+          }
+        ]
+      },
+      {
+        "repairs": [
+          "s14",
+          "s02"
+        ],
+        "successes": 0,
+        "repeats": 3,
+        "success_rate": 0.0,
+        "wilson95_descriptive": [
+          0,
+          0.561497
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 45.56,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "98b10e6a0fcb81960e5957cf944a19bc28588aa61708fc7260055d1c564012aa"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 43.842,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "fcd1b7beb4de5303f9e24e31cdf4970c88fdff779f1d9494ad52c9f365a2e072"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 49.192,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "10389bb4dfe6b3c57ef8fbada6105927a28da73029b0dd3a0b17c5bb7839d60d"
+          }
+        ]
+      },
+      {
+        "repairs": [
+          "s14",
+          "s04"
+        ],
+        "successes": 0,
+        "repeats": 3,
+        "success_rate": 0.0,
+        "wilson95_descriptive": [
+          0,
+          0.561497
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 52.131,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "5c7a5816c047536b57207b3c90f8c1934d11909c370e0ff9942b79c716322b8a"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 48.412,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "be211aeca29c0c163dda5f2ca897a4acc6c831a18c725645ef4ee2cce0bfe9ff"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 76.816,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "2aab0642f63a497033cb235a38b6d8116353befe588547d48b585f225fffd2a0"
+          }
+        ]
+      },
+      {
+        "repairs": [
+          "s14",
+          "s07"
+        ],
+        "successes": 0,
+        "repeats": 3,
+        "success_rate": 0.0,
+        "wilson95_descriptive": [
+          0,
+          0.561497
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 51.052,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "9ac6a395a24e8cc6cf1e12b62b1d2523d02e3f85f6085cf0d597eaf2beb07dc7"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 42.116,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "54faabb7416053fe6f14085d17ddea91ff05be718eee325815d71cf6efb995b5"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s02",
+              "s14"
+            ],
+            "span_count": 18,
+            "elapsed_ms": 64.905,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 2,
+            "trace_sha256": "b33d6168198e10be3dfa7a9c48f8ddc2f21eb0cae3c8d9141ace0c968f704deb"
+          }
+        ]
+      },
+      {
+        "repairs": [
+          "s02",
+          "s04",
+          "s07"
+        ],
+        "successes": 0,
+        "repeats": 3,
+        "success_rate": 0.0,
+        "wilson95_descriptive": [
+          0,
+          0.561497
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 54.53,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 3,
+            "trace_sha256": "5cc26fd13987d89d1c8a524954da78957731f45ac1fc49fc857fc2c655bd8d97"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 48.118,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 3,
+            "trace_sha256": "890242b75bf962b8a9d6f2be3ad45a734fb7f4941a69c5aa40214a11fb40638a"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 46.485,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 3,
+            "trace_sha256": "f6f013edd659a5dcff4beab5e74127230b805ba377852a6b4414f8b7f875535a"
+          }
+        ]
+      },
+      {
+        "repairs": [
+          "s02",
+          "s04",
+          "s14"
+        ],
+        "successes": 3,
+        "repeats": 3,
+        "success_rate": 1.0,
+        "wilson95_descriptive": [
+          0.438503,
+          1
+        ],
+        "state": "SUCCESS",
+        "trials": [
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 0,
+            "leaf_baseline": [],
+            "span_count": 20,
+            "elapsed_ms": 52.177,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 3,
+            "trace_sha256": "58dc20767c732c3b2ac23f7a8968ea1819f7858bd9b443405b763bfa26a45b5f"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 0,
+            "leaf_baseline": [],
+            "span_count": 20,
+            "elapsed_ms": 44.934,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 3,
+            "trace_sha256": "6a1f2346a70615a6733e9bbc11271090d747b5cd34bc8a6dbe6776023c19a81c"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 0,
+            "leaf_baseline": [],
+            "span_count": 20,
+            "elapsed_ms": 44.058,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 3,
+            "trace_sha256": "93e9f3506e541e77173f7dcfae99ad9898848f23a7eb04de24ca298f55c3cf84"
+          }
+        ]
+      },
+      {
+        "repairs": [
+          "s02",
+          "s04",
+          "s14"
+        ],
+        "successes": 3,
+        "repeats": 3,
+        "success_rate": 1.0,
+        "wilson95_descriptive": [
+          0.438503,
+          1
+        ],
+        "state": "SUCCESS",
+        "trials": [
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 0,
+            "leaf_baseline": [],
+            "span_count": 20,
+            "elapsed_ms": 49.172,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 3,
+            "trace_sha256": "b2ad78105461d5b2bffcc20b615e107496bc01ce597f030bcbd1cdec7981d079"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 0,
+            "leaf_baseline": [],
+            "span_count": 20,
+            "elapsed_ms": 46.694,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 3,
+            "trace_sha256": "0829c7f2bc348c21289a47365e415d078f92bd5c2364c8db344265c78a3b5b23"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 0,
+            "leaf_baseline": [],
+            "span_count": 20,
+            "elapsed_ms": 33.158,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 3,
+            "trace_sha256": "16cc15a82facb399fc9d5d199ccf3422d94c40ab5cb1dd3a3a97e3fa7e3ad55a"
+          }
+        ]
+      },
+      {
+        "repairs": [
+          "s14",
+          "s04",
+          "s02"
+        ],
+        "successes": 0,
+        "repeats": 3,
+        "success_rate": 0.0,
+        "wilson95_descriptive": [
+          0,
+          0.561497
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 78.613,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 3,
+            "trace_sha256": "79ba3332228d50e04b7d7e6b38f2adfd37b15cacb32d1ff13318e85d6586de97"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 62.053,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 3,
+            "trace_sha256": "80336ad790515f5b6d8556be5cc5c56997459b7ca669e43ad857f31248ade7af"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 52.534,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 3,
+            "trace_sha256": "2c0d7573109825124290087558b6fa276f0d30e2d5ff2270021d01e026371922"
+          }
+        ]
+      },
+      {
+        "repairs": [
+          "s02",
+          "s04",
+          "s14",
+          "s07"
+        ],
+        "successes": 0,
+        "repeats": 3,
+        "success_rate": 0.0,
+        "wilson95_descriptive": [
+          0,
+          0.561497
+        ],
+        "state": "FAILURE",
+        "trials": [
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 86.353,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 4,
+            "trace_sha256": "b30a573929b2da03ee617ef6aab3ad7eb7c8747b1a9de1705aefdd34820867fd"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 50.204,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 4,
+            "trace_sha256": "171baf594b6cb3d949943e6a0e4141cc1ffaceeca8097af1013f2e2962daa930"
+          },
+          {
+            "complete": true,
+            "issues": [],
+            "failed_routes": 2,
+            "leaf_baseline": [
+              "s04",
+              "s14"
+            ],
+            "span_count": 20,
+            "elapsed_ms": 46.885,
+            "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+            "transition_count": 4,
+            "trace_sha256": "3349c7a1c61a7f73528037b63cb973f38d50c4cd3d7602f66f0a177df13322e9"
+          }
+        ]
+      }
+    ],
+    "ordering_scope": "Shortest distinct-action sequence in this four-transition registry after all shorter candidates failed, not a global recovery proof. Repeated actions and real systems not modeled."
+  }
+}

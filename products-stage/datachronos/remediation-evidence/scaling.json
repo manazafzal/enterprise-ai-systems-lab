@@ -1,0 +1,1961 @@
+{
+  "n_initial_synthetic_events": 10000,
+  "seed": 812,
+  "repeats": 3,
+  "independent_full_audit_all_modes": "PASS",
+  "workloads": [
+    {
+      "batch_size": 1,
+      "prior_history_depth": 0,
+      "summaries": {
+        "incremental_full": {
+          "median_ms": 248.095,
+          "raw_ms": [
+            254.366,
+            216.176,
+            248.095
+          ],
+          "audit_raw_ms": [
+            309.519,
+            324.517,
+            342.064
+          ],
+          "lock_wait_raw_ms": [
+            0.01,
+            0.013,
+            0.009
+          ],
+          "row_counts": [
+            2,
+            2,
+            2
+          ],
+          "storage_growth_pages": [
+            0,
+            0,
+            0
+          ]
+        },
+        "full_rebuild": {
+          "median_ms": 469.954,
+          "raw_ms": [
+            452.826,
+            469.954,
+            471.015
+          ],
+          "audit_raw_ms": [
+            301.337,
+            302.322,
+            342.87
+          ],
+          "lock_wait_raw_ms": [
+            0.012,
+            0.013,
+            0.011
+          ],
+          "row_counts": [
+            10001,
+            10001,
+            10001
+          ],
+          "storage_growth_pages": [
+            0,
+            0,
+            0
+          ]
+        },
+        "incremental_affected": {
+          "median_ms": 6.006,
+          "raw_ms": [
+            6.006,
+            5.265,
+            6.148
+          ],
+          "audit_raw_ms": [
+            283.115,
+            286.538,
+            318.397
+          ],
+          "lock_wait_raw_ms": [
+            0.009,
+            0.008,
+            0.008
+          ],
+          "row_counts": [
+            2,
+            2,
+            2
+          ],
+          "storage_growth_pages": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "observations": [
+        {
+          "mode": "incremental_affected",
+          "elapsed_ms": 6.006,
+          "audit_ms": 283.115,
+          "candidate": {
+            "event_rows_returned": 2,
+            "prior_feature_rows_returned": 90,
+            "impacted_features": 30,
+            "revised_features": 30,
+            "wall_ms": 2.394,
+            "python_peak_bytes": 27616
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.009,
+            "preflight_ms": 0.442,
+            "revision_write_ms": 0.075,
+            "candidate_ms": 2.394,
+            "account_digest_ms": 0.878,
+            "account_root_ms": 1.047,
+            "global_hashes_ms": 0.0,
+            "independent_oracle_ms": 0.944,
+            "receipt_commit_ms": 0.137,
+            "total_apply_ms": 5.974
+          },
+          "version": 1,
+          "commit_status": "AFFECTED_ACCOUNTS_VERIFIED_PENDING_FULL",
+          "before": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1380232
+          },
+          "after": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1458512
+          },
+          "source_hash": "7525b7d3069968ee5dbade3ac712bf85be2bec91e5340264bd64c184da40e339",
+          "feature_hash": "af8aecac26b298eec0863e32a73833e3f266e7ab5a9e5ba8767ff30cba3bb4bd"
+        },
+        {
+          "mode": "full_rebuild",
+          "elapsed_ms": 452.826,
+          "audit_ms": 301.337,
+          "candidate": {
+            "event_rows_returned": 10001,
+            "prior_feature_rows_returned": 10800,
+            "impacted_features": 30,
+            "revised_features": 30,
+            "wall_ms": 249.598,
+            "python_peak_bytes": 3455864
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.012,
+            "preflight_ms": 0.522,
+            "revision_write_ms": 0.095,
+            "candidate_ms": 249.598,
+            "account_digest_ms": 0.865,
+            "account_root_ms": 1.149,
+            "global_hashes_ms": 83.364,
+            "independent_oracle_ms": 115.512,
+            "receipt_commit_ms": 0.187,
+            "total_apply_ms": 451.358
+          },
+          "version": 1,
+          "commit_status": "VERIFIED",
+          "before": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1380232
+          },
+          "after": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1458512
+          },
+          "source_hash": "7525b7d3069968ee5dbade3ac712bf85be2bec91e5340264bd64c184da40e339",
+          "feature_hash": "af8aecac26b298eec0863e32a73833e3f266e7ab5a9e5ba8767ff30cba3bb4bd"
+        },
+        {
+          "mode": "incremental_full",
+          "elapsed_ms": 254.366,
+          "audit_ms": 309.519,
+          "candidate": {
+            "event_rows_returned": 2,
+            "prior_feature_rows_returned": 90,
+            "impacted_features": 30,
+            "revised_features": 30,
+            "wall_ms": 2.784,
+            "python_peak_bytes": 16504
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.01,
+            "preflight_ms": 0.457,
+            "revision_write_ms": 0.091,
+            "candidate_ms": 2.784,
+            "account_digest_ms": 1.119,
+            "account_root_ms": 1.741,
+            "global_hashes_ms": 112.743,
+            "independent_oracle_ms": 132.994,
+            "receipt_commit_ms": 0.282,
+            "total_apply_ms": 252.276
+          },
+          "version": 1,
+          "commit_status": "VERIFIED",
+          "before": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1380232
+          },
+          "after": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1458512
+          },
+          "source_hash": "7525b7d3069968ee5dbade3ac712bf85be2bec91e5340264bd64c184da40e339",
+          "feature_hash": "af8aecac26b298eec0863e32a73833e3f266e7ab5a9e5ba8767ff30cba3bb4bd"
+        },
+        {
+          "mode": "full_rebuild",
+          "elapsed_ms": 469.954,
+          "audit_ms": 302.322,
+          "candidate": {
+            "event_rows_returned": 10001,
+            "prior_feature_rows_returned": 10800,
+            "impacted_features": 30,
+            "revised_features": 30,
+            "wall_ms": 228.916,
+            "python_peak_bytes": 3219760
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.013,
+            "preflight_ms": 0.464,
+            "revision_write_ms": 0.092,
+            "candidate_ms": 228.916,
+            "account_digest_ms": 1.239,
+            "account_root_ms": 1.716,
+            "global_hashes_ms": 113.836,
+            "independent_oracle_ms": 121.222,
+            "receipt_commit_ms": 0.29,
+            "total_apply_ms": 467.875
+          },
+          "version": 1,
+          "commit_status": "VERIFIED",
+          "before": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1380232
+          },
+          "after": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1458512
+          },
+          "source_hash": "7525b7d3069968ee5dbade3ac712bf85be2bec91e5340264bd64c184da40e339",
+          "feature_hash": "af8aecac26b298eec0863e32a73833e3f266e7ab5a9e5ba8767ff30cba3bb4bd"
+        },
+        {
+          "mode": "incremental_affected",
+          "elapsed_ms": 5.265,
+          "audit_ms": 286.538,
+          "candidate": {
+            "event_rows_returned": 2,
+            "prior_feature_rows_returned": 90,
+            "impacted_features": 30,
+            "revised_features": 30,
+            "wall_ms": 1.839,
+            "python_peak_bytes": 16504
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.008,
+            "preflight_ms": 0.454,
+            "revision_write_ms": 0.077,
+            "candidate_ms": 1.839,
+            "account_digest_ms": 0.686,
+            "account_root_ms": 1.097,
+            "global_hashes_ms": 0.0,
+            "independent_oracle_ms": 0.895,
+            "receipt_commit_ms": 0.141,
+            "total_apply_ms": 5.231
+          },
+          "version": 1,
+          "commit_status": "AFFECTED_ACCOUNTS_VERIFIED_PENDING_FULL",
+          "before": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1380232
+          },
+          "after": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1458512
+          },
+          "source_hash": "7525b7d3069968ee5dbade3ac712bf85be2bec91e5340264bd64c184da40e339",
+          "feature_hash": "af8aecac26b298eec0863e32a73833e3f266e7ab5a9e5ba8767ff30cba3bb4bd"
+        },
+        {
+          "mode": "incremental_full",
+          "elapsed_ms": 216.176,
+          "audit_ms": 324.517,
+          "candidate": {
+            "event_rows_returned": 2,
+            "prior_feature_rows_returned": 90,
+            "impacted_features": 30,
+            "revised_features": 30,
+            "wall_ms": 2.887,
+            "python_peak_bytes": 28032
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.013,
+            "preflight_ms": 0.574,
+            "revision_write_ms": 0.105,
+            "candidate_ms": 2.887,
+            "account_digest_ms": 1.088,
+            "account_root_ms": 1.06,
+            "global_hashes_ms": 93.947,
+            "independent_oracle_ms": 114.624,
+            "receipt_commit_ms": 0.28,
+            "total_apply_ms": 214.627
+          },
+          "version": 1,
+          "commit_status": "VERIFIED",
+          "before": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1380232
+          },
+          "after": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1458512
+          },
+          "source_hash": "7525b7d3069968ee5dbade3ac712bf85be2bec91e5340264bd64c184da40e339",
+          "feature_hash": "af8aecac26b298eec0863e32a73833e3f266e7ab5a9e5ba8767ff30cba3bb4bd"
+        },
+        {
+          "mode": "full_rebuild",
+          "elapsed_ms": 471.015,
+          "audit_ms": 342.87,
+          "candidate": {
+            "event_rows_returned": 10001,
+            "prior_feature_rows_returned": 10800,
+            "impacted_features": 30,
+            "revised_features": 30,
+            "wall_ms": 228.031,
+            "python_peak_bytes": 3455864
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.011,
+            "preflight_ms": 0.58,
+            "revision_write_ms": 0.096,
+            "candidate_ms": 228.031,
+            "account_digest_ms": 1.505,
+            "account_root_ms": 1.667,
+            "global_hashes_ms": 112.97,
+            "independent_oracle_ms": 123.83,
+            "receipt_commit_ms": 0.284,
+            "total_apply_ms": 469.055
+          },
+          "version": 1,
+          "commit_status": "VERIFIED",
+          "before": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1380232
+          },
+          "after": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1458512
+          },
+          "source_hash": "7525b7d3069968ee5dbade3ac712bf85be2bec91e5340264bd64c184da40e339",
+          "feature_hash": "af8aecac26b298eec0863e32a73833e3f266e7ab5a9e5ba8767ff30cba3bb4bd"
+        },
+        {
+          "mode": "incremental_full",
+          "elapsed_ms": 248.095,
+          "audit_ms": 342.064,
+          "candidate": {
+            "event_rows_returned": 2,
+            "prior_feature_rows_returned": 90,
+            "impacted_features": 30,
+            "revised_features": 30,
+            "wall_ms": 2.807,
+            "python_peak_bytes": 16504
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.009,
+            "preflight_ms": 0.528,
+            "revision_write_ms": 0.093,
+            "candidate_ms": 2.807,
+            "account_digest_ms": 1.134,
+            "account_root_ms": 1.713,
+            "global_hashes_ms": 114.439,
+            "independent_oracle_ms": 125.103,
+            "receipt_commit_ms": 0.317,
+            "total_apply_ms": 246.208
+          },
+          "version": 1,
+          "commit_status": "VERIFIED",
+          "before": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1380232
+          },
+          "after": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1458512
+          },
+          "source_hash": "7525b7d3069968ee5dbade3ac712bf85be2bec91e5340264bd64c184da40e339",
+          "feature_hash": "af8aecac26b298eec0863e32a73833e3f266e7ab5a9e5ba8767ff30cba3bb4bd"
+        },
+        {
+          "mode": "incremental_affected",
+          "elapsed_ms": 6.148,
+          "audit_ms": 318.397,
+          "candidate": {
+            "event_rows_returned": 2,
+            "prior_feature_rows_returned": 90,
+            "impacted_features": 30,
+            "revised_features": 30,
+            "wall_ms": 1.899,
+            "python_peak_bytes": 16504
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.008,
+            "preflight_ms": 0.344,
+            "revision_write_ms": 0.076,
+            "candidate_ms": 1.899,
+            "account_digest_ms": 1.022,
+            "account_root_ms": 1.043,
+            "global_hashes_ms": 0.0,
+            "independent_oracle_ms": 0.702,
+            "receipt_commit_ms": 0.982,
+            "total_apply_ms": 6.112
+          },
+          "version": 1,
+          "commit_status": "AFFECTED_ACCOUNTS_VERIFIED_PENDING_FULL",
+          "before": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1380232
+          },
+          "after": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1458512
+          },
+          "source_hash": "7525b7d3069968ee5dbade3ac712bf85be2bec91e5340264bd64c184da40e339",
+          "feature_hash": "af8aecac26b298eec0863e32a73833e3f266e7ab5a9e5ba8767ff30cba3bb4bd"
+        }
+      ]
+    },
+    {
+      "batch_size": 1,
+      "prior_history_depth": 5,
+      "summaries": {
+        "incremental_full": {
+          "median_ms": 249.893,
+          "raw_ms": [
+            246.467,
+            249.893,
+            251.405
+          ],
+          "audit_raw_ms": [
+            261.011,
+            344.542,
+            344.879
+          ],
+          "lock_wait_raw_ms": [
+            0.007,
+            0.005,
+            0.006
+          ],
+          "row_counts": [
+            7,
+            7,
+            7
+          ],
+          "storage_growth_pages": [
+            0,
+            0,
+            0
+          ]
+        },
+        "full_rebuild": {
+          "median_ms": 418.794,
+          "raw_ms": [
+            418.794,
+            323.987,
+            519.345
+          ],
+          "audit_raw_ms": [
+            343.968,
+            241.756,
+            303.627
+          ],
+          "lock_wait_raw_ms": [
+            0.007,
+            0.005,
+            0.005
+          ],
+          "row_counts": [
+            10026,
+            10026,
+            10026
+          ],
+          "storage_growth_pages": [
+            0,
+            0,
+            0
+          ]
+        },
+        "incremental_affected": {
+          "median_ms": 5.266,
+          "raw_ms": [
+            5.266,
+            5.254,
+            7.38
+          ],
+          "audit_raw_ms": [
+            285.213,
+            464.004,
+            433.764
+          ],
+          "lock_wait_raw_ms": [
+            0.008,
+            0.004,
+            0.006
+          ],
+          "row_counts": [
+            7,
+            7,
+            7
+          ],
+          "storage_growth_pages": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "observations": [
+        {
+          "mode": "incremental_affected",
+          "elapsed_ms": 5.266,
+          "audit_ms": 285.213,
+          "candidate": {
+            "event_rows_returned": 7,
+            "prior_feature_rows_returned": 90,
+            "impacted_features": 30,
+            "revised_features": 30,
+            "wall_ms": 2.069,
+            "python_peak_bytes": 16568
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.008,
+            "preflight_ms": 0.339,
+            "revision_write_ms": 0.041,
+            "candidate_ms": 2.069,
+            "account_digest_ms": 0.847,
+            "account_root_ms": 1.195,
+            "global_hashes_ms": 0.0,
+            "independent_oracle_ms": 0.594,
+            "receipt_commit_ms": 0.114,
+            "total_apply_ms": 5.235
+          },
+          "version": 6,
+          "commit_status": "AFFECTED_ACCOUNTS_VERIFIED_PENDING_FULL",
+          "before": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2088872
+          },
+          "after": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2191872
+          },
+          "source_hash": "a475f857eef75976b1d3b051edc5d027ea32ff035ae7181c3a2625bc9ddd8dff",
+          "feature_hash": "f18a91ab6471569fbaa0cbb6ddafec948c16493984e3546c6399dae9e7730584"
+        },
+        {
+          "mode": "full_rebuild",
+          "elapsed_ms": 418.794,
+          "audit_ms": 343.968,
+          "candidate": {
+            "event_rows_returned": 10026,
+            "prior_feature_rows_returned": 10800,
+            "impacted_features": 30,
+            "revised_features": 30,
+            "wall_ms": 155.498,
+            "python_peak_bytes": 3219904
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.007,
+            "preflight_ms": 0.264,
+            "revision_write_ms": 0.038,
+            "candidate_ms": 155.498,
+            "account_digest_ms": 1.34,
+            "account_root_ms": 1.861,
+            "global_hashes_ms": 130.401,
+            "independent_oracle_ms": 127.124,
+            "receipt_commit_ms": 0.22,
+            "total_apply_ms": 416.814
+          },
+          "version": 6,
+          "commit_status": "VERIFIED",
+          "before": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2088872
+          },
+          "after": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2191872
+          },
+          "source_hash": "a475f857eef75976b1d3b051edc5d027ea32ff035ae7181c3a2625bc9ddd8dff",
+          "feature_hash": "f18a91ab6471569fbaa0cbb6ddafec948c16493984e3546c6399dae9e7730584"
+        },
+        {
+          "mode": "incremental_full",
+          "elapsed_ms": 246.467,
+          "audit_ms": 261.011,
+          "candidate": {
+            "event_rows_returned": 7,
+            "prior_feature_rows_returned": 90,
+            "impacted_features": 30,
+            "revised_features": 30,
+            "wall_ms": 2.607,
+            "python_peak_bytes": 16568
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.007,
+            "preflight_ms": 0.456,
+            "revision_write_ms": 0.055,
+            "candidate_ms": 2.607,
+            "account_digest_ms": 0.893,
+            "account_root_ms": 1.402,
+            "global_hashes_ms": 122.756,
+            "independent_oracle_ms": 116.42,
+            "receipt_commit_ms": 0.17,
+            "total_apply_ms": 244.809
+          },
+          "version": 6,
+          "commit_status": "VERIFIED",
+          "before": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2088872
+          },
+          "after": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2191872
+          },
+          "source_hash": "a475f857eef75976b1d3b051edc5d027ea32ff035ae7181c3a2625bc9ddd8dff",
+          "feature_hash": "f18a91ab6471569fbaa0cbb6ddafec948c16493984e3546c6399dae9e7730584"
+        },
+        {
+          "mode": "full_rebuild",
+          "elapsed_ms": 323.987,
+          "audit_ms": 241.756,
+          "candidate": {
+            "event_rows_returned": 10026,
+            "prior_feature_rows_returned": 10800,
+            "impacted_features": 30,
+            "revised_features": 30,
+            "wall_ms": 145.191,
+            "python_peak_bytes": 3219904
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.005,
+            "preflight_ms": 0.252,
+            "revision_write_ms": 0.104,
+            "candidate_ms": 145.191,
+            "account_digest_ms": 1.654,
+            "account_root_ms": 1.352,
+            "global_hashes_ms": 89.382,
+            "independent_oracle_ms": 84.519,
+            "receipt_commit_ms": 0.169,
+            "total_apply_ms": 322.683
+          },
+          "version": 6,
+          "commit_status": "VERIFIED",
+          "before": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2088872
+          },
+          "after": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2191872
+          },
+          "source_hash": "a475f857eef75976b1d3b051edc5d027ea32ff035ae7181c3a2625bc9ddd8dff",
+          "feature_hash": "f18a91ab6471569fbaa0cbb6ddafec948c16493984e3546c6399dae9e7730584"
+        },
+        {
+          "mode": "incremental_affected",
+          "elapsed_ms": 5.254,
+          "audit_ms": 464.004,
+          "candidate": {
+            "event_rows_returned": 7,
+            "prior_feature_rows_returned": 90,
+            "impacted_features": 30,
+            "revised_features": 30,
+            "wall_ms": 1.964,
+            "python_peak_bytes": 16568
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.004,
+            "preflight_ms": 0.396,
+            "revision_write_ms": 0.04,
+            "candidate_ms": 1.964,
+            "account_digest_ms": 0.776,
+            "account_root_ms": 1.234,
+            "global_hashes_ms": 0.0,
+            "independent_oracle_ms": 0.567,
+            "receipt_commit_ms": 0.202,
+            "total_apply_ms": 5.22
+          },
+          "version": 6,
+          "commit_status": "AFFECTED_ACCOUNTS_VERIFIED_PENDING_FULL",
+          "before": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2088872
+          },
+          "after": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2191872
+          },
+          "source_hash": "a475f857eef75976b1d3b051edc5d027ea32ff035ae7181c3a2625bc9ddd8dff",
+          "feature_hash": "f18a91ab6471569fbaa0cbb6ddafec948c16493984e3546c6399dae9e7730584"
+        },
+        {
+          "mode": "incremental_full",
+          "elapsed_ms": 249.893,
+          "audit_ms": 344.542,
+          "candidate": {
+            "event_rows_returned": 7,
+            "prior_feature_rows_returned": 90,
+            "impacted_features": 30,
+            "revised_features": 30,
+            "wall_ms": 2.708,
+            "python_peak_bytes": 16568
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.005,
+            "preflight_ms": 0.357,
+            "revision_write_ms": 0.048,
+            "candidate_ms": 2.708,
+            "account_digest_ms": 1.201,
+            "account_root_ms": 1.862,
+            "global_hashes_ms": 114.101,
+            "independent_oracle_ms": 127.352,
+            "receipt_commit_ms": 0.241,
+            "total_apply_ms": 247.917
+          },
+          "version": 6,
+          "commit_status": "VERIFIED",
+          "before": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2088872
+          },
+          "after": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2191872
+          },
+          "source_hash": "a475f857eef75976b1d3b051edc5d027ea32ff035ae7181c3a2625bc9ddd8dff",
+          "feature_hash": "f18a91ab6471569fbaa0cbb6ddafec948c16493984e3546c6399dae9e7730584"
+        },
+        {
+          "mode": "full_rebuild",
+          "elapsed_ms": 519.345,
+          "audit_ms": 303.627,
+          "candidate": {
+            "event_rows_returned": 10026,
+            "prior_feature_rows_returned": 10800,
+            "impacted_features": 30,
+            "revised_features": 30,
+            "wall_ms": 166.061,
+            "python_peak_bytes": 3219904
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.005,
+            "preflight_ms": 0.257,
+            "revision_write_ms": 0.04,
+            "candidate_ms": 166.061,
+            "account_digest_ms": 1.757,
+            "account_root_ms": 1.492,
+            "global_hashes_ms": 133.585,
+            "independent_oracle_ms": 204.319,
+            "receipt_commit_ms": 3.652,
+            "total_apply_ms": 511.409
+          },
+          "version": 6,
+          "commit_status": "VERIFIED",
+          "before": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2088872
+          },
+          "after": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2191872
+          },
+          "source_hash": "a475f857eef75976b1d3b051edc5d027ea32ff035ae7181c3a2625bc9ddd8dff",
+          "feature_hash": "f18a91ab6471569fbaa0cbb6ddafec948c16493984e3546c6399dae9e7730584"
+        },
+        {
+          "mode": "incremental_full",
+          "elapsed_ms": 251.405,
+          "audit_ms": 344.879,
+          "candidate": {
+            "event_rows_returned": 7,
+            "prior_feature_rows_returned": 90,
+            "impacted_features": 30,
+            "revised_features": 30,
+            "wall_ms": 2.752,
+            "python_peak_bytes": 16568
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.006,
+            "preflight_ms": 0.416,
+            "revision_write_ms": 0.049,
+            "candidate_ms": 2.752,
+            "account_digest_ms": 1.287,
+            "account_root_ms": 1.902,
+            "global_hashes_ms": 113.934,
+            "independent_oracle_ms": 128.521,
+            "receipt_commit_ms": 0.507,
+            "total_apply_ms": 249.425
+          },
+          "version": 6,
+          "commit_status": "VERIFIED",
+          "before": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2088872
+          },
+          "after": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2191872
+          },
+          "source_hash": "a475f857eef75976b1d3b051edc5d027ea32ff035ae7181c3a2625bc9ddd8dff",
+          "feature_hash": "f18a91ab6471569fbaa0cbb6ddafec948c16493984e3546c6399dae9e7730584"
+        },
+        {
+          "mode": "incremental_affected",
+          "elapsed_ms": 7.38,
+          "audit_ms": 433.764,
+          "candidate": {
+            "event_rows_returned": 7,
+            "prior_feature_rows_returned": 90,
+            "impacted_features": 30,
+            "revised_features": 30,
+            "wall_ms": 2.615,
+            "python_peak_bytes": 16568
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.006,
+            "preflight_ms": 0.416,
+            "revision_write_ms": 0.048,
+            "candidate_ms": 2.615,
+            "account_digest_ms": 1.293,
+            "account_root_ms": 1.803,
+            "global_hashes_ms": 0.0,
+            "independent_oracle_ms": 0.871,
+            "receipt_commit_ms": 0.255,
+            "total_apply_ms": 7.338
+          },
+          "version": 6,
+          "commit_status": "AFFECTED_ACCOUNTS_VERIFIED_PENDING_FULL",
+          "before": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2088872
+          },
+          "after": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2191872
+          },
+          "source_hash": "a475f857eef75976b1d3b051edc5d027ea32ff035ae7181c3a2625bc9ddd8dff",
+          "feature_hash": "f18a91ab6471569fbaa0cbb6ddafec948c16493984e3546c6399dae9e7730584"
+        }
+      ]
+    },
+    {
+      "batch_size": 100,
+      "prior_history_depth": 0,
+      "summaries": {
+        "incremental_full": {
+          "median_ms": 789.149,
+          "raw_ms": [
+            789.149,
+            689.142,
+            1538.16
+          ],
+          "audit_raw_ms": [
+            297.932,
+            373.51,
+            541.524
+          ],
+          "lock_wait_raw_ms": [
+            0.009,
+            0.011,
+            0.012
+          ],
+          "row_counts": [
+            195,
+            195,
+            195
+          ],
+          "storage_growth_pages": [
+            40,
+            40,
+            40
+          ]
+        },
+        "full_rebuild": {
+          "median_ms": 652.238,
+          "raw_ms": [
+            1182.271,
+            582.762,
+            652.238
+          ],
+          "audit_raw_ms": [
+            380.182,
+            353.239,
+            431.19
+          ],
+          "lock_wait_raw_ms": [
+            0.009,
+            0.008,
+            0.014
+          ],
+          "row_counts": [
+            10100,
+            10100,
+            10100
+          ],
+          "storage_growth_pages": [
+            39,
+            39,
+            39
+          ]
+        },
+        "incremental_affected": {
+          "median_ms": 591.733,
+          "raw_ms": [
+            591.733,
+            528.041,
+            833.841
+          ],
+          "audit_raw_ms": [
+            358.895,
+            395.317,
+            607.508
+          ],
+          "lock_wait_raw_ms": [
+            0.017,
+            0.007,
+            0.017
+          ],
+          "row_counts": [
+            195,
+            195,
+            195
+          ],
+          "storage_growth_pages": [
+            40,
+            40,
+            40
+          ]
+        }
+      },
+      "observations": [
+        {
+          "mode": "incremental_affected",
+          "elapsed_ms": 591.733,
+          "audit_ms": 358.895,
+          "candidate": {
+            "event_rows_returned": 195,
+            "prior_feature_rows_returned": 9000,
+            "impacted_features": 2565,
+            "revised_features": 2565,
+            "wall_ms": 388.658,
+            "python_peak_bytes": 1817852
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.017,
+            "preflight_ms": 7.712,
+            "revision_write_ms": 3.301,
+            "candidate_ms": 388.658,
+            "account_digest_ms": 122.087,
+            "account_root_ms": 2.053,
+            "global_hashes_ms": 0.0,
+            "independent_oracle_ms": 62.617,
+            "receipt_commit_ms": 2.545,
+            "total_apply_ms": 589.083
+          },
+          "version": 1,
+          "commit_status": "AFFECTED_ACCOUNTS_VERIFIED_PENDING_FULL",
+          "before": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1380232
+          },
+          "after": {
+            "pages": 375,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2344312
+          },
+          "source_hash": "709c4128d47627fdb1c2f46976e700a3fcca4109c53355e964febe519a775572",
+          "feature_hash": "7bfc4c64e78345434805985a4eca45d011eb485a1e7bcf9c65eecd16f14aea7e"
+        },
+        {
+          "mode": "full_rebuild",
+          "elapsed_ms": 1182.271,
+          "audit_ms": 380.182,
+          "candidate": {
+            "event_rows_returned": 10100,
+            "prior_feature_rows_returned": 10800,
+            "impacted_features": 2565,
+            "revised_features": 2565,
+            "wall_ms": 303.148,
+            "python_peak_bytes": 3481104
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.009,
+            "preflight_ms": 6.856,
+            "revision_write_ms": 2.063,
+            "candidate_ms": 303.148,
+            "account_digest_ms": 135.036,
+            "account_root_ms": 10.429,
+            "global_hashes_ms": 437.353,
+            "independent_oracle_ms": 277.646,
+            "receipt_commit_ms": 5.882,
+            "total_apply_ms": 1178.51
+          },
+          "version": 1,
+          "commit_status": "VERIFIED",
+          "before": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1380232
+          },
+          "after": {
+            "pages": 374,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2340192
+          },
+          "source_hash": "709c4128d47627fdb1c2f46976e700a3fcca4109c53355e964febe519a775572",
+          "feature_hash": "7bfc4c64e78345434805985a4eca45d011eb485a1e7bcf9c65eecd16f14aea7e"
+        },
+        {
+          "mode": "incremental_full",
+          "elapsed_ms": 789.149,
+          "audit_ms": 297.932,
+          "candidate": {
+            "event_rows_returned": 195,
+            "prior_feature_rows_returned": 9000,
+            "impacted_features": 2565,
+            "revised_features": 2565,
+            "wall_ms": 425.594,
+            "python_peak_bytes": 1818148
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.009,
+            "preflight_ms": 6.793,
+            "revision_write_ms": 1.974,
+            "candidate_ms": 425.594,
+            "account_digest_ms": 107.932,
+            "account_root_ms": 2.042,
+            "global_hashes_ms": 115.939,
+            "independent_oracle_ms": 121.465,
+            "receipt_commit_ms": 4.245,
+            "total_apply_ms": 786.08
+          },
+          "version": 1,
+          "commit_status": "VERIFIED",
+          "before": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1380232
+          },
+          "after": {
+            "pages": 375,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2344312
+          },
+          "source_hash": "709c4128d47627fdb1c2f46976e700a3fcca4109c53355e964febe519a775572",
+          "feature_hash": "7bfc4c64e78345434805985a4eca45d011eb485a1e7bcf9c65eecd16f14aea7e"
+        },
+        {
+          "mode": "full_rebuild",
+          "elapsed_ms": 582.762,
+          "audit_ms": 353.239,
+          "candidate": {
+            "event_rows_returned": 10100,
+            "prior_feature_rows_returned": 10800,
+            "impacted_features": 2565,
+            "revised_features": 2565,
+            "wall_ms": 216.293,
+            "python_peak_bytes": 3481104
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.008,
+            "preflight_ms": 4.878,
+            "revision_write_ms": 2.343,
+            "candidate_ms": 216.293,
+            "account_digest_ms": 106.047,
+            "account_root_ms": 2.083,
+            "global_hashes_ms": 117.445,
+            "independent_oracle_ms": 127.59,
+            "receipt_commit_ms": 2.487,
+            "total_apply_ms": 579.24
+          },
+          "version": 1,
+          "commit_status": "VERIFIED",
+          "before": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1380232
+          },
+          "after": {
+            "pages": 374,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2340192
+          },
+          "source_hash": "709c4128d47627fdb1c2f46976e700a3fcca4109c53355e964febe519a775572",
+          "feature_hash": "7bfc4c64e78345434805985a4eca45d011eb485a1e7bcf9c65eecd16f14aea7e"
+        },
+        {
+          "mode": "incremental_affected",
+          "elapsed_ms": 528.041,
+          "audit_ms": 395.317,
+          "candidate": {
+            "event_rows_returned": 195,
+            "prior_feature_rows_returned": 9000,
+            "impacted_features": 2565,
+            "revised_features": 2565,
+            "wall_ms": 316.676,
+            "python_peak_bytes": 1817852
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.007,
+            "preflight_ms": 4.96,
+            "revision_write_ms": 3.469,
+            "candidate_ms": 316.676,
+            "account_digest_ms": 119.329,
+            "account_root_ms": 2.314,
+            "global_hashes_ms": 0.0,
+            "independent_oracle_ms": 75.935,
+            "receipt_commit_ms": 2.447,
+            "total_apply_ms": 525.194
+          },
+          "version": 1,
+          "commit_status": "AFFECTED_ACCOUNTS_VERIFIED_PENDING_FULL",
+          "before": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1380232
+          },
+          "after": {
+            "pages": 375,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2344312
+          },
+          "source_hash": "709c4128d47627fdb1c2f46976e700a3fcca4109c53355e964febe519a775572",
+          "feature_hash": "7bfc4c64e78345434805985a4eca45d011eb485a1e7bcf9c65eecd16f14aea7e"
+        },
+        {
+          "mode": "incremental_full",
+          "elapsed_ms": 689.142,
+          "audit_ms": 373.51,
+          "candidate": {
+            "event_rows_returned": 195,
+            "prior_feature_rows_returned": 9000,
+            "impacted_features": 2565,
+            "revised_features": 2565,
+            "wall_ms": 319.954,
+            "python_peak_bytes": 1817852
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.011,
+            "preflight_ms": 5.325,
+            "revision_write_ms": 2.278,
+            "candidate_ms": 319.954,
+            "account_digest_ms": 109.256,
+            "account_root_ms": 2.038,
+            "global_hashes_ms": 117.088,
+            "independent_oracle_ms": 127.316,
+            "receipt_commit_ms": 2.425,
+            "total_apply_ms": 685.768
+          },
+          "version": 1,
+          "commit_status": "VERIFIED",
+          "before": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1380232
+          },
+          "after": {
+            "pages": 375,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2344312
+          },
+          "source_hash": "709c4128d47627fdb1c2f46976e700a3fcca4109c53355e964febe519a775572",
+          "feature_hash": "7bfc4c64e78345434805985a4eca45d011eb485a1e7bcf9c65eecd16f14aea7e"
+        },
+        {
+          "mode": "full_rebuild",
+          "elapsed_ms": 652.238,
+          "audit_ms": 431.19,
+          "candidate": {
+            "event_rows_returned": 10100,
+            "prior_feature_rows_returned": 10800,
+            "impacted_features": 2565,
+            "revised_features": 2565,
+            "wall_ms": 307.219,
+            "python_peak_bytes": 3481104
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.014,
+            "preflight_ms": 9.018,
+            "revision_write_ms": 2.479,
+            "candidate_ms": 307.219,
+            "account_digest_ms": 126.314,
+            "account_root_ms": 2.326,
+            "global_hashes_ms": 115.033,
+            "independent_oracle_ms": 84.326,
+            "receipt_commit_ms": 1.73,
+            "total_apply_ms": 648.534
+          },
+          "version": 1,
+          "commit_status": "VERIFIED",
+          "before": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1380232
+          },
+          "after": {
+            "pages": 374,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2340192
+          },
+          "source_hash": "709c4128d47627fdb1c2f46976e700a3fcca4109c53355e964febe519a775572",
+          "feature_hash": "7bfc4c64e78345434805985a4eca45d011eb485a1e7bcf9c65eecd16f14aea7e"
+        },
+        {
+          "mode": "incremental_full",
+          "elapsed_ms": 1538.16,
+          "audit_ms": 541.524,
+          "candidate": {
+            "event_rows_returned": 195,
+            "prior_feature_rows_returned": 9000,
+            "impacted_features": 2565,
+            "revised_features": 2565,
+            "wall_ms": 385.647,
+            "python_peak_bytes": 1961716
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.012,
+            "preflight_ms": 7.443,
+            "revision_write_ms": 2.253,
+            "candidate_ms": 385.647,
+            "account_digest_ms": 697.808,
+            "account_root_ms": 34.622,
+            "global_hashes_ms": 257.983,
+            "independent_oracle_ms": 145.001,
+            "receipt_commit_ms": 3.325,
+            "total_apply_ms": 1534.169
+          },
+          "version": 1,
+          "commit_status": "VERIFIED",
+          "before": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1380232
+          },
+          "after": {
+            "pages": 375,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2344312
+          },
+          "source_hash": "709c4128d47627fdb1c2f46976e700a3fcca4109c53355e964febe519a775572",
+          "feature_hash": "7bfc4c64e78345434805985a4eca45d011eb485a1e7bcf9c65eecd16f14aea7e"
+        },
+        {
+          "mode": "incremental_affected",
+          "elapsed_ms": 833.841,
+          "audit_ms": 607.508,
+          "candidate": {
+            "event_rows_returned": 195,
+            "prior_feature_rows_returned": 9000,
+            "impacted_features": 2565,
+            "revised_features": 2565,
+            "wall_ms": 537.323,
+            "python_peak_bytes": 1817852
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.017,
+            "preflight_ms": 7.172,
+            "revision_write_ms": 2.244,
+            "candidate_ms": 537.323,
+            "account_digest_ms": 164.846,
+            "account_root_ms": 2.878,
+            "global_hashes_ms": 0.0,
+            "independent_oracle_ms": 109.858,
+            "receipt_commit_ms": 4.143,
+            "total_apply_ms": 828.553
+          },
+          "version": 1,
+          "commit_status": "AFFECTED_ACCOUNTS_VERIFIED_PENDING_FULL",
+          "before": {
+            "pages": 335,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 1380232
+          },
+          "after": {
+            "pages": 375,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2344312
+          },
+          "source_hash": "709c4128d47627fdb1c2f46976e700a3fcca4109c53355e964febe519a775572",
+          "feature_hash": "7bfc4c64e78345434805985a4eca45d011eb485a1e7bcf9c65eecd16f14aea7e"
+        }
+      ]
+    },
+    {
+      "batch_size": 100,
+      "prior_history_depth": 5,
+      "summaries": {
+        "incremental_full": {
+          "median_ms": 834.455,
+          "raw_ms": [
+            834.455,
+            486.386,
+            968.476
+          ],
+          "audit_raw_ms": [
+            436.431,
+            359.162,
+            354.007
+          ],
+          "lock_wait_raw_ms": [
+            0.008,
+            0.006,
+            0.009
+          ],
+          "row_counts": [
+            220,
+            220,
+            220
+          ],
+          "storage_growth_pages": [
+            47,
+            47,
+            47
+          ]
+        },
+        "full_rebuild": {
+          "median_ms": 803.78,
+          "raw_ms": [
+            888.824,
+            803.78,
+            417.238
+          ],
+          "audit_raw_ms": [
+            634.717,
+            375.0,
+            241.133
+          ],
+          "lock_wait_raw_ms": [
+            0.008,
+            0.004,
+            0.006
+          ],
+          "row_counts": [
+            10125,
+            10125,
+            10125
+          ],
+          "storage_growth_pages": [
+            47,
+            47,
+            47
+          ]
+        },
+        "incremental_affected": {
+          "median_ms": 563.584,
+          "raw_ms": [
+            938.883,
+            541.6,
+            563.584
+          ],
+          "audit_raw_ms": [
+            515.079,
+            271.773,
+            410.52
+          ],
+          "lock_wait_raw_ms": [
+            0.012,
+            0.009,
+            0.008
+          ],
+          "row_counts": [
+            220,
+            220,
+            220
+          ],
+          "storage_growth_pages": [
+            47,
+            47,
+            47
+          ]
+        }
+      },
+      "observations": [
+        {
+          "mode": "incremental_affected",
+          "elapsed_ms": 938.883,
+          "audit_ms": 515.079,
+          "candidate": {
+            "event_rows_returned": 220,
+            "prior_feature_rows_returned": 9000,
+            "impacted_features": 2565,
+            "revised_features": 2565,
+            "wall_ms": 653.511,
+            "python_peak_bytes": 1817556
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.012,
+            "preflight_ms": 57.675,
+            "revision_write_ms": 12.587,
+            "candidate_ms": 653.511,
+            "account_digest_ms": 121.578,
+            "account_root_ms": 2.211,
+            "global_hashes_ms": 0.0,
+            "independent_oracle_ms": 78.397,
+            "receipt_commit_ms": 5.292,
+            "total_apply_ms": 931.342
+          },
+          "version": 6,
+          "commit_status": "AFFECTED_ACCOUNTS_VERIFIED_PENDING_FULL",
+          "before": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2088872
+          },
+          "after": {
+            "pages": 400,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 3131232
+          },
+          "source_hash": "693f3f1a342dca24e41e239cd3f4f41c4b4f7b06e97d241682e703962fd7b559",
+          "feature_hash": "2c867aa50019d33a92693d550e40e15ef7ad8a651d317b9fe85c7a0bd95f9f7b"
+        },
+        {
+          "mode": "full_rebuild",
+          "elapsed_ms": 888.824,
+          "audit_ms": 634.717,
+          "candidate": {
+            "event_rows_returned": 10125,
+            "prior_feature_rows_returned": 10800,
+            "impacted_features": 2565,
+            "revised_features": 2565,
+            "wall_ms": 357.258,
+            "python_peak_bytes": 3481504
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.008,
+            "preflight_ms": 10.529,
+            "revision_write_ms": 3.15,
+            "candidate_ms": 357.258,
+            "account_digest_ms": 133.271,
+            "account_root_ms": 2.852,
+            "global_hashes_ms": 165.768,
+            "independent_oracle_ms": 206.729,
+            "receipt_commit_ms": 3.972,
+            "total_apply_ms": 883.631
+          },
+          "version": 6,
+          "commit_status": "VERIFIED",
+          "before": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2088872
+          },
+          "after": {
+            "pages": 400,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 3131232
+          },
+          "source_hash": "693f3f1a342dca24e41e239cd3f4f41c4b4f7b06e97d241682e703962fd7b559",
+          "feature_hash": "2c867aa50019d33a92693d550e40e15ef7ad8a651d317b9fe85c7a0bd95f9f7b"
+        },
+        {
+          "mode": "incremental_full",
+          "elapsed_ms": 834.455,
+          "audit_ms": 436.431,
+          "candidate": {
+            "event_rows_returned": 220,
+            "prior_feature_rows_returned": 9000,
+            "impacted_features": 2565,
+            "revised_features": 2565,
+            "wall_ms": 434.818,
+            "python_peak_bytes": 1817556
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.008,
+            "preflight_ms": 8.213,
+            "revision_write_ms": 2.671,
+            "candidate_ms": 434.818,
+            "account_digest_ms": 117.967,
+            "account_root_ms": 2.225,
+            "global_hashes_ms": 121.325,
+            "independent_oracle_ms": 140.674,
+            "receipt_commit_ms": 2.153,
+            "total_apply_ms": 830.196
+          },
+          "version": 6,
+          "commit_status": "VERIFIED",
+          "before": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2088872
+          },
+          "after": {
+            "pages": 400,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 3131232
+          },
+          "source_hash": "693f3f1a342dca24e41e239cd3f4f41c4b4f7b06e97d241682e703962fd7b559",
+          "feature_hash": "2c867aa50019d33a92693d550e40e15ef7ad8a651d317b9fe85c7a0bd95f9f7b"
+        },
+        {
+          "mode": "full_rebuild",
+          "elapsed_ms": 803.78,
+          "audit_ms": 375.0,
+          "candidate": {
+            "event_rows_returned": 10125,
+            "prior_feature_rows_returned": 10800,
+            "impacted_features": 2565,
+            "revised_features": 2565,
+            "wall_ms": 293.36,
+            "python_peak_bytes": 3481504
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.004,
+            "preflight_ms": 7.707,
+            "revision_write_ms": 2.605,
+            "candidate_ms": 293.36,
+            "account_digest_ms": 137.948,
+            "account_root_ms": 2.341,
+            "global_hashes_ms": 195.255,
+            "independent_oracle_ms": 157.744,
+            "receipt_commit_ms": 2.915,
+            "total_apply_ms": 800.04
+          },
+          "version": 6,
+          "commit_status": "VERIFIED",
+          "before": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2088872
+          },
+          "after": {
+            "pages": 400,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 3131232
+          },
+          "source_hash": "693f3f1a342dca24e41e239cd3f4f41c4b4f7b06e97d241682e703962fd7b559",
+          "feature_hash": "2c867aa50019d33a92693d550e40e15ef7ad8a651d317b9fe85c7a0bd95f9f7b"
+        },
+        {
+          "mode": "incremental_affected",
+          "elapsed_ms": 541.6,
+          "audit_ms": 271.773,
+          "candidate": {
+            "event_rows_returned": 220,
+            "prior_feature_rows_returned": 9000,
+            "impacted_features": 2565,
+            "revised_features": 2565,
+            "wall_ms": 355.541,
+            "python_peak_bytes": 1817852
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.009,
+            "preflight_ms": 6.201,
+            "revision_write_ms": 1.551,
+            "candidate_ms": 355.541,
+            "account_digest_ms": 108.774,
+            "account_root_ms": 2.31,
+            "global_hashes_ms": 0.0,
+            "independent_oracle_ms": 61.744,
+            "receipt_commit_ms": 2.512,
+            "total_apply_ms": 538.717
+          },
+          "version": 6,
+          "commit_status": "AFFECTED_ACCOUNTS_VERIFIED_PENDING_FULL",
+          "before": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2088872
+          },
+          "after": {
+            "pages": 400,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 3131232
+          },
+          "source_hash": "693f3f1a342dca24e41e239cd3f4f41c4b4f7b06e97d241682e703962fd7b559",
+          "feature_hash": "2c867aa50019d33a92693d550e40e15ef7ad8a651d317b9fe85c7a0bd95f9f7b"
+        },
+        {
+          "mode": "incremental_full",
+          "elapsed_ms": 486.386,
+          "audit_ms": 359.162,
+          "candidate": {
+            "event_rows_returned": 220,
+            "prior_feature_rows_returned": 9000,
+            "impacted_features": 2565,
+            "revised_features": 2565,
+            "wall_ms": 236.644,
+            "python_peak_bytes": 1817556
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.006,
+            "preflight_ms": 5.296,
+            "revision_write_ms": 1.405,
+            "candidate_ms": 236.644,
+            "account_digest_ms": 78.154,
+            "account_root_ms": 1.488,
+            "global_hashes_ms": 72.719,
+            "independent_oracle_ms": 85.765,
+            "receipt_commit_ms": 1.798,
+            "total_apply_ms": 483.346
+          },
+          "version": 6,
+          "commit_status": "VERIFIED",
+          "before": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2088872
+          },
+          "after": {
+            "pages": 400,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 3131232
+          },
+          "source_hash": "693f3f1a342dca24e41e239cd3f4f41c4b4f7b06e97d241682e703962fd7b559",
+          "feature_hash": "2c867aa50019d33a92693d550e40e15ef7ad8a651d317b9fe85c7a0bd95f9f7b"
+        },
+        {
+          "mode": "full_rebuild",
+          "elapsed_ms": 417.238,
+          "audit_ms": 241.133,
+          "candidate": {
+            "event_rows_returned": 10125,
+            "prior_feature_rows_returned": 10800,
+            "impacted_features": 2565,
+            "revised_features": 2565,
+            "wall_ms": 179.182,
+            "python_peak_bytes": 3481504
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.006,
+            "preflight_ms": 5.603,
+            "revision_write_ms": 1.306,
+            "candidate_ms": 179.182,
+            "account_digest_ms": 74.399,
+            "account_root_ms": 1.513,
+            "global_hashes_ms": 70.395,
+            "independent_oracle_ms": 79.766,
+            "receipt_commit_ms": 1.688,
+            "total_apply_ms": 413.934
+          },
+          "version": 6,
+          "commit_status": "VERIFIED",
+          "before": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2088872
+          },
+          "after": {
+            "pages": 400,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 3131232
+          },
+          "source_hash": "693f3f1a342dca24e41e239cd3f4f41c4b4f7b06e97d241682e703962fd7b559",
+          "feature_hash": "2c867aa50019d33a92693d550e40e15ef7ad8a651d317b9fe85c7a0bd95f9f7b"
+        },
+        {
+          "mode": "incremental_full",
+          "elapsed_ms": 968.476,
+          "audit_ms": 354.007,
+          "candidate": {
+            "event_rows_returned": 220,
+            "prior_feature_rows_returned": 9000,
+            "impacted_features": 2565,
+            "revised_features": 2565,
+            "wall_ms": 533.581,
+            "python_peak_bytes": 1895324
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.009,
+            "preflight_ms": 7.859,
+            "revision_write_ms": 2.8,
+            "candidate_ms": 533.581,
+            "account_digest_ms": 133.836,
+            "account_root_ms": 2.708,
+            "global_hashes_ms": 141.555,
+            "independent_oracle_ms": 139.455,
+            "receipt_commit_ms": 2.635,
+            "total_apply_ms": 964.587
+          },
+          "version": 6,
+          "commit_status": "VERIFIED",
+          "before": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2088872
+          },
+          "after": {
+            "pages": 400,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 3131232
+          },
+          "source_hash": "693f3f1a342dca24e41e239cd3f4f41c4b4f7b06e97d241682e703962fd7b559",
+          "feature_hash": "2c867aa50019d33a92693d550e40e15ef7ad8a651d317b9fe85c7a0bd95f9f7b"
+        },
+        {
+          "mode": "incremental_affected",
+          "elapsed_ms": 563.584,
+          "audit_ms": 410.52,
+          "candidate": {
+            "event_rows_returned": 220,
+            "prior_feature_rows_returned": 9000,
+            "impacted_features": 2565,
+            "revised_features": 2565,
+            "wall_ms": 373.267,
+            "python_peak_bytes": 1817556
+          },
+          "profile": {
+            "lock_retries": 0,
+            "lock_wait_ms": 0.008,
+            "preflight_ms": 7.165,
+            "revision_write_ms": 2.215,
+            "candidate_ms": 373.267,
+            "account_digest_ms": 107.372,
+            "account_root_ms": 2.208,
+            "global_hashes_ms": 0.0,
+            "independent_oracle_ms": 65.034,
+            "receipt_commit_ms": 2.754,
+            "total_apply_ms": 560.128
+          },
+          "version": 6,
+          "commit_status": "AFFECTED_ACCOUNTS_VERIFIED_PENDING_FULL",
+          "before": {
+            "pages": 353,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 2088872
+          },
+          "after": {
+            "pages": 400,
+            "page_size": 4096,
+            "freelist": 0,
+            "db_bytes": 4096,
+            "wal_bytes": 3131232
+          },
+          "source_hash": "693f3f1a342dca24e41e239cd3f4f41c4b4f7b06e97d241682e703962fd7b559",
+          "feature_hash": "2c867aa50019d33a92693d550e40e15ef7ad8a651d317b9fe85c7a0bd95f9f7b"
+        }
+      ]
+    }
+  ],
+  "limitations": "Single writer; lock wait measured without induced contention here; separate race test. Small sample reports raw distribution, no p95 claim. Rows returned not physical reads. WAL/db file sizes and logical pages include history/index writes. Full audit still scans history. Affected mode does not immediately verify untouched accounts. No production performance claim."
+}

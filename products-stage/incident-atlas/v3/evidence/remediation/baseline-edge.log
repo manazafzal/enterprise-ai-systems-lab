@@ -1,0 +1,12 @@
+✔ fixed GET, no arbitrary SQL or URL, no key in response (13.482811ms)
+✔ malformed and unauthorized method/origin fail before database call (4.134817ms)
+✔ database unavailable and failed replay fail closed, no internal error exposed (2.039053ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 263.387705
+0

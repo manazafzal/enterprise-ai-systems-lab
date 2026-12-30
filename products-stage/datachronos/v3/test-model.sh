@@ -16,4 +16,4 @@ psql="$BIN/psql"
 # A separate baseline-only restored snapshot, not a mutation of the corrected DB.
 "$psql" -X -h 127.0.0.1 -p "$port" -U chronos_owner -d chronos_restored_older -v ON_ERROR_STOP=1 -q -f schema.sql >/dev/null
 sed '/SELECT portfolio_v3_chronos.apply_batch/,$d' seed.sql | "$psql" -X -h 127.0.0.1 -p "$port" -U chronos_owner -d chronos_restored_older -v ON_ERROR_STOP=1 -q >/dev/null
-PYTHONDONTWRITEBYTECODE=1 PSQL="$psql" PGPORT="$port" PGOLDERDB=chronos_restored_older python test_model_and_checkpoint.py
+PYTHONDONTWRITEBYTECODE=1 PSQL="$psql" PGPORT="$port" PGOLDERDB=chronos_restored_older python test_model_and_checkpoint.py "$@"

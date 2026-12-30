@@ -49,3 +49,43 @@ base64 -d checkpoint-signature.b64 > /tmp/chronos-checkpoint.sig
 openssl pkeyutl -verify -rawin -pubin -inkey checkpoint-public.pem \
   -in checkpoint.json -sigfile /tmp/chronos-checkpoint.sig
 ```
+
+### Verification hygiene repair (local candidate, 30 December 2026)
+
+The original test overwrote the published checkpoint, public key and signature while reporting
+success. A disposable checkout reproduced all three tracked writes under `PGOPTIONS='-c timezone=UTC'`;
+the archived V1 batch root changes with the database session's timestamp serialization, not the
+underlying ledger. The published V1 key fingerprint, signature and ledger match are now independently
+verified using explicit Australia/Brisbane serialization (+10) for historical compatibility.
+The new V2 test anchor uses explicit UTC and an ephemeral key in a temporary directory; no
+tracked artifact is issued or rewritten. The older internally valid baseline cannot satisfy the newer
+anchor. No claim that the staged ledger is signed.
+
+Reproduce locally after setting PG_BIN_DIR and PG_SHARE_DIR to your disposable PostgreSQL installation:
+
+- `PGOPTIONS='-c timezone=UTC' bash test-model.sh --verify-only` — strictly read-only external
+  artifact verification against a disposable seeded database, no issuance of a new key.
+- `bash test-model.sh` — historical ten batches ×100 operations plus a separate boundary batch
+  for same-amount, date-only, account move, reversal, deletion and late insert; closed-period
+  default denies the batch, full independent SQL and Python comparisons after explicit synthetic
+  restatement. Archive files must not change.
+- `bash test-native.sh` — separate processes issue eight identical requests and two competing head
+  updates; exact replay, stale parent, atomic rollback and freeze on mismatch.
+- `bash test-recovery.sh` — an independent psql client starts an update inside an open transaction;
+  controlled immediate stop/restart of its disposable server rolls it back. Reapply once then replay;
+  real pg_dump/pg_restore to a new local database verifies exact checkpoint and audit. This is one
+  local test, not a recovery SLA, and no production database was contacted.
+
+The root manifest repair addresses only the intentional upgraded engine.py delta against the archived
+original. From the repository root, `python tools/refresh-datachronos-manifest.py` is no-write;
+`--write` requires the single expected old digest and rejects any other mismatching manifest entry.
+The original history remains in upgrade-evidence and Git.
+
+Local synthetic scaling comparison: from products-stage/datachronos run
+`python benchmark_remediation.py`. It controls initial seed, batch, and history depth and compares
+incremental/full verification, full candidate rebuild, and affected-account verification. Full audit is
+measured separately; pending results remain pending until audited. Rows returned are not disk-page reads.
+No LLM is invoked; the arithmetic is deterministic. The singleton SQL head serializes competing
+writers, a deliberate correctness tradeoff. The SQLite profile measures lock wait under single-writer
+conditions; contention is separately tested with independent connections. These local results do not
+claim production throughput or supported financial prior-period posting.

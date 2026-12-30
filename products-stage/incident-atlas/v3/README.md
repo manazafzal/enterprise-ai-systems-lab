@@ -57,3 +57,23 @@ Provider timestamps PDT (UTC−07:00) converted to UTC. Provider copyright retai
 ## Operational limits
 
 No hosted customer data, actual external service dependencies, paid APIs, production auth integration, SLA or autonomous agent action. Public endpoint intentionally read-only. A production product would require authorized tenant authentication, redacted remote collector, sampling manifests, clock synchronization, independent incident labels, secure private-run control, workload coverage and latency/error rate tests under realistic traffic, incident retention, backup and permission review; free hosting has no production availability promise.
+
+## Remediation: distinguish 1-minimal from minimum
+
+The local deletion search presents a **tested repair set where each repair mattered**.
+An independent bounded reference now enumerates all 8 subsets in an owned three-action
+alternative fixture: A=s02 alone restores service, and B=s04 plus C=s14 also restores
+service. Both are 1-minimal; only A has minimum count. The actual heuristic is tested
+with two input orders (it canonicalizes them), so it is not claimed to return B+C.
+The 65-sequence oracle covers every distinct action ordering in the declared
+four-action stateful registry, with three fresh resets per sequence (195 executions).
+A truncated oracle returns REVIEW and no minimum claim. The source change also
+retains complete attempted repeat groups when an ordered probe has missing telemetry,
+so the reported execution count reconciles to individual attempts.
+Historical evidence and the signed/curated replay seed are unchanged; new local trial
+evidence lives in `evidence/remediation/`.
+
+```sh
+python -m unittest discover -s tests -p test_minimality.py -v
+python minimality_reference.py
+```

@@ -14,7 +14,7 @@ const HEADERS = {
 };
 function reply(body: unknown, status = 200) {
   return new Response(JSON.stringify(body), {
-    status, headers: { ...HEADERS, 'Cache-Control': status === 200 ? 'no-store' : 'no-store' },
+    status, headers: { ...HEADERS, 'Cache-Control': 'no-store' },
   });
 }
 export const atlas = async (req: Request) => {
@@ -29,10 +29,10 @@ export const atlas = async (req: Request) => {
     return reply({ error: 'Select a curated case' }, 400);
   try {
     const host = new URL(Deno.env.get('SUPABASE_URL') || '');
-    const key = Deno.env.get('SUPABASE_ANON_KEY');
+    const key = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY');
     if (!key || host.protocol !== 'https:' || !host.hostname.endsWith('.supabase.co')) throw Error('Configuration unavailable');
-    // Public anon credential; no privileged connection. Database RPC grants to
-    // anon, with hardcoded public-study tenant and curated case predicate.
+    // Existing curated RPC grants execute only to service_role, not browser roles.
+    // Keep the server-only credential here; fixed case predicate and RPC only.
     const result = await fetch(new URL('/rest/v1/rpc/portfolio_v3_atlas_demo', host), {
       method: 'POST', headers: {
         'apikey': key, 'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json',

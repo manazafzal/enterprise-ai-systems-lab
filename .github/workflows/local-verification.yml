@@ -1,0 +1,50 @@
+name: Lab disposable engineering verification
+on: [pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  local:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        postgres: [16, 17]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.24.0'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify exact runtime and dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y postgresql-${{ matrix.postgres }}
+          echo "PG_BIN_DIR=/usr/lib/postgresql/${{ matrix.postgres }}/bin" >> "$GITHUB_ENV"
+          echo "PG_SHARE_DIR=/usr/share/postgresql/${{ matrix.postgres }}" >> "$GITHUB_ENV"
+          node --version
+          python --version
+          python -m pip install -r products-host-stage/requirements.txt
+          python -m pip install -r products-stage/incident-atlas/v3/requirements.txt
+          (cd products-stage/agentproof && npm ci --ignore-scripts)
+          (cd controlplane-db-stage && npm ci --ignore-scripts)
+          (cd architecture/three-plane-reference && npm ci --ignore-scripts)
+      - name: Independently runnable local suites
+        run: |
+          "$PG_BIN_DIR/postgres" --version
+          sha256sum -c SHA256SUMS
+          python reproduce.py
+          (cd products-stage/infermesh && OPENBLAS_CORETYPE=Nehalem python -m unittest discover -s tests -v)
+          (cd products-stage/datachronos && python -m unittest test_persistence -v)
+          bash products-stage/datachronos/v3/test-native.sh
+          bash products-stage/datachronos/v3/test-model.sh
+          bash products-stage/datachronos/v3/test-recovery.sh
+          (cd architecture/three-plane-reference && npm test)
+          (cd products-stage/incident-atlas/v3 && python -m unittest discover -s tests -p 'test_diagnosis.py' -v)
+          (cd products-stage/incident-atlas/v3 && python -m unittest discover -s tests -p 'test_minimality.py' -v)
+          (cd products-stage/incident-atlas/v3 && node --test tests/test-edge.mjs)
+          (cd products-stage/incident-atlas/v3 && bash tests/run-postgres.sh)
+          node --test architecture/public-staging-v3/tests/atlas-copy.test.mjs
+          git diff --exit-code

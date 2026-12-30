@@ -1,0 +1,479 @@
+{
+  "scope": "Sequential same-host synthetic trials, no external or load claim; timings include per trial four HTTP routes; cold startup not included. No preregistered latency target.",
+  "cases": {
+    "masked-chain": {
+      "status": "REPEATED_ONE_MINIMAL_LOCAL_FIXTURE",
+      "executions": 84,
+      "rows": 84,
+      "p50_ms": 34.284499999999994,
+      "p95_ms": 52.504,
+      "all_latency_ms": [
+        52.363,
+        39.335,
+        44.964,
+        42.713,
+        32.651,
+        31.033,
+        52.247,
+        34.437,
+        29.552,
+        23.538,
+        33.705,
+        29.894,
+        29.599,
+        33.177,
+        54.344,
+        42.512,
+        42.352,
+        87.241,
+        29.035,
+        31.988,
+        41.16,
+        31.976,
+        34.333,
+        45.068,
+        47.672,
+        62.198,
+        45.616,
+        43.885,
+        32.694,
+        32.345,
+        32.835,
+        39.552,
+        40.877,
+        40.012,
+        38.473,
+        39.759,
+        34.236,
+        30.166,
+        39.916,
+        38.26,
+        29.47,
+        33.448,
+        34.54,
+        36.533,
+        31.805,
+        31.782,
+        29.032,
+        38.368,
+        27.496,
+        32.862,
+        43.593,
+        52.504,
+        40.463,
+        58.105,
+        46.155,
+        28.395,
+        25.697,
+        23.301,
+        28.155,
+        33.787,
+        47.415,
+        49.339,
+        43.092,
+        28.226,
+        40.413,
+        33.133,
+        37.748,
+        31.687,
+        26.272,
+        32.337,
+        52.464,
+        34.363,
+        43.53,
+        42.234,
+        49.696,
+        33.285,
+        24.377,
+        31.494,
+        26.905,
+        28.715,
+        32.571,
+        26.953,
+        23.686,
+        22.319
+      ]
+    },
+    "missing-span": {
+      "status": "REVIEW",
+      "executions": 3,
+      "rows": 3,
+      "p50_ms": 29.873,
+      "p95_ms": null,
+      "all_latency_ms": [
+        29.873,
+        29.094,
+        40.565
+      ]
+    },
+    "unstable-repeat": {
+      "status": "REVIEW",
+      "executions": 3,
+      "rows": 3,
+      "p50_ms": 36.272,
+      "p95_ms": null,
+      "all_latency_ms": [
+        42.481,
+        36.272,
+        35.675
+      ]
+    },
+    "healthy-complete": {
+      "status": "NO_FAILURE_OBSERVED",
+      "executions": 3,
+      "rows": 3,
+      "p50_ms": 31.419,
+      "p95_ms": null,
+      "all_latency_ms": [
+        31.419,
+        27.514,
+        42.88
+      ]
+    },
+    "budget-review": {
+      "status": "REVIEW",
+      "executions": 3,
+      "rows": 3,
+      "p50_ms": 35.341,
+      "p95_ms": null,
+      "all_latency_ms": [
+        41.462,
+        35.341,
+        34.46
+      ]
+    },
+    "order-sensitive": {
+      "status": "REPEATED_ORDERED_SEQUENCE",
+      "executions": 69,
+      "rows": 69,
+      "p50_ms": 41.237,
+      "p95_ms": 74.351,
+      "all_latency_ms": [
+        57.386,
+        43.144,
+        28.513,
+        31.742,
+        30.014,
+        30.357,
+        36.471,
+        42.653,
+        33.593,
+        28.75,
+        40.791,
+        39.439,
+        29.986,
+        33.736,
+        39.675,
+        111.935,
+        28.974,
+        30.32,
+        33.615,
+        38.197,
+        35.578,
+        36.266,
+        37.297,
+        31.45,
+        35.868,
+        54.425,
+        36.047,
+        41.237,
+        41.887,
+        48.44,
+        30.475,
+        55.979,
+        28.616,
+        53.677,
+        40.571,
+        39.767,
+        37.718,
+        45.328,
+        53.857,
+        77.342,
+        52.297,
+        65.786,
+        63.187,
+        58.474,
+        64.39,
+        53.345,
+        47.402,
+        57.991,
+        31.896,
+        47.52,
+        41.176,
+        62.631,
+        41.906,
+        33.892,
+        35.52,
+        59.547,
+        54.518,
+        36.468,
+        42.957,
+        53.538,
+        45.644,
+        41.056,
+        39.086,
+        49.449,
+        52.913,
+        53.326,
+        94.71,
+        68.627,
+        74.351
+      ]
+    }
+  },
+  "alternative": {
+    "subset_count": 8,
+    "exact_executions": 24,
+    "minimum": [
+      [
+        "s02"
+      ]
+    ],
+    "one_minimal": [
+      [
+        "s02"
+      ],
+      [
+        "s04",
+        "s14"
+      ]
+    ],
+    "actual_two_orders": [
+      {
+        "input": [
+          "s02",
+          "s04",
+          "s14"
+        ],
+        "winner": [
+          "s02"
+        ],
+        "regret": 0,
+        "executions": 24
+      },
+      {
+        "input": [
+          "s14",
+          "s04",
+          "s02"
+        ],
+        "winner": [
+          "s02"
+        ],
+        "regret": 0,
+        "executions": 24
+      }
+    ]
+  },
+  "ordered_oracle": {
+    "sequences": 65,
+    "executions": 195,
+    "minimum": [
+      [
+        "s02",
+        "s04",
+        "s14"
+      ]
+    ]
+  },
+  "formal_degraded": [
+    {
+      "regime": "drop20",
+      "outside_baseline_diagnostic_probe_executions": 1,
+      "bounded_search_executions": 3,
+      "total": 4,
+      "status": "REVIEW"
+    },
+    {
+      "regime": "drop50",
+      "outside_baseline_diagnostic_probe_executions": 1,
+      "bounded_search_executions": 3,
+      "total": 4,
+      "status": "REVIEW"
+    },
+    {
+      "regime": "clock-skew",
+      "outside_baseline_diagnostic_probe_executions": 1,
+      "bounded_search_executions": 3,
+      "total": 4,
+      "status": "REVIEW"
+    },
+    {
+      "regime": "decoy-traffic",
+      "outside_baseline_diagnostic_probe_executions": 1,
+      "bounded_search_executions": 3,
+      "total": 4,
+      "status": "REVIEW"
+    }
+  ],
+  "formal_shared_decoy_source_probe": 1,
+  "seeded": [
+    {
+      "seed": 20261230,
+      "fixture_oracle_actions": [
+        "s06",
+        "s17",
+        "s18"
+      ],
+      "oracle_definition": "Each faulty owned adapter must be substituted by construction; not exhaustive production oracle.",
+      "oracle": {
+        "actions": [
+          "s06",
+          "s17",
+          "s18"
+        ],
+        "intervention_count": 3,
+        "feasible": true,
+        "count_regret": 0,
+        "blast_radius_proxy": {
+          "services": 3,
+          "affected_route_groups": 2
+        }
+      },
+      "bounded_search": {
+        "actions": [
+          "s06",
+          "s17",
+          "s18"
+        ],
+        "intervention_count": 3,
+        "feasible": true,
+        "count_regret": 0,
+        "blast_radius_proxy": {
+          "services": 3,
+          "affected_route_groups": 2
+        }
+      },
+      "leaf_baseline": {
+        "actions": [
+          "s06",
+          "s17"
+        ],
+        "intervention_count": 2,
+        "feasible": false,
+        "count_regret": null,
+        "blast_radius_proxy": {
+          "services": 2,
+          "affected_route_groups": 2
+        }
+      },
+      "bounded_search_total_executions": 78,
+      "leaf_repeated_probe_executions": 3,
+      "baseline_reset_hashes": [
+        "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651"
+      ]
+    },
+    {
+      "seed": 20261231,
+      "fixture_oracle_actions": [
+        "s00",
+        "s08",
+        "s19"
+      ],
+      "oracle_definition": "Each faulty owned adapter must be substituted by construction; not exhaustive production oracle.",
+      "oracle": {
+        "actions": [
+          "s00",
+          "s08",
+          "s19"
+        ],
+        "intervention_count": 3,
+        "feasible": true,
+        "count_regret": 0,
+        "blast_radius_proxy": {
+          "services": 3,
+          "affected_route_groups": 3
+        }
+      },
+      "bounded_search": {
+        "actions": [
+          "s00",
+          "s08",
+          "s19"
+        ],
+        "intervention_count": 3,
+        "feasible": true,
+        "count_regret": 0,
+        "blast_radius_proxy": {
+          "services": 3,
+          "affected_route_groups": 3
+        }
+      },
+      "leaf_baseline": {
+        "actions": [
+          "s00",
+          "s08",
+          "s19"
+        ],
+        "intervention_count": 3,
+        "feasible": true,
+        "count_regret": 0,
+        "blast_radius_proxy": {
+          "services": 3,
+          "affected_route_groups": 3
+        }
+      },
+      "bounded_search_total_executions": 108,
+      "leaf_repeated_probe_executions": 3,
+      "baseline_reset_hashes": [
+        "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651"
+      ]
+    },
+    {
+      "seed": 20270101,
+      "fixture_oracle_actions": [
+        "s07",
+        "s15",
+        "s17"
+      ],
+      "oracle_definition": "Each faulty owned adapter must be substituted by construction; not exhaustive production oracle.",
+      "oracle": {
+        "actions": [
+          "s07",
+          "s15",
+          "s17"
+        ],
+        "intervention_count": 3,
+        "feasible": true,
+        "count_regret": 0,
+        "blast_radius_proxy": {
+          "services": 3,
+          "affected_route_groups": 2
+        }
+      },
+      "bounded_search": {
+        "actions": [
+          "s07",
+          "s15",
+          "s17"
+        ],
+        "intervention_count": 3,
+        "feasible": true,
+        "count_regret": 0,
+        "blast_radius_proxy": {
+          "services": 3,
+          "affected_route_groups": 2
+        }
+      },
+      "leaf_baseline": {
+        "actions": [
+          "s07",
+          "s15"
+        ],
+        "intervention_count": 2,
+        "feasible": false,
+        "count_regret": null,
+        "blast_radius_proxy": {
+          "services": 2,
+          "affected_route_groups": 2
+        }
+      },
+      "bounded_search_total_executions": 108,
+      "leaf_repeated_probe_executions": 3,
+      "baseline_reset_hashes": [
+        "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651"
+      ]
+    }
+  ],
+  "public_notice_cutoffs": 16
+}

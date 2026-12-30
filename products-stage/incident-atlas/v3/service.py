@@ -73,6 +73,9 @@ class Handler(BaseHTTPRequestHandler):
             span.set_attribute('atlas.fixture_trial',trial)
             span.set_attribute('atlas.route',IDX//5)
             failure=SERVICE in config['faults'] and SERVICE not in config['repairs']
+            if config.get('mode')=='alternative':
+                actions=set(config['repairs'])
+                failure=SERVICE=='s02' and not ('s02' in actions or {'s04','s14'}<=actions)
             if config.get('mode')=='stateful':
                 current=state()
                 checks={'s02':'schema_ready','s04':'cache_ready','s14':'worker_ready'}

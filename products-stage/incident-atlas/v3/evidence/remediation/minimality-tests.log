@@ -1,0 +1,8 @@
+test_alternatives_and_canonical_order (test_minimality.Minimality.test_alternatives_and_canonical_order) ... ok
+test_ordered_incomplete_ledger (test_minimality.Minimality.test_ordered_incomplete_ledger) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 7.475s
+
+OK
+0

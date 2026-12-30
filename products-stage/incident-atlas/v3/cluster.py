@@ -89,6 +89,17 @@ class Cluster:
                  'repairs':list(repairs),'repeat':repeat,'flaky':flaky,'mode':'stateless'}
             return self._execute(cfg,masked)
         return run
+    def alternative_runner(self):
+        # Service-owned alternative recovery routes: A alone or B and C together.
+        registry=('s02','s04','s14')
+        def run(actions,repeat):
+            if len(set(actions))!=len(actions) or not set(actions)<=set(registry):
+                raise ValueError('invalid alternative fixture actions')
+            cfg={'ports':self.ports,'trial':uuid.uuid4().hex,'faults':(),
+                 'repairs':list(actions),'repeat':repeat,'flaky':None,'mode':'alternative'}
+            return self._execute(cfg)
+        return run
+
     def stateful_runner(self):
         registry=('s02','s04','s07','s14')
         def run(actions,repeat):

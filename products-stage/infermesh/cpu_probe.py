@@ -16,7 +16,9 @@ class TinyAttention:
         self.scale=np.float32(width**-.5)
     def forward(self,tokens,past=None):
         prev=0 if past is None else len(past[0]);x=self.E[np.asarray(tokens,dtype=np.int64)]+self.P[prev:prev+len(tokens)]
-        q,k,v=x@self.q,x@self.k,x@self.v
+        # Explicit per-token reduction avoids BLAS selecting different kernels
+        # for full prefill vs suffix-sized matrices; preserve FP32 semantics.
+        q,k,v=(np.einsum('bi,ij->bj',x,w,optimize=False) for w in (self.q,self.k,self.v))
         if past is not None:k=np.concatenate((past[0],k));v=np.concatenate((past[1],v))
         scores=q@k.T*self.scale
         mask=np.arange(len(k))[None,:]>(prev+np.arange(len(tokens)))[:,None]

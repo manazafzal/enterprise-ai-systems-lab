@@ -1,0 +1,31 @@
+test_compound_batch (tests.DataChronosTests.test_compound_batch) ... ok
+test_delete_last_event_in_empty_cell (tests.DataChronosTests.test_delete_last_event_in_empty_cell) ... ok
+test_delete_unknown (tests.DataChronosTests.test_delete_unknown) ... ok
+test_duplicate_cdc_rejected (tests.DataChronosTests.test_duplicate_cdc_rejected) ... ok
+test_incompatible_schema_rejected (tests.DataChronosTests.test_incompatible_schema_rejected) ... ok
+test_insert_existing (tests.DataChronosTests.test_insert_existing) ... ok
+test_last_day_boundary (tests.DataChronosTests.test_last_day_boundary) ... ok
+test_late_event_first_day_exact_30 (tests.DataChronosTests.test_late_event_first_day_exact_30) ... ok
+test_move_old_and_new_account (tests.DataChronosTests.test_move_old_and_new_account) ... ok
+test_move_same_key_late_value (tests.DataChronosTests.test_move_same_key_late_value) ... ok
+test_no_op (tests.DataChronosTests.test_no_op) ... ok
+test_projection_preserving_schema_drift (tests.DataChronosTests.test_projection_preserving_schema_drift) ... ok
+test_rollback_on_oracle_mismatch (tests.DataChronosTests.test_rollback_on_oracle_mismatch) ... ok
+test_seeded_heldout_fuzz (tests.DataChronosTests.test_seeded_heldout_fuzz) ... ok
+test_stale_parent (tests.DataChronosTests.test_stale_parent) ... ok
+test_successive_snapshots_stable (tests.DataChronosTests.test_successive_snapshots_stable) ... ok
+test_unknown_fields_and_wrong_types (tests.DataChronosTests.test_unknown_fields_and_wrong_types) ... ok
+test_affected_mode_keeps_legacy_snapshot_hashes_available_and_audits_untouched (test_persistence.PersistenceTests.test_affected_mode_keeps_legacy_snapshot_hashes_available_and_audits_untouched) ... ok
+test_affected_mode_rejects_touched_account_corruption (test_persistence.PersistenceTests.test_affected_mode_rejects_touched_account_corruption) ... ok
+test_audit_detects_corruption_and_freezes (test_persistence.PersistenceTests.test_audit_detects_corruption_and_freezes) ... ok
+test_effective_recorded_time_and_digests (test_persistence.PersistenceTests.test_effective_recorded_time_and_digests) ... ok
+test_event_revision_immutable_except_one_way_interval_close (test_persistence.PersistenceTests.test_event_revision_immutable_except_one_way_interval_close) ... ok
+test_process_crash_rolls_back_and_restarts (test_persistence.PersistenceTests.test_process_crash_rolls_back_and_restarts) ... ok
+test_reopen_retains_head_and_original_digest (test_persistence.PersistenceTests.test_reopen_retains_head_and_original_digest) ... ok
+test_two_processes_serialize_with_transaction_owned_head (test_persistence.PersistenceTests.test_two_processes_serialize_with_transaction_owned_head) ... ok
+test_wal_contention_retries_bounded_and_stale_manifest_denied (test_persistence.PersistenceTests.test_wal_contention_retries_bounded_and_stale_manifest_denied) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 18.921s
+
+OK

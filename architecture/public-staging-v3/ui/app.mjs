@@ -29,15 +29,28 @@ function chronos(data){
  table('Daily ledger totals',['Effective date','Rows','Amount'],(s.daily_totals??[]).map(v=>[v.effective_on,counts(v.events),money(v.amount_pence)]));
  table('Rebuild and integrity audit',['Version','Mismatch keys','Incorrect digests','Disposition'],(data.audit??[]).map(v=>[v.version,v.mismatched_keys,v.incorrect_digests,text(v.result)]));
 }
+const atlasStatus={
+ REPEATED_ONE_MINIMAL_LOCAL_FIXTURE:'Tested repair set where each repair mattered',
+ REPEATED_ORDERED_SEQUENCE:'Tested recovery sequence',
+ NO_FAILURE_OBSERVED:'No failure observed',
+ REVIEW:'Review required',
+ PROVIDER_FINAL_ATTRIBUTION:'Provider’s reported attribution',
+ SUCCESS:'All repeated trials restored service',
+ FAILURE:'All repeated trials failed',
+ UNCERTAIN:'Mixed outcomes'
+};
+const atlasLabel=value=>atlasStatus[value]??'Review recorded evidence';
 function atlas(data){
  if(data.schema_version!=='portfolio-v3-atlas/1'||data.health?.database_read!==true||data.health?.all_replay_checks_pass!==true)throw Error('Server evidence unavailable');
  const runs=data.audit_outcomes??[],last=runs.at(-1),r=last?.result??{};
  result.append(node('h2',data.incident.title),metrics([
- ['Persisted replay disposition',last?.status??r.status??'REVIEW'],['Recorded outcomes',counts(data.health.audit_count)],['Observed signals',counts(data.health.observation_count)],['Independent database replay','PASS']
+ ['Persisted replay disposition',atlasLabel(last?.status??r.status??'REVIEW')],['Recorded outcomes',counts(data.health.audit_count)],['Observed signals',counts(data.health.observation_count)],['Independent database replay','PASS']
  ]),node('p',data.limits,'muted'));
- if(r.executions!==undefined)result.append(metrics([['Recorded local executions',counts(r.executions)],['Declared trial budget',counts(r.max_executions)],['One-minimal substitution',text(r.one_minimal??null)]]));
- table('Versioned audit outcomes',['As-of time','Disposition','Engine'],runs.map(x=>[x.as_of,x.status,x.engine_version]));
- if(Array.isArray(r.trial_groups))table('Recorded intervention trials',['Repair or order','Successful / repeated','Outcome'],r.trial_groups.map(x=>[text(x.repairs??x.order),counts(x.successes)+' / '+counts(x.repeats),text(x.state)]));
+ if(r.executions!==undefined)result.append(metrics([['Recorded local executions',counts(r.executions)],['Declared trial budget',counts(r.max_executions)],['Tested repair set',text(r.one_minimal??null)]]));
+ if(data.incident.case==='masked-chain')result.append(node('p',
+  'Two visible failures (s02 and s14) initially mask a third (s04). The recorded trial restores all four routes; each selected repair is needed relative to that tested set. No global minimum is claimed.'));
+ table('Versioned audit outcomes',['As-of time','Disposition','Engine'],runs.map(x=>[x.as_of,atlasLabel(x.status),x.engine_version]));
+ if(Array.isArray(r.trial_groups))table('Recorded intervention trials',['Repair or order','Successful / repeated','Outcome'],r.trial_groups.map(x=>[text(x.repairs??x.order),counts(x.successes)+' / '+counts(x.repeats),atlasLabel(x.state)]));
  result.append(node('p','The database rechecks persisted experiments. Live local service processes are not restarted by this public page.','muted'));
 }
 function register(data){

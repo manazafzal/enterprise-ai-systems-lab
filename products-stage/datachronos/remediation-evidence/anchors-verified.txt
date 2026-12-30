@@ -1,0 +1,3 @@
+checkpoint-public.pem: OK
+checkpoint-signature.b64: OK
+checkpoint.json: OK
