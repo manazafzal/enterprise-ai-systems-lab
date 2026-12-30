@@ -1,0 +1,27 @@
+▶ strict plane reference on disposable PostgreSQL
+  ✔ role permissions deny cross-plane mutation; shadow defaults read-only (26.657898ms)
+  ✔ signed version pinned; tamper and stale expiry rejected (9.312204ms)
+  ✔ admission and ledger atomic rollback; deterministic replay (16.410684ms)
+  ✔ shadow evaluation writes only structured separate disagreements (16.036017ms)
+  ✔ head changes prevent stale admissions and superseded completion; cancellation survives (36.447712ms)
+  ✔ audit crash rollback and restart checkpoint (10.712946ms)
+  ✔ bounded queue blocks new admissions; cancellation still commits (37.293257ms)
+  ✔ revoked issuer fails closed (2.756965ms)
+✔ strict plane reference on disposable PostgreSQL (198.773138ms)
+▶ ADR-001 scoped synthetic reservation contracts
+  ✔ stable authenticated identity reconnect returns same reservation (29.013071ms)
+  ✔ same key different digest conflicts (5.831568ms)
+  ✔ different actor isolated same logical idempotency key (11.760699ms)
+  ✔ ten independent concurrent claims one winner (40.613043ms)
+  ✔ unclaimed expired lease safely reacquired, old epoch denied (71.874771ms)
+  ✔ tenant B cannot read or claim A; forged setting ignored (14.23882ms)
+  ✔ expired executing is uncertain, no automatic reacquisition or completion (146.934541ms)
+✔ ADR-001 scoped synthetic reservation contracts (326.089627ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 593.656837
