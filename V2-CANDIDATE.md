@@ -1,3 +1,5 @@
+> Historical verification record of the previous ten-study release; references below are from that immutable Git version, not the current catalog. For the current retained implementation see [README.md](README.md).
+
 # Incident Atlas + LabScope V2 local portable candidate
 Exact base archive ten-products-portable.zip verified SHA-256 312361f5abc94a7439cffd9a8907cbb61bb391b1f6d3b16953c69dadb9b40a11 before extraction to new separate folder. No previous package, host, live domain, credentials or production route changed.
 

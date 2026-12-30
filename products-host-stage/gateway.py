@@ -1,28 +1,26 @@
 from __future__ import annotations
-import os,sys,threading,subprocess,tempfile,time,signal,re,json,hashlib,secrets,http.client, socket
+import os,sys,threading,subprocess,tempfile,time,signal,re,json,secrets,http.client, socket
 from http.server import HTTPServer,BaseHTTPRequestHandler
 from socketserver import ThreadingMixIn
 from pathlib import Path
 from urllib.parse import urlsplit
 from collections import deque
 HERE=Path(__file__).resolve().parent; ROOT=HERE.parent/'products-stage'
-SLUGS=('agentproof','contractops','datachronos','dispute-trace','incident-atlas','infermesh','labscope','revenue-reconcile','supplymesh','visionforge')
+SLUGS=('contractops','datachronos','dispute-trace','incident-atlas','revenue-reconcile')
 GET={
  'contractops':('/health','/catalog','/benchmark'),
  'datachronos':('/api/scenarios','/api/adaptive-benchmark','/api/benchmark'),
  'dispute-trace':('/api/evidence',),'incident-atlas':('/api/evidence',),
- 'infermesh':('/api/health','/api/benchmark','/api/cpu-probe'),
- 'labscope':('/health','/catalog','/api/recorded-llm-v1','/api/recorded-uci-v1','/api/recorded-provenance-v1'), 'revenue-reconcile':('/api/cases',),
- 'supplymesh':('/api/v1/case','/api/v1/health'),'visionforge':('/health','/catalog','/release-evidence'),'agentproof':()
+ 'revenue-reconcile':('/api/cases',)
 }
 POST={'contractops':('/run','/portfolio','/delta'),'datachronos':('/api/plan','/api/run'),
-'dispute-trace':('/api/analyze',),'incident-atlas':('/api/analyze','/api/reproduce','/api/multifault'),'infermesh':('/api/simulate',),
-'labscope':('/run',),'revenue-reconcile':('/api/analyze',),'supplymesh':('/api/v1/optimize','/api/v1/review'),'visionforge':('/run',),'agentproof':('/api/run',)}
-STATE={'datachronos','supplymesh','labscope','visionforge'}
-TTL=120; API_TIMEOUT=35; MAX_BODY=2_000_000;MAX_RESULT=4_000_000; RSS_CAP_KB=int(os.environ.get("RSS_CAP_MIB","400"))*1024; AGENT_MODE=os.environ.get("AGENTPROOF_MODE","sqlite"); assert AGENT_MODE in ("sqlite","postgres"); CHILD_PORT=0
+'dispute-trace':('/api/analyze',),'incident-atlas':('/api/analyze','/api/reproduce','/api/multifault'),
+'revenue-reconcile':('/api/analyze',)}
+STATE={'datachronos'}
+TTL=120; API_TIMEOUT=35; MAX_BODY=2_000_000;MAX_RESULT=4_000_000; RSS_CAP_KB=int(os.environ.get("RSS_CAP_MIB","400"))*1024; CHILD_PORT=0
 STATIC={'/':'index.html','/app.js':'app.js','/style.css':'style.css'}
 MIMES={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8'}
-LOCK=threading.Lock(); RATE=deque(); IMAGE_RATE=deque(); last=0; lease_start=0; child=None; lease=None; folder=None; active=None; peak_kb=0; MEASURE={}
+LOCK=threading.Lock(); RATE=deque(); last=0; lease_start=0; child=None; lease=None; folder=None; active=None; peak_kb=0; MEASURE={}
 def rss(pid):
  try:
   for l in Path(f'/proc/{pid}/status').read_text().splitlines():
@@ -66,8 +64,7 @@ def launch(slug,session):
  if child and active in STATE and lease!=session and time.monotonic()-last<TTL and time.monotonic()-lease_start<180:raise Busy()
  tidy();folder=tempfile.TemporaryDirectory(prefix='products-guest-')
  with socket.socket() as sock:sock.bind(('127.0.0.1',0)); CHILD_PORT=sock.getsockname()[1]
- cmd=[sys.executable,'server.py']+([str(CHILD_PORT)] if slug=='supplymesh' else ['--port',str(CHILD_PORT)])
- if slug in ('labscope','visionforge'):cmd+=['--store',folder.name]
+ cmd=[sys.executable,'server.py','--port',str(CHILD_PORT)]
  child=spawn(cmd,ROOT/slug);active=slug;lease=session;last=time.monotonic();lease_start=last
  deadline=time.monotonic()+12
  while time.monotonic()<deadline:
@@ -80,15 +77,10 @@ class Busy(Exception):pass
 def allowed(slug,path,method):
  if method=='POST':return path in POST[slug]
  if path in STATIC or path in GET[slug]:return True
- return ((slug in ('labscope','visionforge') and re.fullmatch(r'/runs/[0-9a-f]{64}',path)) or (slug=='visionforge' and re.fullmatch(r'/image/(heldout|negative)/[0-9]{1,3}\.png',path)) or (slug=='revenue-reconcile' and re.fullmatch(r'/api/case/[a-z_]{1,50}',path)))
+ return slug=='revenue-reconcile' and re.fullmatch(r'/api/case/[a-z_]{1,50}',path)
 def read_static(slug,path):
- if slug=='agentproof':
-  if path=='/':return (HERE/'agentproof.html').read_text().replace('ENGINE_MODE', 'native SQLite transaction' if AGENT_MODE=='sqlite' else 'embedded PostgreSQL transaction').encode(),'text/html; charset=utf-8'
-  if path=='/app.js':return (HERE/'agentproof.js').read_bytes(),'text/javascript; charset=utf-8'
-  return None
  name=STATIC[path];base=ROOT/slug
- if slug=='supplymesh':f=base/name
- else:f=base/('static' if slug in ('contractops','labscope','visionforge') else 'web')/name
+ f=base/('static' if slug=='contractops' else 'web')/name
  if not f.is_file():return None
  s=f.read_text(encoding='utf8')
  # Only rewrite literal origin-root paths from trusted, selected assets. No user HTML or arbitrary rewriting proxy.
@@ -97,7 +89,6 @@ def read_static(slug,path):
  if slug=='datachronos':
   s=re.sub(r'<option(?:\s[^>]*)?>(?:100000|300000|100,000|300,000)</option>','',s)
   if path=='/':s=s.replace('</body>','<p>Public gateway: only 10,000 events allowed per run; larger original workload local-only.</p></body>')
- if slug=='infermesh' and path=='/':s=s.replace('id="trace" type="file"','id="trace" type="file" disabled').replace('</body>','<p>Public gateway: generated synthetic workloads only (file upload disabled).</p></body>')
  if slug=='revenue-reconcile' and path=='/':s=s.replace('Inspect or edit bounded source documents','Inspect original synthetic source documents').replace('<textarea id=docs','<textarea readonly id=docs')
  return s.encode(),MIMES[f.suffix]
 def strict_json(b):
@@ -139,17 +130,7 @@ def fixture_only(slug,body,path=None):
    return
   valid=[{'spans':c['spans'],'normal':e['baseline_spans']} if slug=='incident-atlas' else c['case'] for c in e['cases']]
   if q not in valid:raise ValueError('fixture only')
- if slug=='infermesh' and (not isinstance(q,dict) or set(q)!={'seed','count','scenario'}):raise ValueError('generated workload only')
  if slug=='datachronos' and (not isinstance(q,dict) or q.get('events')!=10000):raise ValueError('public max 10k events')
- if slug=='agentproof' and q!={}:raise ValueError('fixed fixture only')
-def fixed_agentproof():
- global child,peak_kb,active
- tidy();active="agentproof";child=spawn(['node',str(HERE/'agentproof-public.mjs'),AGENT_MODE],HERE,stdout=subprocess.PIPE)
- try:
-  out,_=child.communicate(timeout=API_TIMEOUT)
-  if child.returncode or len(out)>MAX_RESULT:raise RuntimeError('fixture unavailable')
-  return 200,out,'application/json'
- finally:tidy()
 def reap():
  while True:
   time.sleep(2)
@@ -188,9 +169,9 @@ class Handler(BaseHTTPRequestHandler):
   if self.headers.get('Origin') not in (None,self.server.origin):return self.send(403,{'error':'origin'})
   if self.headers.get('Sec-Fetch-Site')=='cross-site':return self.send(403,{'error':'origin'})
   if '%' in self.path or '..' in self.path or '?' in self.path or '#' in self.path or '\\' in self.path:return self.send(400,{'error':'path'})
-  if method=='GET' and self.path=='/health':return self.send(200,{'status':'ok','products':len(SLUGS),'peak_rss_kib':peak_kb,'rss_cap_mib':RSS_CAP_KB//1024,'agentproof_guest_mode':AGENT_MODE,'measurements':dict(MEASURE),'scope':'bounded guest sandbox'})
+  if method=='GET' and self.path=='/health':return self.send(200,{'status':'ok','products':len(SLUGS),'peak_rss_kib':peak_kb,'rss_cap_mib':RSS_CAP_KB//1024,'measurements':dict(MEASURE),'scope':'bounded guest sandbox'})
   if method=='GET' and self.path=='/':
-   b='<h1>Ten runnable engineering sandboxes</h1><p>Fixed synthetic inputs only; one active compute session; do not submit real data.</p>'+''.join('<p><a href="/apps/'+s+'/">'+s+'</a></p>' for s in SLUGS)
+   b='<h1>Five retained engineering sandboxes</h1><p>Fixed synthetic inputs only; one active compute session; do not submit real data.</p>'+''.join('<p><a href="/apps/'+s+'/">'+s+'</a></p>' for s in SLUGS)
    return self.send(200,b.encode(),'text/html; charset=utf-8')
   m=re.fullmatch(r'/apps/([a-z-]+)(/.*)',self.path)
   if not m or m[1] not in SLUGS:return self.send(404,{'error':'not found'})
@@ -203,14 +184,9 @@ class Handler(BaseHTTPRequestHandler):
    d=read_static(slug,path)
    return self.send(200,*d,session=session if not cookie else None) if d else self.send(404,{'error':'not found'})
   # These original recorded artifacts are informational GETs; execution POSTs remain live.
-  recorded={('labscope','/api/recorded-llm-v1'):'recorded/llm-v1.json',('labscope','/api/recorded-uci-v1'):'recorded/uci-v1.json',('labscope','/api/recorded-provenance-v1'):'recorded/provenance-v1.json',('infermesh','/api/benchmark'):'artifacts/benchmark.json',('infermesh','/api/cpu-probe'):'artifacts/cpu_probe.json',('datachronos','/api/benchmark'):'artifacts/benchmark.json',('datachronos','/api/adaptive-benchmark'):'artifacts/adaptive-benchmark.json'}
+  recorded={('datachronos','/api/benchmark'):'artifacts/benchmark.json',('datachronos','/api/adaptive-benchmark'):'artifacts/adaptive-benchmark.json'}
   if method=='GET' and (slug,path) in recorded:
    raw=(ROOT/slug/recorded[(slug,path)]).read_bytes()
-   if slug=='labscope':
-    try:
-     pins=json.loads((ROOT/slug/'recorded/pins.json').read_text()); valid=hashlib.sha256(raw).hexdigest()==pins[path]
-    except (OSError,KeyError,ValueError):valid=False
-    if not valid:return self.send(409,{'error':'recorded evidence digest mismatch'})
    if len(raw)>MAX_RESULT:return self.send(413,{'error':'response limit'})
    return self.send(200,raw,session=session if not cookie else None)
   body=b''
@@ -226,21 +202,16 @@ class Handler(BaseHTTPRequestHandler):
   if not LOCK.acquire(timeout=3 if method=='GET' else 0):return self.send(429,{'error':'compute busy; retry'})
   try:
    t=time.monotonic()
-   q,limit=(IMAGE_RATE,240) if slug=='visionforge' and method=='GET' and path.startswith('/image/') else (RATE,60)
+   q,limit=RATE,60
    while q and q[0]<t-60:q.popleft()
    if len(q)>=limit:return self.send(429,{'error':'global workload limit'})
    q.append(t)
-   if slug=='agentproof':
-    if AGENT_MODE=='postgres' and RSS_CAP_KB<800*1024:return self.send(503,{'error':'AgentProof requires >=1 GiB hosting tier; this memory budget is not sufficient'})
-    if child and active in STATE and lease!=session and time.monotonic()-last<TTL and time.monotonic()-lease_start<180:raise Busy()
-    fixture_only(slug,body);status,out,mime=fixed_agentproof()
-   else:
-    launch(slug,session)
-    if method=='POST':fixture_only(slug,body,path)
-    if slug=='datachronos' and path=='/api/scenarios':status,out,mime=proxy(method,path);v=json.loads(out);v['sizes']=[10000];out=json.dumps(v).encode()
-    else:status,out,mime=proxy(method,path,body)
-    # Stateless child doesn't need to retain state; kill to release memory.
-    if slug not in STATE:tidy()
+   launch(slug,session)
+   if method=='POST':fixture_only(slug,body,path)
+   if slug=='datachronos' and path=='/api/scenarios':status,out,mime=proxy(method,path);v=json.loads(out);v['sizes']=[10000];out=json.dumps(v).encode()
+   else:status,out,mime=proxy(method,path,body)
+   # Stateless child doesn't need to retain state; kill to release memory.
+   if slug not in STATE:tidy()
    return self.send(status,out,mime,session=session if not cookie else None)
   except Busy:return self.send(429,{'error':'other guest has active synthetic session; retry after 120s'})
   except ValueError:return self.send(400,{'error':'approved synthetic fixture or request limit required'})

@@ -13,12 +13,9 @@ def call(path,obj=None,code=200,headers=None,client=op):
 def get(s,p):return call('/apps/'+s+p)
 def post(s,p,b,code=200):return call('/apps/'+s+p,b,code)
 def main():
- for s in ['agentproof','contractops','datachronos','dispute-trace','incident-atlas','infermesh','labscope','revenue-reconcile','supplymesh','visionforge']:
+ for s in ['contractops','datachronos','dispute-trace','incident-atlas','revenue-reconcile']:
   assert b'<html' in get(s,'/').lower(),s
- print('PASS ten route UIs',flush=True)
- if os.environ.get('SMALL_TIER')=='1':post('agentproof','/api/run',{},503);print('PASS AgentProof explicitly unavailable at 512 MiB tier',flush=True)
- else:
-  a=post('agentproof','/api/run',{});assert a['gates']=={'before_quorum':403,'foreign_tenant':403,'approval_1':200,'approval_2':200,'execute':200,'same_key':200,'receipt_verified':True,'effect_rows':1} and a['receipt']['amountCents']==100 and a['receipt']['seq']==1 and a['receipt']['encoding']=='sqlite-json-array-v1';print('PASS agentproof',flush=True)
+ print('PASS five retained route UIs',flush=True)
  c=get('contractops','/catalog');assert 'partial' in c['contracts']
  dates={'valid_at':'2026-12-28','known_at':'2026-12-28','as_of':'2026-12-28'}
  r=post('contractops','/run',{'contract':'partial',**dates})
@@ -39,14 +36,12 @@ def main():
   else:assert r['selected']==c['truth']=='ledger-db' and r['status']=='HYPOTHESIS' and r['span_count']==len(c['spans'])
   post(s,'/api/analyze',{},400);print('PASS',s,flush=True)
   if s=='incident-atlas':r=post(s,'/api/reproduce',{'case_id':'holdout-db'});assert r['status']=='REPRODUCED_LOCAL_FIXTURE' and r['minimal_spans']<r['original_spans'] and r['repaired_status']=='NO_ERROR_OBSERVED';print('PASS Incident Atlas bounded replay',flush=True)
- get('infermesh','/api/health');r=post('infermesh','/api/simulate',{'seed':42,'count':40,'scenario':'mixed'});assert [x['policy'] for x in r['results']]==['fcfs','shortest','deadline-fair','cache-fair'] and all(x['metrics']['requests']==40 for x in r['results']) and r['results'][0]['metrics']['makespan_ms']==1024;print('PASS infermesh',flush=True)
- a=post('labscope','/run',{'split':'heldout','candidate':'reference'});m=a['manifest'];assert m['case_count']==m['pass_count']==m['exact_pass_count']==36 and m['metamorphic_pass_count']==36;assert get('labscope','/runs/'+a['sha256'])==a;print('PASS labscope',flush=True)
  d=get('revenue-reconcile','/api/case/split_receipts');a=post('revenue-reconcile','/api/analyze',d);assert a['exact']['status']=='PROPOSE_REVIEW' and a['exact']['allocation']=={'INV-01/L1':{'GR-01/L1':4,'GR-02/L1':6}} and a['exact']['review_packet'][0]['net_cents']==1250 and a['exact']['external_effects']==0;post('revenue-reconcile','/api/analyze',{'documents':[]},400);print('PASS revenue-reconcile',flush=True)
- a=post('supplymesh','/api/v1/optimize',{'risk':.65,'service_floor':0});assert a['status']=='OPTIMAL' and abs(a['plan']['purchase_cost']-12538.69295789233)<1e-6;print('supplymesh',a['status'],flush=True)
- if a['status']=='OPTIMAL':
-  o=a['review_offer'];r=post('supplymesh','/api/v1/review',{'token':o['token'],'digest':o['digest'],'decision':'accept_for_planning'});assert r['decision']=='accept_for_planning' and r['external_effect'] is False
- print('PASS supplymesh',flush=True)
- e=get('visionforge','/release-evidence');assert e['verified'] and e['decision']=='BLOCK';a=post('visionforge','/run',{'budget':12});m=a['manifest'];assert m['budget']==12 and m['release_qa']['automatic_release_enabled'] is False and m['release_qa']['real_photo']['decision']=='BLOCK' and set(m['metrics'])=={'random','uncertainty','hybrid','single_feature_baseline'};assert get('visionforge','/runs/'+a['sha256'])==a;assert get('visionforge','/image/heldout/1.png')[:8]==b'\x89PNG\r\n\x1a\n';print('PASS visionforge',flush=True)
+ for s in ['agentproof','infermesh','labscope','supplymesh','visionforge']:
+  call('/apps/'+s+'/',code=404)
+  call('/apps/'+s+'/run',{},404)
+ assert call('/health')['products']==5
+ print('PASS retired routes unavailable in pruned gateway',flush=True)
  for p in ['/apps/unknown/','/apps/revenue-reconcile/run','/apps/agentproof/agentproof/issue','/apps/revenue-reconcile/../../README.md','/apps/visionforge/%2e%2e/secret']:
   call(p,code=400 if '..' in p or '%' in p else 404)
  call('/apps/revenue-reconcile/api/cases',code=403,headers={'Origin':'https://bad.invalid'})

@@ -36,16 +36,14 @@ jobs:
           python --version
           python -m pip install -r products-host-stage/requirements.txt
           python -m pip install -r products-stage/incident-atlas/v3/requirements.txt
-          (cd products-stage/agentproof && npm ci --ignore-scripts)
-          (cd controlplane-db-stage && npm ci --ignore-scripts)
           (cd architecture/three-plane-reference && npm ci --ignore-scripts)
       - name: Independently runnable local suites
         run: |
           "$PG_BIN_DIR/postgres" --version
           sha256sum -c SHA256SUMS
+          (cd evidence/scenario-assurance && sha256sum -c SHA256SUMS)
           (cd products-stage/incident-atlas/v3 && sha256sum -c SHA256SUMS)
           python reproduce.py
-          (cd products-stage/infermesh && OPENBLAS_CORETYPE=Nehalem python -m unittest discover -s tests -v)
           (cd products-stage/datachronos && python -m unittest test_persistence -v)
           (cd products-stage/datachronos && python -m unittest test_human_workflows -v && python test_human_http.py && node test_human_ui.mjs)
           bash products-stage/datachronos/v3/test-native.sh
@@ -72,4 +70,12 @@ jobs:
           bash architecture/public-staging-v3/tests/run-atlas-browser.sh
           export CHROMIUM_BIN="$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
           (cd products-stage/datachronos && python test_human_browser.py)
+          export CHROMIUM_PATH="$CHROMIUM_BIN" PORT=46212
+          export V2_BROWSER_EVIDENCE_DIR="$RUNNER_TEMP/guest-v2"
+          python products-host-stage/gateway.py > "$RUNNER_TEMP/guest-gateway.log" 2>&1 &
+          gateway_pid=$!
+          trap 'kill "$gateway_pid" 2>/dev/null || true' EXIT
+          for i in $(seq 1 40); do curl -fsS "http://127.0.0.1:$PORT/health" && break; sleep 1; done
+          python products-host-stage/tests/browser.py "http://127.0.0.1:$PORT"
+          python products-host-stage/tests/v2_browser.py "http://127.0.0.1:$PORT"
           git diff --exit-code
