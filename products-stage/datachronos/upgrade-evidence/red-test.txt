@@ -1,0 +1,17 @@
+test_reopen_retains_head_and_original_digest (__main__.PersistenceTests.test_reopen_retains_head_and_original_digest) ... ERROR
+
+======================================================================
+ERROR: test_reopen_retains_head_and_original_digest (__main__.PersistenceTests.test_reopen_retains_head_and_original_digest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/manaz-upgrade-chronos/existing/test_persistence.py", line 48, in test_reopen_retains_head_and_original_digest
+    second = Warehouse(self.path)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/manaz-upgrade-chronos/existing/engine.py", line 62, in __init__
+    self.db.executescript(SCHEMA)
+sqlite3.OperationalError: table snapshot already exists
+
+----------------------------------------------------------------------
+Ran 1 test in 0.320s
+
+FAILED (errors=1)

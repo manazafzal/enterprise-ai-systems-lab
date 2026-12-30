@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "<stdin>", line 3, in <module>
+AssertionError: old local registry exposes only 6 services
+Expected old failure exit: 1

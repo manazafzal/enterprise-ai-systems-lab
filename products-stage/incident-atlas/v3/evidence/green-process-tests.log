@@ -1,0 +1,15 @@
+test_budget_counts_baseline_and_repeats (test_diagnosis.ActualProcesses.test_budget_counts_baseline_and_repeats) ... ok
+test_exhaustive_independent_small_oracle (test_diagnosis.ActualProcesses.test_exhaustive_independent_small_oracle) ... ok
+test_healthy_and_broken_parent_marker (test_diagnosis.ActualProcesses.test_healthy_and_broken_parent_marker) ... ok
+test_missing_and_flaky_review (test_diagnosis.ActualProcesses.test_missing_and_flaky_review) ... ok
+test_stateful_order_and_nonmonotonic_counterexamples (test_diagnosis.ActualProcesses.test_stateful_order_and_nonmonotonic_counterexamples) ... ok
+test_twenty_process_masked_chain_and_repeat_confidence (test_diagnosis.ActualProcesses.test_twenty_process_masked_chain_and_repeat_confidence) ... ok
+test_validation (test_diagnosis.ActualProcesses.test_validation) ... ok
+test_asof_prevents_future_attribution (test_diagnosis.PublicNoticeReplay.test_asof_prevents_future_attribution) ... ok
+test_bad_timestamps_and_duplicate_rows (test_diagnosis.PublicNoticeReplay.test_bad_timestamps_and_duplicate_rows) ... ok
+test_correlated_and_synthetic_contradiction (test_diagnosis.PublicNoticeReplay.test_correlated_and_synthetic_contradiction) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 7.171s
+
+OK

@@ -1,0 +1,5 @@
+status REPRODUCED_INTERVENTION_SET logged search 63 actual runs 72 budget 64
+Traceback (most recent call last):
+  File "<stdin>", line 11, in <module>
+AssertionError: verification repeats are omitted from execution budget
+Expected old failure exit: 1

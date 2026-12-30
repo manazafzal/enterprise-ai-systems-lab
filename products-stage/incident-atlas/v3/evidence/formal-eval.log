@@ -1,0 +1,331 @@
+{
+  "scope": "Fixed local synthetic schedules and deliberately degraded telemetry; no field causal accuracy.",
+  "seeded_cases": [
+    {
+      "seed": 20261230,
+      "fixture_oracle_actions": [
+        "s06",
+        "s17",
+        "s18"
+      ],
+      "oracle_definition": "Each faulty owned adapter must be substituted by construction; not exhaustive production oracle.",
+      "oracle": {
+        "actions": [
+          "s06",
+          "s17",
+          "s18"
+        ],
+        "intervention_count": 3,
+        "feasible": true,
+        "count_regret": 0,
+        "blast_radius_proxy": {
+          "services": 3,
+          "affected_route_groups": 2
+        }
+      },
+      "bounded_search": {
+        "actions": [
+          "s06",
+          "s17",
+          "s18"
+        ],
+        "intervention_count": 3,
+        "feasible": true,
+        "count_regret": 0,
+        "blast_radius_proxy": {
+          "services": 3,
+          "affected_route_groups": 2
+        }
+      },
+      "leaf_baseline": {
+        "actions": [
+          "s06",
+          "s17"
+        ],
+        "intervention_count": 2,
+        "feasible": false,
+        "count_regret": null,
+        "blast_radius_proxy": {
+          "services": 2,
+          "affected_route_groups": 2
+        }
+      },
+      "bounded_search_total_executions": 78,
+      "leaf_repeated_probe_executions": 3,
+      "baseline_reset_hashes": [
+        "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651"
+      ]
+    },
+    {
+      "seed": 20261231,
+      "fixture_oracle_actions": [
+        "s00",
+        "s08",
+        "s19"
+      ],
+      "oracle_definition": "Each faulty owned adapter must be substituted by construction; not exhaustive production oracle.",
+      "oracle": {
+        "actions": [
+          "s00",
+          "s08",
+          "s19"
+        ],
+        "intervention_count": 3,
+        "feasible": true,
+        "count_regret": 0,
+        "blast_radius_proxy": {
+          "services": 3,
+          "affected_route_groups": 3
+        }
+      },
+      "bounded_search": {
+        "actions": [
+          "s00",
+          "s08",
+          "s19"
+        ],
+        "intervention_count": 3,
+        "feasible": true,
+        "count_regret": 0,
+        "blast_radius_proxy": {
+          "services": 3,
+          "affected_route_groups": 3
+        }
+      },
+      "leaf_baseline": {
+        "actions": [
+          "s00",
+          "s08",
+          "s19"
+        ],
+        "intervention_count": 3,
+        "feasible": true,
+        "count_regret": 0,
+        "blast_radius_proxy": {
+          "services": 3,
+          "affected_route_groups": 3
+        }
+      },
+      "bounded_search_total_executions": 108,
+      "leaf_repeated_probe_executions": 3,
+      "baseline_reset_hashes": [
+        "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651"
+      ]
+    },
+    {
+      "seed": 20270101,
+      "fixture_oracle_actions": [
+        "s07",
+        "s15",
+        "s17"
+      ],
+      "oracle_definition": "Each faulty owned adapter must be substituted by construction; not exhaustive production oracle.",
+      "oracle": {
+        "actions": [
+          "s07",
+          "s15",
+          "s17"
+        ],
+        "intervention_count": 3,
+        "feasible": true,
+        "count_regret": 0,
+        "blast_radius_proxy": {
+          "services": 3,
+          "affected_route_groups": 2
+        }
+      },
+      "bounded_search": {
+        "actions": [
+          "s07",
+          "s15",
+          "s17"
+        ],
+        "intervention_count": 3,
+        "feasible": true,
+        "count_regret": 0,
+        "blast_radius_proxy": {
+          "services": 3,
+          "affected_route_groups": 2
+        }
+      },
+      "leaf_baseline": {
+        "actions": [
+          "s07",
+          "s15"
+        ],
+        "intervention_count": 2,
+        "feasible": false,
+        "count_regret": null,
+        "blast_radius_proxy": {
+          "services": 2,
+          "affected_route_groups": 2
+        }
+      },
+      "bounded_search_total_executions": 108,
+      "leaf_repeated_probe_executions": 3,
+      "baseline_reset_hashes": [
+        "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651"
+      ]
+    }
+  ],
+  "degraded_observability": [
+    {
+      "regime": "drop20",
+      "observed_spans": 14,
+      "manifest_emitted_count": 18,
+      "issues": [
+        "coverage_manifest_mismatch",
+        "trace_route_mismatch",
+        "unexpected_spans"
+      ],
+      "naive_leaf_baseline": [
+        "s02",
+        "s14"
+      ],
+      "baseline_exact_oracle_match": false,
+      "bounded_status": "REVIEW",
+      "reason": "collector visibility failure",
+      "execution_count": 3,
+      "oracle_actions_for_evaluation_only": [
+        "s02",
+        "s04",
+        "s14"
+      ]
+    },
+    {
+      "regime": "drop50",
+      "observed_spans": 9,
+      "manifest_emitted_count": 18,
+      "issues": [
+        "coverage_manifest_mismatch",
+        "trace_route_mismatch",
+        "unexpected_spans"
+      ],
+      "naive_leaf_baseline": [
+        "s02",
+        "s12"
+      ],
+      "baseline_exact_oracle_match": false,
+      "bounded_status": "REVIEW",
+      "reason": "collector visibility failure",
+      "execution_count": 3,
+      "oracle_actions_for_evaluation_only": [
+        "s02",
+        "s04",
+        "s14"
+      ]
+    },
+    {
+      "regime": "clock-skew",
+      "observed_spans": 18,
+      "manifest_emitted_count": 18,
+      "issues": [
+        "broken_w3c_context",
+        "temporal_nesting",
+        "temporal_route_mismatch",
+        "unresolved_failure"
+      ],
+      "naive_leaf_baseline": [
+        "s02",
+        "s14"
+      ],
+      "baseline_exact_oracle_match": false,
+      "bounded_status": "REVIEW",
+      "reason": "collector visibility failure",
+      "execution_count": 3,
+      "oracle_actions_for_evaluation_only": [
+        "s02",
+        "s04",
+        "s14"
+      ]
+    },
+    {
+      "regime": "decoy-traffic",
+      "observed_spans": 19,
+      "manifest_emitted_count": 19,
+      "issues": [
+        "trace_route_mismatch",
+        "unexpected_spans"
+      ],
+      "naive_leaf_baseline": [
+        "s02",
+        "s14"
+      ],
+      "baseline_exact_oracle_match": false,
+      "bounded_status": "REVIEW",
+      "reason": "collector visibility failure",
+      "execution_count": 3,
+      "oracle_actions_for_evaluation_only": [
+        "s02",
+        "s04",
+        "s14"
+      ]
+    }
+  ],
+  "ordered_oracle": {
+    "oracle_budget": 195,
+    "oracle_actual_executions": 195,
+    "successful_sequences": 3,
+    "oracle_minimum_count": 3,
+    "oracle_minimal_sequences": [
+      [
+        "s02",
+        "s04",
+        "s14"
+      ]
+    ],
+    "bounded_ordered_search": {
+      "actions": [
+        "s02",
+        "s04",
+        "s14"
+      ],
+      "intervention_count": 3,
+      "feasible": true,
+      "count_regret": 0,
+      "blast_radius_proxy": {
+        "services": 3,
+        "affected_route_groups": 2
+      }
+    },
+    "bounded_search_executions": 69,
+    "leaf_baseline": {
+      "actions": [
+        "s02",
+        "s14"
+      ],
+      "intervention_count": 2,
+      "feasible": false,
+      "count_regret": null,
+      "blast_radius_proxy": {
+        "services": 2,
+        "affected_route_groups": 2
+      }
+    },
+    "reverse_counterexample": {
+      "sequence": [
+        "s14",
+        "s04",
+        "s02"
+      ],
+      "feasible": false
+    },
+    "strict_superset_counterexample": {
+      "sequence": [
+        "s02",
+        "s04",
+        "s14",
+        "s07"
+      ],
+      "feasible": false
+    },
+    "reset_digest": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+    "scope": "Exhaustive distinct actions in four-transition owned stateful fixture only."
+  },
+  "metric_contract": {
+    "count_regret": "feasible intervention count minus known fixture oracle count; null if infeasible or abstained",
+    "blast_radius_proxy": "distinct touched fixture services and route groups, not measured real system blast radius",
+    "local_execution_cost": "all repeated candidate calls count toward fixed budget; independent oracle probes separately counted"
+  },
+  "limitations": "No production causal proof; healthy/partial/mixed outcomes abstain where evidence insufficient. Leaf baseline strong for visible independent faults, no global superiority."
+}

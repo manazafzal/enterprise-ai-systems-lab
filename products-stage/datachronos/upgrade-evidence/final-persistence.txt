@@ -1,0 +1,14 @@
+test_affected_mode_keeps_legacy_snapshot_hashes_available_and_audits_untouched (__main__.PersistenceTests.test_affected_mode_keeps_legacy_snapshot_hashes_available_and_audits_untouched) ... ok
+test_affected_mode_rejects_touched_account_corruption (__main__.PersistenceTests.test_affected_mode_rejects_touched_account_corruption) ... ok
+test_audit_detects_corruption_and_freezes (__main__.PersistenceTests.test_audit_detects_corruption_and_freezes) ... ok
+test_effective_recorded_time_and_digests (__main__.PersistenceTests.test_effective_recorded_time_and_digests) ... ok
+test_event_revision_immutable_except_one_way_interval_close (__main__.PersistenceTests.test_event_revision_immutable_except_one_way_interval_close) ... ok
+test_process_crash_rolls_back_and_restarts (__main__.PersistenceTests.test_process_crash_rolls_back_and_restarts) ... ok
+test_reopen_retains_head_and_original_digest (__main__.PersistenceTests.test_reopen_retains_head_and_original_digest) ... ok
+test_two_processes_serialize_with_transaction_owned_head (__main__.PersistenceTests.test_two_processes_serialize_with_transaction_owned_head) ... ok
+test_wal_contention_retries_bounded_and_stale_manifest_denied (__main__.PersistenceTests.test_wal_contention_retries_bounded_and_stale_manifest_denied) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 6.614s
+
+OK
