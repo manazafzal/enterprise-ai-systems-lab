@@ -6,6 +6,32 @@
 
 [Portfolio](https://manazafzal.com.au/) · [CV](https://manazafzal.com.au/cv/) · [Frontier Enterprise AI](https://github.com/manazafzal/frontier-enterprise-ai) · [LinkedIn](https://www.linkedin.com/in/manazafzal/)
 
+This repository contains the **current source research releases of DataChronos and Incident Atlas**, plus bounded supporting systems and historical guest experiments.
+
+## Featured systems
+
+| System | Current source | Public workbench | Recorded tests |
+|---|---|---|---|
+| DataChronos | [v3](products-stage/datachronos/v3/) | [Run app](https://manazafzal.com.au/apps/datachronos/v3/) | [1,200 scenarios](evidence/scenario-assurance/datachronos/) |
+| Incident Atlas | [v3](products-stage/incident-atlas/v3/) | [Run app](https://manazafzal.com.au/apps/incident-atlas/v3/) | [1,264 scenarios](evidence/scenario-assurance/atlas/) |
+
+The recorded source assurance is local; the public workbenches expose bounded demonstration capabilities.
+
+## Selected supporting studies
+
+| Study | Source | Demonstration |
+|---|---|---|
+| ContractOps | [Implementation](products-stage/contractops/) | [Run guest](https://manazafzal.com.au/apps/contractops/) |
+| RevenueReconcile | [Implementation](products-stage/revenue-reconcile/) | [Run guest](https://manazafzal.com.au/apps/revenue-reconcile/) |
+| Dispute Trace | [Implementation](products-stage/dispute-trace/) | [Run guest](https://manazafzal.com.au/apps/dispute-trace/) |
+
+[Complete portfolio index: six featured systems and eight supporting studies](https://github.com/manazafzal/frontier-enterprise-ai/blob/main/PORTFOLIO.md) · [Curated Lab](https://manazafzal.com.au/lab/)
+
+<details>
+<summary><strong>Historical guest catalog, reproduction instructions and earlier evidence</strong></summary>
+
+The following documentation describes the original ten-study guest release. It is preserved for reproducibility; AgentProof is related approval-control research, older DataChronos and Incident Atlas guest routes are earlier versions, and the remaining guests are archival.
+
 Ten runnable studies explore how to test AI systems and operational decisions. Each pairs a guest application with source code, fixtures and a local verification workflow.
 
 ## Start with two experiments
@@ -84,3 +110,5 @@ The baseline is the verified portable release ZIP SHA256 312361f5abc94a7439cffd9
 No claim of production completeness, real-world model superiority or certification. Prior benchmarks vary with hardware/timing. Any missed dependencies, changed expected outcomes, or reproducibility failures must be reported rather than silently replacing test expectations.
 
 Fresh-run evidence and exact counts: see verification/RESULTS.md and raw clean-run logs. Optional shared browser suite: start gateway in a separate local process then run `CHROMIUM_PATH=/path/to/chromium python products-host-stage/tests/browser.py http://127.0.0.1:8080`; install `playwright==1.62.0` separately.
+
+</details>
