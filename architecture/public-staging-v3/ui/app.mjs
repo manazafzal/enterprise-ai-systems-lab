@@ -1,0 +1,62 @@
+const PUBLIC_ANON = '__PUBLIC_ANON_KEY__';
+const app=document.body.dataset.study;
+const $=id=>document.getElementById(id);
+const control=$('view'),run=$('run'),status=$('server-status'),result=$('result');
+const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=String(text);if(cls)e.className=cls;return e};
+const counts=x=>typeof x==='number'?x.toLocaleString('en-AU'):String(x??'—');
+function money(minor) {
+  try {const n=BigInt(minor),v=n<0n?-n:n;return (n<0n?'−':'')+'£'+(v/100n).toLocaleString('en-AU')+'.'+(v%100n).toString().padStart(2,'0')} catch{return 'Unavailable'}
+}
+function metrics(rows) {
+ const grid=node('div',undefined,'metric-grid');
+ for(const [label,value] of rows){const card=node('div',undefined,'metric-card');card.append(node('strong',value),node('span',label));grid.append(card)}
+ return grid;
+}
+function table(title,headers,rows) {
+ const wrap=node('div',undefined,'table-wrap'),t=node('table',undefined,'rows'),head=node('thead'),row=node('tr');
+ for(const v of headers)row.append(node('th',v));head.append(row);t.append(head);const body=node('tbody');
+ for(const values of rows){const tr=node('tr');for(const v of values)tr.append(node('td',v??'—'));body.append(tr)}t.append(body);wrap.append(t);
+ result.append(node('h3',title),wrap);
+}
+function raw(data){const d=node('details'),s=node('summary','Inspect exact server response'),p=node('pre',JSON.stringify(data,null,2));d.append(s,p);result.append(d)}
+function text(v){return typeof v==='string'?v:v===null||v===undefined?'—':JSON.stringify(v)}
+function chronos(data){
+ if(data.study!=='DataChronos v3'||!data.summary||data.currency!=='GBP')throw Error('Unexpected server data');
+ const s=data.summary;
+ result.append(node('h2',data.view==='baseline'?'Published baseline':'Synthetic corrected view'),metrics([
+ ['Total · exact integer pence',money(s.amount_pence)],['Events',counts(s.events)],['Effective days / account keys',counts(s.daily_keys)],['Source version',counts(data.version)]
+ ]),node('p','Effective through '+data.effective_through+' · known at '+data.recorded_at,'muted'),node('p',data.scope));
+ table('Daily ledger totals',['Effective date','Rows','Amount'],(s.daily_totals??[]).map(v=>[v.effective_on,counts(v.events),money(v.amount_pence)]));
+ table('Rebuild and integrity audit',['Version','Mismatch keys','Incorrect digests','Disposition'],(data.audit??[]).map(v=>[v.version,v.mismatched_keys,v.incorrect_digests,text(v.result)]));
+}
+function atlas(data){
+ if(data.schema_version!=='portfolio-v3-atlas/1'||data.health?.database_read!==true||data.health?.all_replay_checks_pass!==true)throw Error('Server evidence unavailable');
+ const runs=data.audit_outcomes??[],last=runs.at(-1),r=last?.result??{};
+ result.append(node('h2',data.incident.title),metrics([
+ ['Persisted replay disposition',last?.status??r.status??'REVIEW'],['Recorded outcomes',counts(data.health.audit_count)],['Observed signals',counts(data.health.observation_count)],['Independent database replay','PASS']
+ ]),node('p',data.limits,'muted'));
+ if(r.executions!==undefined)result.append(metrics([['Recorded local executions',counts(r.executions)],['Declared trial budget',counts(r.max_executions)],['One-minimal substitution',text(r.one_minimal??null)]]));
+ table('Versioned audit outcomes',['As-of time','Disposition','Engine'],runs.map(x=>[x.as_of,x.status,x.engine_version]));
+ if(Array.isArray(r.trial_groups))table('Recorded intervention trials',['Repair or order','Successful / repeated','Outcome'],r.trial_groups.map(x=>[text(x.repairs??x.order),counts(x.successes)+' / '+counts(x.repeats),text(x.state)]));
+ result.append(node('p','The database rechecks persisted experiments. Live local service processes are not restarted by this public page.','muted'));
+}
+function register(data){
+ if(data.mode!=='CURATED_PERSISTED_POSTGRES_PUBLIC_RESEARCH'||!Array.isArray(data.cases))throw Error('Unexpected server data');
+ const cases=data.cases;result.append(node('h2','Evidence-first review'),metrics([['Curated records',counts(cases.length)],['Current disposition',data.status],['Official source excerpts',counts(data.anchors?.length)],['Actual independent reviewers','None recorded']]),node('p',data.scope,'muted'));
+ for(const c of cases){const d=node('details'),name=node('summary',c.id+' · '+c.status);d.append(name,node('p',c.reason??'Review required'));
+  const facts=node('div',undefined,'facts');for(const [field,f] of Object.entries(c.facts??{})){const card=node('article');card.append(node('strong',field),node('p','Proposed '+text(f.value??f.proposed_value)+' · '+text(f.confirmed_by??'unconfirmed'),'muted'));const leaf=c.proof_trace?.leaves?.find(x=>x.field===field);card.append(node('p','Truth: '+text(leaf?.truth)+' · UTF-8 byte range '+text(leaf?.byte_start)+'–'+text(leaf?.byte_end),'muted'));const span=f.text_span;card.append(node('p',text(span?.text??span??'No supporting quote'),'quote'));facts.append(card)}d.append(facts);result.append(d)}
+ if(data.modelEvidence)result.append(node('h3','Recorded offline model evidence'),node('p','Open the exact response to inspect the immutable model report and source hashes. No live model inference is claimed.','muted'));
+ result.append(node('p',data.confirmation??'No real adverse decision is permitted.','muted'));
+}
+let generation=0;async function load(){
+ const n=++generation;run.disabled=true;status.className='status';status.textContent='Contacting staging backend…';result.replaceChildren();try{
+ const params=new URLSearchParams();if(app==='chronos')params.set('view',control.value);if(app==='atlas')params.set('case',control.value);
+ const path='https://cqxtkeflcmydwdtkkjwh.supabase.co/functions/v1/portfolio-v3/'+app+(params.size?'?'+params:'');
+ const response=await fetch(path,{cache:'no-store',signal:AbortSignal.timeout(20000),headers:{Accept:'application/json',apikey:PUBLIC_ANON,Authorization:'Bearer '+PUBLIC_ANON}});
+ if(!response.ok)throw Error('Staging backend returned '+response.status);
+ const data=await response.json();if(n!==generation)return;
+ ({chronos,atlas,register}[app])(data);raw(data);status.className='status pass';status.textContent='LIVE SERVER RESPONSE · persisted staging evidence';
+ }catch(e){if(n!==generation)return;status.className='status hold';status.textContent='SERVER UNAVAILABLE · no result invented';result.replaceChildren(node('p',e.message,'muted'))}
+ finally{if(n===generation)run.disabled=false}
+}
+run.addEventListener('click',load);

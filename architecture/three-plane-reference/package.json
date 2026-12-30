@@ -1,0 +1,1 @@
+{"name":"plane-contract-reference","private":true,"type":"module","dependencies":{"pg":"8.16.3"},"scripts":{"test":"bash tests/run.sh"}}
