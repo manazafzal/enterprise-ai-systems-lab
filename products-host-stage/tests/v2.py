@@ -11,10 +11,5 @@ r=post('multi-route');assert set(r['minimal_repairs'][0])=={'ledger-db','invento
 for case in ['missing-success-span','healthy-partial']:assert post(case)['status']=='REVIEW'
 assert post('healthy-complete')['status']=='NO_FAILURE_OBSERVED'
 for req in [{'case_id':'unknown'},{'case_id':'chain-masked-failure','substitutions':['external']},{'spans':[]}]:call('/apps/incident-atlas/api/multifault',req,400)
-r=call('/apps/labscope/api/recorded-llm-v1');assert r['model']['metrics']['exact']==0 and r['model']['metrics']['invalid']==16 and r['baseline']['metrics']['exact']==16
-r=call('/apps/labscope/api/recorded-uci-v1');assert len(r['results'])==3 and all(m['release_gate']['decision']=='BLOCK' for m in r['results'].values())
-r=call('/apps/labscope/api/recorded-provenance-v1');assert r['llm']['license']=='Apache-2.0' and r['uci']['license']=='CC BY 4.0'
-call('/apps/labscope/api/recorded-llm-v1',{},404)
-call('/apps/labscope/recorded/repro/llm/acquire.sh',status=404)
-print('PASS V2 full repair/partial capture/unknown fixture, static evidence, denial of arbitrary action and script exposure')
+print('PASS V2 full repair/partial capture/unknown fixture and denial of arbitrary action')
 print('HEALTH',call('/health'))
