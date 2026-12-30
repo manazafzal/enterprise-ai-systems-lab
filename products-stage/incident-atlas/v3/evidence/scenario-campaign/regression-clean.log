@@ -1,0 +1,44 @@
+test_budget_counts_baseline_and_repeats (test_diagnosis.ActualProcesses.test_budget_counts_baseline_and_repeats) ... ok
+test_exhaustive_independent_small_oracle (test_diagnosis.ActualProcesses.test_exhaustive_independent_small_oracle) ... ok
+test_healthy_and_broken_parent_marker (test_diagnosis.ActualProcesses.test_healthy_and_broken_parent_marker) ... ok
+test_missing_and_flaky_review (test_diagnosis.ActualProcesses.test_missing_and_flaky_review) ... ok
+test_stateful_order_and_nonmonotonic_counterexamples (test_diagnosis.ActualProcesses.test_stateful_order_and_nonmonotonic_counterexamples) ... ok
+test_twenty_process_masked_chain_and_repeat_confidence (test_diagnosis.ActualProcesses.test_twenty_process_masked_chain_and_repeat_confidence) ... ok
+test_validation (test_diagnosis.ActualProcesses.test_validation) ... ok
+test_asof_prevents_future_attribution (test_diagnosis.PublicNoticeReplay.test_asof_prevents_future_attribution) ... ok
+test_bad_timestamps_and_duplicate_rows (test_diagnosis.PublicNoticeReplay.test_bad_timestamps_and_duplicate_rows) ... ok
+test_correlated_and_synthetic_contradiction (test_diagnosis.PublicNoticeReplay.test_correlated_and_synthetic_contradiction) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 6.055s
+
+OK
+test_alternatives_and_canonical_order (test_minimality.Minimality.test_alternatives_and_canonical_order) ... ok
+test_ordered_incomplete_ledger (test_minimality.Minimality.test_ordered_incomplete_ledger) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 2.200s
+
+OK
+test_single_deletion_is_not_arbitrary_subset_minimality (test_nonmonotone.NonMonotone.test_single_deletion_is_not_arbitrary_subset_minimality) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK
+test_bad_collector_shapes_are_reviewed (test_operator_inputs.OperatorInputs.test_bad_collector_shapes_are_reviewed) ... ok
+test_budget_not_boolean_or_fraction (test_operator_inputs.OperatorInputs.test_budget_not_boolean_or_fraction) ... ok
+test_interruptions_record_attempts (test_operator_inputs.OperatorInputs.test_interruptions_record_attempts) ... ok
+test_valid_control (test_operator_inputs.OperatorInputs.test_valid_control) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.004s
+
+OK
+test_date_only_rejected_as_input_error (test_notice_order.NoticeOrder.test_date_only_rejected_as_input_error) ... ok
+test_fractional_seconds_in_chronological_order (test_notice_order.NoticeOrder.test_fractional_seconds_in_chronological_order) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+OK

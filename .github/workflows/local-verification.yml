@@ -40,10 +40,12 @@ jobs:
           python reproduce.py
           (cd products-stage/infermesh && OPENBLAS_CORETYPE=Nehalem python -m unittest discover -s tests -v)
           (cd products-stage/datachronos && python -m unittest test_persistence -v)
+          (cd products-stage/datachronos && python -m unittest test_human_workflows -v && python test_human_http.py && node test_human_ui.mjs)
           bash products-stage/datachronos/v3/test-native.sh
           bash products-stage/datachronos/v3/test-model.sh --verify-only
           bash products-stage/datachronos/v3/test-model.sh
           bash products-stage/datachronos/v3/test-recovery.sh
+          bash products-stage/datachronos/v3/test-scenario-campaign.sh --output "$RUNNER_TEMP/chronos-cases.jsonl" > "$RUNNER_TEMP/chronos-campaign.json"
           (cd architecture/three-plane-reference && npm test)
           (cd products-stage/incident-atlas/v3 && python -m unittest discover -s tests -p 'test_diagnosis.py' -v)
           (cd products-stage/incident-atlas/v3 && python -m unittest discover -s tests -p 'test_minimality.py' -v)
@@ -51,6 +53,9 @@ jobs:
           (cd products-stage/incident-atlas/v3 && bash tests/run-postgres.sh)
           node --test architecture/public-staging-v3/tests/atlas-copy.test.mjs
           (cd products-stage/incident-atlas/v3 && python -m unittest discover -s tests -p 'test_nonmonotone.py' -v)
+          (cd products-stage/incident-atlas/v3 && python -m unittest discover -s tests -p 'test_operator_inputs.py' -v)
+          (cd products-stage/incident-atlas/v3 && python -m unittest discover -s tests -p 'test_notice_order.py' -v)
+          (cd products-stage/incident-atlas/v3 && python tests/scenario_campaign.py --output "$RUNNER_TEMP/atlas-scenarios.jsonl")
           git diff --exit-code
       - name: Browser replay on disposable PostgreSQL
         run: |
@@ -58,4 +63,6 @@ jobs:
           python -m playwright install --with-deps chromium
           export ATLAS_BROWSER_EVIDENCE_DIR="$RUNNER_TEMP/atlas"
           bash architecture/public-staging-v3/tests/run-atlas-browser.sh
+          export CHROMIUM_BIN="$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
+          (cd products-stage/datachronos && python test_human_browser.py)
           git diff --exit-code

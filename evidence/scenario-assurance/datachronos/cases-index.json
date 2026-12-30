@@ -1,0 +1,63 @@
+{
+  "cases": 1200,
+  "passed": 1200,
+  "families": {
+    "late-invoice": 40,
+    "zero-adjustment": 40,
+    "credit-note": 40,
+    "first-day": 40,
+    "last-day": 40,
+    "account-transfer": 40,
+    "date-correction": 40,
+    "sign-reversal": 40,
+    "void-invoice": 40,
+    "paired-offset": 40,
+    "multi-item-import": 40,
+    "exact-retry": 40,
+    "valid-key-different-payload": 40,
+    "old-parent": 40,
+    "closed-period": 40,
+    "unknown-account": 40,
+    "impossible-calendar-day": 40,
+    "fractional-minor-unit": 40,
+    "text-minor-unit": 40,
+    "amount-limit": 40,
+    "duplicate-id": 40,
+    "missing-id": 40,
+    "void-missing-invoice": 40,
+    "unknown-field": 40,
+    "reused-retired-identity": 40,
+    "mixed-valid-invalid-import": 40,
+    "equal-recorded-time": 40,
+    "backdated-record-time": 40,
+    "positive-infinity-record-time": 40,
+    "negative-infinity-record-time": 40
+  },
+  "uncompressed_sha256": "a885b522c297938c7bf25e7da511718af5c03dbe39eca4db9bd4054d4f2eeb60",
+  "shards": [
+    {
+      "path": "datachronos/cases-01.jsonl.gz",
+      "count": 300,
+      "sha256": "ea08758bf3166f9c11f1b76d6eb4dca477dff93d7f88d6d5b637303b6eb8de92",
+      "decompressed_sha256": "9b66616b763f0bd032f4367f0a3dc6c97d133068d09d816c8ac726d9d259ff1f"
+    },
+    {
+      "path": "datachronos/cases-02.jsonl.gz",
+      "count": 300,
+      "sha256": "db878967e024369c7f37f819d493666e42baef144f45f564b5f7474624b4b410",
+      "decompressed_sha256": "a352dd7197f65a8260af6e8b9806827cfd60e31e7e32847cfd39dbb91de2c234"
+    },
+    {
+      "path": "datachronos/cases-03.jsonl.gz",
+      "count": 300,
+      "sha256": "2dd005422aa2a5a1a711620b5efc71f765b25fd78dc324a4c23e6aa7fee9728f",
+      "decompressed_sha256": "1b7669185b85771bc4c3a55163efb41a015f05ab92268e953c885933a99b7648"
+    },
+    {
+      "path": "datachronos/cases-04.jsonl.gz",
+      "count": 300,
+      "sha256": "59da353eda7d9e2a05fa244dbc2b6632f0359900b5273fd8887169cddc33e988",
+      "decompressed_sha256": "013c568315cdbad23b4379423232f5f8a1ec8a76cc67e13e74cd087d7c441c81"
+    }
+  ]
+}

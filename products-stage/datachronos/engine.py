@@ -220,6 +220,7 @@ class Warehouse:
             d,c,a=self.affected(old,new);direct|=d;c7|=c;a30|=a;edges.append({"op":op,"id":eid,"old":old,"new":new})
         scope={"direct_keys":len(direct),"affected_features":len(direct|c7|a30),"accounts":len({a for a,d in direct|c7|a30}),"change_count":len(changes),"initial_events":self.n}
         if strategy not in ("incremental","full","static","adaptive"):raise ValueError("unknown strategy")
+        if strategy=="adaptive" and not planner:raise ValueError("calibrated planner required")
         chosen=("full" if scope["affected_features"]>=3000 else "incremental") if strategy=="static" else choose_strategy(scope,planner) if strategy=="adaptive" else strategy
         rec=self.db.execute("SELECT source_sha,feature_sha FROM receipt WHERE version=?",(parent,)).fetchone()
         manifest={"type":"LOCAL_SYNTHETIC_CORRECTION_PLAN","parent":parent,"schema_version":schema,"scope":scope,"requested_strategy":strategy,"chosen":chosen,"edges":edges,"direct_keys":sorted(direct),"trailing7_keys":sorted(c7),"trailing30_keys":sorted(a30),"rollback":{"parent":parent,"source_sha256":rec[0],"feature_sha256":rec[1],"method":"retain previous revision; no destructive overwrite"},"planner_sha256":hashlib.sha256(json.dumps(planner,sort_keys=True,separators=(',',':')).encode()).hexdigest() if planner else None}
@@ -231,7 +232,9 @@ class Warehouse:
     def apply(self,changes,schema=None,expected_parent=None,strategy="incremental",planner=None,approved_hash=None,verify_mode="full"):
         started=time.perf_counter();profile=self._begin_write();phase=time.perf_counter()
         try:
-            if expected_parent is not None and expected_parent!=self.version: raise ValueError("stale parent")
+            if expected_parent is not None:
+                valid_int(expected_parent,0,2**63-1)
+                if expected_parent!=self.version: raise ValueError("stale parent")
             if not isinstance(changes,list) or len(changes)>MAX_CHANGES: raise ValueError("bounded change batch")
             parent=self.version; v=parent+1
             prev=self.db.execute("SELECT schema_version FROM snapshot WHERE version=?",(parent,)).fetchone()[0]

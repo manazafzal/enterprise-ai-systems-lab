@@ -1,30 +1,40 @@
 """As-of public incident attribution review. Not automated root cause discovery."""
 from datetime import datetime, timezone
 import json
+import re
 from pathlib import Path
 DATA=Path(__file__).with_name('data')/'public-incidents.json'
 CLASSES=('SHARED_CONTROL_PLANE','REGIONAL_NETWORK_CAPACITY','INDEPENDENT_PRODUCT','OTHER_UNKNOWN')
 def ts(value):
-    if not isinstance(value,str) or not value.endswith('Z'):raise ValueError('UTC timestamp required')
+    if not isinstance(value,str) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{1,6})?Z',value):
+        raise ValueError('UTC timestamp required')
     try:d=datetime.fromisoformat(value[:-1]+'+00:00')
     except ValueError as err:raise ValueError('invalid timestamp') from err
     return d
 def review(incident,as_of):
-    cutoff=ts(as_of); rows=incident.get('observations')
+    cutoff=ts(as_of)
+    if not isinstance(incident,dict) or any(
+        not isinstance(incident.get(k),str) or not incident[k].strip() for k in ('id','source_url')
+    ):raise ValueError('incident identity and source required')
+    rows=incident.get('observations')
     if not isinstance(rows,list) or len(rows)>100:raise ValueError('bounded observation list required')
     seen={}
     for row in rows:
-        if set(row)!={'id','published_at','kind','phase','signal_group','scope','asserted_class','summary'}:
+        if not isinstance(row,dict) or set(row)!={'id','published_at','kind','phase','signal_group','scope','asserted_class','summary'}:
             raise ValueError('exact observation schema required')
-        if not isinstance(row['id'],str) or row['id'] in seen:raise ValueError('unique observation IDs required')
+        if any(not isinstance(row[k],str) or not row[k].strip() for k in ('id','signal_group','summary')):
+            raise ValueError('nonempty observation identity, group and summary required')
+        if row['id'] in seen:raise ValueError('unique observation IDs required')
         if row['kind'] not in ('SYMPTOM','DEPENDENCY','RECOVERY','ATTRIBUTION') or row['scope'] not in ('global','regional'):
             raise ValueError('unknown observation')
         if row['phase'] not in ('INITIAL','MITIGATION','RESIDUAL','RECOVERED','PRELIMINARY','FINAL'):
             raise ValueError('unknown phase')
         if row['asserted_class'] not in (None,*CLASSES) or (row['kind']=='ATTRIBUTION')!=(row['asserted_class'] is not None):
             raise ValueError('invalid attribution')
+        if (row['kind']=='ATTRIBUTION')!=(row['phase'] in ('PRELIMINARY','FINAL')):
+            raise ValueError('attribution phase inconsistent with observation kind')
         ts(row['published_at']);seen[row['id']]=row
-    current=sorted([r for r in rows if ts(r['published_at'])<=cutoff],key=lambda r:(r['published_at'],r['id']))
+    current=sorted([r for r in rows if ts(r['published_at'])<=cutoff],key=lambda r:(ts(r['published_at']),r['id']))
     explicit=[r for r in current if r['kind']=='ATTRIBUTION']
     classes={x['asserted_class'] for x in explicit}
     scope={r['scope'] for r in current}

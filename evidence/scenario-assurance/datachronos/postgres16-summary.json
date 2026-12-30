@@ -1,0 +1,134 @@
+{
+  "scope": "Disposable PostgreSQL; AI-executed synthetic scenario campaign, not human field testing.",
+  "seed": 20261230,
+  "cases": 1200,
+  "pass": 1200,
+  "fail": 0,
+  "families": {
+    "late-invoice": {
+      "pass": 40,
+      "fail": 0
+    },
+    "zero-adjustment": {
+      "pass": 40,
+      "fail": 0
+    },
+    "credit-note": {
+      "pass": 40,
+      "fail": 0
+    },
+    "first-day": {
+      "pass": 40,
+      "fail": 0
+    },
+    "last-day": {
+      "pass": 40,
+      "fail": 0
+    },
+    "account-transfer": {
+      "pass": 40,
+      "fail": 0
+    },
+    "date-correction": {
+      "pass": 40,
+      "fail": 0
+    },
+    "sign-reversal": {
+      "pass": 40,
+      "fail": 0
+    },
+    "void-invoice": {
+      "pass": 40,
+      "fail": 0
+    },
+    "paired-offset": {
+      "pass": 40,
+      "fail": 0
+    },
+    "multi-item-import": {
+      "pass": 40,
+      "fail": 0
+    },
+    "exact-retry": {
+      "pass": 40,
+      "fail": 0
+    },
+    "valid-key-different-payload": {
+      "pass": 40,
+      "fail": 0
+    },
+    "old-parent": {
+      "pass": 40,
+      "fail": 0
+    },
+    "closed-period": {
+      "pass": 40,
+      "fail": 0
+    },
+    "unknown-account": {
+      "pass": 40,
+      "fail": 0
+    },
+    "impossible-calendar-day": {
+      "pass": 40,
+      "fail": 0
+    },
+    "fractional-minor-unit": {
+      "pass": 40,
+      "fail": 0
+    },
+    "text-minor-unit": {
+      "pass": 40,
+      "fail": 0
+    },
+    "amount-limit": {
+      "pass": 40,
+      "fail": 0
+    },
+    "duplicate-id": {
+      "pass": 40,
+      "fail": 0
+    },
+    "missing-id": {
+      "pass": 40,
+      "fail": 0
+    },
+    "void-missing-invoice": {
+      "pass": 40,
+      "fail": 0
+    },
+    "unknown-field": {
+      "pass": 40,
+      "fail": 0
+    },
+    "reused-retired-identity": {
+      "pass": 40,
+      "fail": 0
+    },
+    "mixed-valid-invalid-import": {
+      "pass": 40,
+      "fail": 0
+    },
+    "equal-recorded-time": {
+      "pass": 40,
+      "fail": 0
+    },
+    "backdated-record-time": {
+      "pass": 40,
+      "fail": 0
+    },
+    "positive-infinity-record-time": {
+      "pass": 40,
+      "fail": 0
+    },
+    "negative-infinity-record-time": {
+      "pass": 40,
+      "fail": 0
+    }
+  },
+  "final_head": 441,
+  "final_events": 1025,
+  "elapsed_s": 5.2,
+  "archive_preserved": true,
+  "case_file_sha256": "54b665789cd3e9840331a7c87702b13c4918700e3650feedb9951f406ea83f92"
+}
