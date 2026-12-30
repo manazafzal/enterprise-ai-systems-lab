@@ -10,11 +10,12 @@ jobs:
       fail-fast: false
       matrix:
         postgres: [16, 17]
+        node: [22, 24]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: '24.24.0'
+          node-version: ${{ matrix.node }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -35,10 +36,12 @@ jobs:
         run: |
           "$PG_BIN_DIR/postgres" --version
           sha256sum -c SHA256SUMS
+          (cd products-stage/incident-atlas/v3 && sha256sum -c SHA256SUMS)
           python reproduce.py
           (cd products-stage/infermesh && OPENBLAS_CORETYPE=Nehalem python -m unittest discover -s tests -v)
           (cd products-stage/datachronos && python -m unittest test_persistence -v)
           bash products-stage/datachronos/v3/test-native.sh
+          bash products-stage/datachronos/v3/test-model.sh --verify-only
           bash products-stage/datachronos/v3/test-model.sh
           bash products-stage/datachronos/v3/test-recovery.sh
           (cd architecture/three-plane-reference && npm test)
@@ -47,4 +50,12 @@ jobs:
           (cd products-stage/incident-atlas/v3 && node --test tests/test-edge.mjs)
           (cd products-stage/incident-atlas/v3 && bash tests/run-postgres.sh)
           node --test architecture/public-staging-v3/tests/atlas-copy.test.mjs
+          (cd products-stage/incident-atlas/v3 && python -m unittest discover -s tests -p 'test_nonmonotone.py' -v)
+          git diff --exit-code
+      - name: Browser replay on disposable PostgreSQL
+        run: |
+          python -m pip install playwright==1.62.0
+          python -m playwright install --with-deps chromium
+          export ATLAS_BROWSER_EVIDENCE_DIR="$RUNNER_TEMP/atlas"
+          bash architecture/public-staging-v3/tests/run-atlas-browser.sh
           git diff --exit-code

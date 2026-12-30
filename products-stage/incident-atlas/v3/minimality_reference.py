@@ -36,12 +36,17 @@ def reference(run, registry, ordered=False, budget=None, repeats=3):
     winners=[r['candidate'] for r in results if r['state']=='SUCCESS']
     complete=len(results)==len(candidates) and all(r['state']!='REVIEW' for r in results)
     minimum=min(map(len,winners)) if complete and winners else None
+    # In a non-monotone domain two removals can restore success when either
+    # removal alone fails. Only single deletions are relevant to 1-minimality.
+    winning_sets = {frozenset(x) for x in winners}
+    one_minimal = [x for x in winners if all(
+        frozenset(x) - {item} not in winning_sets for item in x
+    )] if complete and not ordered else None
     return {'status':'EXHAUSTIVE_FIXTURE_PROOF' if complete else 'REVIEW','ordered':ordered,
             'registry':list(registry),'domain_size':len(candidates),'tested':len(results),
             'executions':count,'budget':budget,'remaining_candidates':len(candidates)-len(results),
             'minimum_count':minimum,'minimum_witnesses':[x for x in winners if len(x)==minimum],
-            'one_minimal_witnesses':[x for x in winners if not any(set(t)<set(x) for t in winners)]
-             if complete and not ordered else None,'trials':results,
+            'one_minimal_witnesses':one_minimal,'trials':results,
             'scope':'Owned resettable fixture only; ordered domain excludes repeated actions.'}
 
 def evaluate(cluster):
