@@ -4,7 +4,11 @@
 
 [Portfolio](https://manazafzal.com.au/) · [Curated Lab](https://manazafzal.com.au/lab/) · [CV](https://manazafzal.com.au/cv/) · [Complete portfolio index](https://github.com/manazafzal/frontier-enterprise-ai/blob/main/PORTFOLIO.md)
 
-Five retained systems: two featured applications and three selected supporting studies. The public source release contains independently runnable, bounded research implementations and evidence, not authenticated customer deployments.
+How do you reconstruct what actually happened when financial records change or an operational incident has incomplete evidence?
+
+This repository contains **two of the six featured systems** and **three of the eight supporting studies** in the wider portfolio. These three supporting studies are part of the eight, not extra portfolio entries; the [complete index](https://github.com/manazafzal/frontier-enterprise-ai/blob/main/PORTFOLIO.md) lists the full six plus eight across three repositories.
+
+**2,464 recorded scenarios** across DataChronos and Incident Atlas, part of the 7,940-case cross-repository automated verification campaign. These are independently runnable, bounded research implementations and evidence, not authenticated customer deployments.
 
 ## Featured systems
 
