@@ -30,9 +30,9 @@ The recorded scenario assurance exercises the corrected local source. The public
 
 | Study | Source | Public demonstration |
 |---|---|---|
-| ContractOps | [Implementation and evidence](products-stage/contractops/) | [Run guest](https://manazafzal.com.au/apps/contractops/) |
-| RevenueReconcile | [Implementation and evidence](products-stage/revenue-reconcile/) | [Run guest](https://manazafzal.com.au/apps/revenue-reconcile/) |
-| Dispute Trace | [Implementation and evidence](products-stage/dispute-trace/) | [Run guest](https://manazafzal.com.au/apps/dispute-trace/) |
+| ContractOps | [Implementation and evidence](products-stage/contractops/) | [Run study](https://manazafzal.com.au/apps/contractops/) |
+| RevenueReconcile | [Implementation and evidence](products-stage/revenue-reconcile/) | [Run study](https://manazafzal.com.au/apps/revenue-reconcile/) |
+| Dispute Trace | [Implementation and evidence](products-stage/dispute-trace/) | [Run study](https://manazafzal.com.au/apps/dispute-trace/) |
 
 ## Verify the results
 
@@ -56,6 +56,8 @@ python reproduce.py
 ```
 
 The core runner verifies all five retained systems' unit and local guest HTTP semantics. See the actual [CI workflow](.github/workflows/local-verification.yml) for full native database, scenario campaign and browser verification. The [shared three-plane architecture](architecture/three-plane-reference/) and [public staging adapters](architecture/public-staging-v3/) are shared infrastructure for the featured work, not additional studies.
+
+Three [browser studies](architecture/portable-studies/) can run independently if the guest service is asleep. The examples check renewals, invoice allocations and support timelines against the Python programs.
 
 The guest gateway has a strictly bounded compute lease and synthetic-only inputs. [Local guest setup and tests](products-host-stage/README.md). Docker and hosted deployment are distinct from local verification.
 
