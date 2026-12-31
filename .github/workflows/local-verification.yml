@@ -75,12 +75,32 @@ jobs:
           bash architecture/public-staging-v3/tests/run-atlas-browser.sh
           export CHROMIUM_BIN="$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
           (cd products-stage/datachronos && python test_human_browser.py)
-          export CHROMIUM_PATH="$CHROMIUM_BIN" PORT=46212
+          export CHROMIUM_PATH="$CHROMIUM_BIN" PORT=0 BIND=127.0.0.1 PUBLIC_ORIGIN=
           export V2_BROWSER_EVIDENCE_DIR="$RUNNER_TEMP/guest-v2"
-          python products-host-stage/gateway.py > "$RUNNER_TEMP/guest-gateway.log" 2>&1 &
+          gateway_log="$RUNNER_TEMP/guest-gateway.log"
+          python products-host-stage/gateway.py > "$gateway_log" 2>&1 &
           gateway_pid=$!
-          trap 'kill "$gateway_pid" 2>/dev/null || true' EXIT
-          for i in $(seq 1 40); do curl -fsS "http://127.0.0.1:$PORT/health" && break; sleep 1; done
-          python products-host-stage/tests/browser.py "http://127.0.0.1:$PORT"
-          python products-host-stage/tests/v2_browser.py "http://127.0.0.1:$PORT"
+          cleanup_gateway() {
+            status=$?
+            kill "$gateway_pid" 2>/dev/null || true
+            wait "$gateway_pid" 2>/dev/null || true
+            if [ "$status" -ne 0 ]; then cat "$gateway_log"; fi
+          }
+          trap cleanup_gateway EXIT
+          ready=0
+          for i in $(seq 1 40); do
+            if ! kill -0 "$gateway_pid" 2>/dev/null; then
+              echo "Guest gateway exited before readiness" >&2
+              exit 1
+            fi
+            base_url=$(awk '/^Guest gateway http:\/\/127[.]0[.]0[.]1:[0-9]+$/ {print $3; exit}' "$gateway_log")
+            if [ -n "$base_url" ] && curl -fsS "$base_url/health"; then ready=1; break; fi
+            sleep 1
+          done
+          if [ "$ready" -ne 1 ]; then
+            echo "Guest gateway never reached readiness" >&2
+            exit 1
+          fi
+          python products-host-stage/tests/browser.py "$base_url"
+          python products-host-stage/tests/v2_browser.py "$base_url"
           git diff --exit-code
