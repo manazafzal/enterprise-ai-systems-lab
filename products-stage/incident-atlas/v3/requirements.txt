@@ -1,3 +1,6 @@
-opentelemetry-api==1.39.1
-opentelemetry-sdk==1.39.1
+opentelemetry-api==1.46.2
+opentelemetry-sdk==1.46.2
+opentelemetry-semantic-conventions==0.67b2
+typing-extensions==4.16.0
 psycopg[binary]==3.3.2
+psycopg-binary==3.3.2
