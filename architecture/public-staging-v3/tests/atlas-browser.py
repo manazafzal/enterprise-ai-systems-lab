@@ -9,6 +9,7 @@ port=int(sys.argv[1]); out=Path(sys.argv[2]); out.mkdir(parents=True,exist_ok=Tr
 local=f'http://127.0.0.1:{port}'
 routes={'/apps/incident-atlas/v3/':('atlas.html','text/html'),
         '/folio/v3-workbench.mjs':('app.mjs','text/javascript'),
+        '/folio/evidence-checks.mjs':('evidence-checks.mjs','text/javascript'),
         '/folio/v3-workbench.css':('app.css','text/css')}
 expected={
  'masked-chain':'Tested repair set where each repair mattered',
@@ -70,7 +71,7 @@ with sync_playwright() as p:
     page.goto('https://manazafzal.com.au/apps/incident-atlas/v3/')
     page.locator('#run').click()
     page.wait_for_function("document.getElementById('run').disabled===false")
-    assert 'SERVER UNAVAILABLE' in page.locator('#server-status').inner_text()
+    assert 'Evidence unavailable or inconsistent' in page.locator('#server-status').inner_text()
     assert page.locator('#result details').count()==0
     records.append({'dependency':'paused local RPC bridge','status':page.locator('#server-status').inner_text()})
     browser.close()

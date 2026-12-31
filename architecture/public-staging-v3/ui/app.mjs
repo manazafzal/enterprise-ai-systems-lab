@@ -1,3 +1,4 @@
+import {validateEvidence, requestTracker} from './evidence-checks.mjs';
 const PUBLIC_ANON = '__PUBLIC_ANON_KEY__';
 const app=document.body.dataset.study;
 const $=id=>document.getElementById(id);
@@ -61,15 +62,40 @@ function register(data){
  if(data.modelEvidence)result.append(node('h3','Recorded offline model evidence'),node('p','Open the exact response to inspect the immutable model report and source hashes. No live model inference is claimed.','muted'));
  result.append(node('p',data.confirmation??'No real adverse decision is permitted.','muted'));
 }
-let generation=0;async function load(){
- const n=++generation;run.disabled=true;status.className='status';status.textContent='Contacting staging backend…';result.replaceChildren();try{
+const tracker = requestTracker();
+control.addEventListener('change', () => {
+  tracker.invalidate();
+  run.disabled=false;
+  result.replaceChildren();
+  status.className='status';
+  status.textContent='Selection changed. Run the review to see this case.';
+});
+async function load(){
+ const selected=control.value, current=tracker.begin(selected);
+ run.disabled=true;
+ status.className='status';
+ status.textContent='Checking the selected evidence…';
+ result.replaceChildren();
+ try{
  const params=new URLSearchParams();if(app==='chronos')params.set('view',control.value);if(app==='atlas')params.set('case',control.value);
  const path='https://cqxtkeflcmydwdtkkjwh.supabase.co/functions/v1/portfolio-v3/'+app+(params.size?'?'+params:'');
  const response=await fetch(path,{cache:'no-store',signal:AbortSignal.timeout(20000),headers:{Accept:'application/json',apikey:PUBLIC_ANON,Authorization:'Bearer '+PUBLIC_ANON}});
  if(!response.ok)throw Error('Staging backend returned '+response.status);
- const data=await response.json();if(n!==generation)return;
- ({chronos,atlas,register}[app])(data);raw(data);status.className='status pass';status.textContent='LIVE SERVER RESPONSE · persisted staging evidence';
- }catch(e){if(n!==generation)return;status.className='status hold';status.textContent='SERVER UNAVAILABLE · no result invented';result.replaceChildren(node('p',e.message,'muted'))}
- finally{if(n===generation)run.disabled=false}
+ const data=await response.json();
+ if(!current(control.value))return;
+ const check=validateEvidence(app,selected,data);
+ if(app==='chronos')result.append(node('p','Change from published baseline · '+money(check.change),'muted'));
+ if(app==='register')result.append(node('p',check.pending+' fictional examples await confirmation. Expand a case to inspect its source and missing facts.','muted'));
+ if(app==='atlas' && check.disposition==='REVIEW')result.append(node('p','The replay was consistent. The evidence still falls short of a diagnosis.','muted'));
+ ({chronos,atlas,register}[app])(data);
+ raw(data);
+ status.className='status pass';
+ status.textContent='LIVE SERVER RESPONSE · persisted staging evidence';
+ }catch(e){
+  if(!current(control.value))return;
+  status.className='status hold';
+  status.textContent='Evidence unavailable or inconsistent. No decision shown.';
+  result.replaceChildren(node('p',e.message,'muted'));
+ }finally{if(current(control.value))run.disabled=false}
 }
 run.addEventListener('click',load);

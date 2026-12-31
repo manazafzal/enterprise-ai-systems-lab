@@ -4,9 +4,14 @@
 
 [Portfolio](https://manazafzal.com.au/) · [Curated Lab](https://manazafzal.com.au/lab/) · [CV](https://manazafzal.com.au/cv/) · [Complete portfolio index](https://github.com/manazafzal/frontier-enterprise-ai/blob/main/PORTFOLIO.md)
 
-How do you reconstruct what actually happened when financial records change or an operational incident has incomplete evidence?
+A corrected expense changes the balance. A missing trace changes an incident diagnosis. Both projects ask how much a reviewer can still conclude from the evidence available at the time.
 
-This repository contains **two of the six featured systems** and **three of the eight supporting studies** in the wider portfolio. These three supporting studies are part of the eight, not extra portfolio entries; the [complete index](https://github.com/manazafzal/frontier-enterprise-ai/blob/main/PORTFOLIO.md) lists the full six plus eight across three repositories.
+## Try two comparisons
+
+1. In [DataChronos](https://manazafzal.com.au/apps/datachronos/v3/), compare the published baseline with the simulated correction. Both have 543 events. The revised total is £153,712,036.52 lower. The original view remains available.
+2. In [Incident Atlas](https://manazafzal.com.au/apps/incident-atlas/v3/), compare the masked chain with missing telemetry. A replay can match the stored outcome even when the diagnosis needs review.
+
+[How the public UI checks the selected response](architecture/public-staging-v3/ui/evidence-checks.mjs) · [Regression tests](architecture/public-staging-v3/tests/evidence-checks.test.mjs)
 
 **2,464 recorded scenarios** across DataChronos and Incident Atlas, part of the 7,940-case cross-repository automated verification campaign. These are independently runnable, bounded research implementations and evidence, not authenticated customer deployments.
 
