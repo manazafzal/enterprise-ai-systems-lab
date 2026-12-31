@@ -1,0 +1,8 @@
+{
+  "sourceRepository": "manazafzal/last-review-slot",
+  "sourcePath": "v3/engine/solver.mjs",
+  "baseCommit": "609092414d51aa427e28d818f3f8f1a9f6efd165",
+  "solverRelease": "proofweave-v3-budget-semantics-1",
+  "solverSha256": "0353a631c6673cfe040b6a094dab4fe4bd1cd9eb8e4d5703365009861fda54e8",
+  "fixtureSha256": "6068f0b079d2ba5f3eac8c5958f5f81be7e9a0584b961634f087a8cada1c98b9"
+}

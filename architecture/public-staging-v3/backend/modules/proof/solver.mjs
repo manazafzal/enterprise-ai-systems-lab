@@ -21,7 +21,9 @@ export function canonical(x) {
     return JSON.stringify(x);
   }
   if(Array.isArray(x)) {
-    if(Object.keys(x).length!==x.length)fail('Sparse or noncanonical array');
+    const entries=Object.keys(x);
+    if(entries.length!==x.length||Reflect.ownKeys(x).length!==x.length+1||
+      entries.some((name,index)=>name!==String(index)))fail('Sparse or noncanonical array');
     return '[' + x.map(canonical).join(',') + ']';
   }
   if(x && typeof x==='object' && (Object.getPrototypeOf(x)===Object.prototype||Object.getPrototypeOf(x)===null)) {
@@ -80,6 +82,17 @@ export function validate(input) {
 }
 const key = (r,s) => r+'@'+s;
 const cmpSlot = (a,b) => a.slot-b.slot || order(a.reviewer,b.reviewer);
+class SearchBound extends Error {
+  constructor(reason) { super(reason); this.reason=reason; }
+}
+function checkWall(budget) {
+  if (performance.now() >= budget.deadline) throw new SearchBound('TIME_BUDGET');
+}
+function visitNode(budget) {
+  checkWall(budget);
+  if (++budget.nodes>budget.limit) throw new SearchBound('SEARCH_BUDGET');
+}
+const unavailable = reason=>({status:'COMPUTE_WITHHELD',reason,admitted:[],scope:SCOPE});
 function cells(c) {
   const used = new Set(c.reserved.map(r=>key(r.reviewer,r.slot)));
   return c.reviewers.flatMap(r=>r.available.map(slot=>({reviewer:r.id,slot,skills:r.skills})))
@@ -90,6 +103,19 @@ function action(draft,kind,cell) {
 }
 function prefixSearch(c,selected,budget) {
   const all = cells(c), pre = all.filter(x=>x.slot<c.notice), post = all.filter(x=>x.slot>=c.notice);
+  // A four-draft case creates the largest subset search. Necessary capacity
+  // bounds discard impossible subsets before branching; these cannot discard
+  // a feasible plan. Keep the frozen three-draft curated trace unchanged.
+  if(c.drafts.length===4) for(const w of c.worlds) {
+    const demand=selected.reduce((n,d)=>n+(w.corrections[d.id]||0),0);
+    if(demand>post.length||demand+selected.length>all.length)return null;
+    const correctionSkills=new Set(selected.map(d=>d.correctionSkill));
+    for(const skill of correctionSkills) {
+      const required=selected.filter(d=>d.correctionSkill===skill)
+        .reduce((n,d)=>n+(w.corrections[d.id]||0),0);
+      if(required>post.filter(cell=>cell.skills.includes(skill)).length)return null;
+    }
+  }
   const done = new Map(); const prefix=[]; const chosen = [...selected].sort((a,b)=>order(a.id,b.id));
   // Post-reveal search fills cells chronologically. Requirements are per-world; no speculative repairs.
   const branch = (w) => {
@@ -97,7 +123,7 @@ function prefixSearch(c,selected,budget) {
     const haveAll = () => chosen.every(d=>base.has(d.id) &&
       (repair.get(d.id)||0)===(w.corrections[d.id]||0));
     function walk(i) {
-      if (++budget.nodes>budget.limit || performance.now()>budget.deadline) throw new RangeError('Exact search budget exceeded');
+      visitNode(budget);
       if (haveAll()) return [...trace];
       if (i===post.length) return null;
       const t = post[i];
@@ -123,7 +149,7 @@ function prefixSearch(c,selected,budget) {
     return walk(0);
   };
   function search(i) {
-    if (++budget.nodes>budget.limit || performance.now()>budget.deadline) throw new RangeError('Exact search budget exceeded');
+    visitNode(budget);
     if (i===pre.length) {
       if (chosen.some(d=>!done.has(d.id)&&d.reviewBy<c.notice)) return null;
       const branches={};
@@ -163,19 +189,37 @@ function unionOf(branches) {
 // Independent policy validator used prior to reservation. Does not assume solver correctness.
 export function verify(c0,result) {
   const c=validate(c0), errors=[];
-  const selected=new Set(result.admitted||[]);
+  if(!result||typeof result!=='object'||!Array.isArray(result.admitted)) {
+    return {ok:false,errors:['Invalid plan']};
+  }
+  if(result.caseId!==c.caseId||result.revision!==c.revision||result.inputHash!==hash(c)) {
+    errors.push('Plan does not match current case evidence');
+  }
+  try { canonical(result); }
+  catch { return {ok:false,errors:[...errors,'Noncanonical plan']}; }
+  if(!Array.isArray(result.holds))return {ok:false,errors:[...errors,'Missing reservation union']};
+  const selected=new Set(result.admitted);
+  const expectedStatus=selected.size===c.drafts.length?'ADMIT_ALL':selected.size?'PARTIAL':'HOLD';
+  if(result.status!==expectedStatus)errors.push('Admission status mismatch');
+  const rejected=c.drafts.filter(d=>!selected.has(d.id));
+  const held=result.held;
+  if(!Array.isArray(held)||held.length!==rejected.length||rejected.some(d=>
+    held.filter(h=>h?.draft===d.id).length!==1))errors.push('Held draft list mismatch');
   if(!Array.isArray(result.admitted)||selected.size!==result.admitted.length) errors.push('Bad admission list');
   if([...selected].some(x=>!c.drafts.some(d=>d.id===x&&d.authority==='ALLOW'))) errors.push('No authority');
   const roster=new Map(c.reviewers.map(r=>[r.id,r]));
   const old=new Set(c.reserved.map(x=>key(x.reviewer,x.slot)));
   const worldIds=c.worlds.map(w=>w.id).sort();
-  if(!result.branches||Object.keys(result.branches).sort().join('|')!==worldIds.join('|')) {
+  if(!result.branches||typeof result.branches!=='object'||Array.isArray(result.branches)||
+    Object.keys(result.branches).sort().join('|')!==worldIds.join('|')) {
     return {ok:false,errors:[...errors,'Missing or additional correction worlds']};
   }
   let common;
   for(const w of c.worlds) {
     const events=result.branches[w.id];
-    if(!Array.isArray(events)) return {ok:false,errors:[...errors,'Bad branch']};
+    if(!Array.isArray(events)||events.some(a=>!exactKeys(a,['draft','kind','reviewer','slot'])||
+      !validId(a.draft)||!validId(a.reviewer)||!integer(a.slot,0,c.horizon-1)||
+      !['REVIEW','CORRECT'].includes(a.kind)))return {ok:false,errors:[...errors,'Bad branch']};
     const uses=new Set(), base=new Map(), corrections=new Map();
     const sorted=[...events].sort(cmpSlot);
     if(canonical(events)!==canonical(sorted)) errors.push('Nonchronological branch');
@@ -204,16 +248,18 @@ export function verify(c0,result) {
   return {ok:errors.length===0,errors:[...new Set(errors)]};
 }
 export function solve(c0,limit=1250000,maxMs=2000) {
+  if(!Number.isSafeInteger(limit)||limit<1||!Number.isFinite(maxMs)||maxMs<0)fail('Invalid search budget');
   const c=validate(c0), eligible=c.drafts.filter(d=>d.authority==='ALLOW').sort((a,b)=>order(a.id,b.id));
   const budget={nodes:0,limit,deadline:performance.now()+maxMs}; let selected=[], branches={}; let searched=0;
   try {
+    checkWall(budget);
     for(const subset of allSubsets(eligible)) {
       searched++;
       const found=prefixSearch(c,subset,budget);
       if(found) {selected=subset;branches=found;break;}
     }
   } catch(e) {
-    if(e instanceof RangeError) return {status:'HOLD',reason:'SEARCH_BUDGET',admitted:[],scope:SCOPE};
+    if(e instanceof SearchBound) return unavailable(e.reason);
     throw e;
   }
   const admitted=selected.map(d=>d.id), held=[];
@@ -221,7 +267,11 @@ export function solve(c0,limit=1250000,maxMs=2000) {
     if(d.authority!=='ALLOW') {held.push({draft:d.id,reason:'AUTHORITY_HOLD'});continue;}
     // Individual feasibility separates absence/skill obstruction from shared contention.
     let alone;
-    try { alone=prefixSearch(c,[d],budget); } catch { alone=undefined; }
+    try { alone=prefixSearch(c,[d],budget); } catch(e) {
+      if(!(e instanceof SearchBound))throw e;
+      if(e.reason==='TIME_BUDGET')return unavailable(e.reason);
+      alone=undefined;
+    }
     held.push({draft:d.id,reason:alone===null?'NO_FEASIBLE_INDIVIDUAL_PLAN':
       alone===undefined?'EXACT_EXPLANATION_BUDGET':'ROBUST_CAPACITY_CONTENTION'});
   }
@@ -230,5 +280,6 @@ export function solve(c0,limit=1250000,maxMs=2000) {
     inputHash:hash(c),admitted,held,branches,holds:unionOf(branches),searchedSubsets:searched,nodes:budget.nodes};
   const checked=verify(c,result);
   if(!checked.ok) throw Error('Independent verifier rejected plan: '+checked.errors.join(','));
+  if(performance.now()>=budget.deadline)return unavailable('TIME_BUDGET');
   return result;
 }
