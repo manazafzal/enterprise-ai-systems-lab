@@ -138,3 +138,55 @@ historical check and duration. The shell wrapper rejects use of an existing
 evidence filename. Evidence records timings, so the file hash is specific
 to that execution. The historical fixture is unchanged; its published raw
 source SHA and the selected-row derivation are documented above.
+
+## Operational lineage and late-arrival control (local additive upgrade)
+
+**Engineering decision.** Original revisions already have immutable source/dependency
+links, but a reviewer could not directly compare old/new event digests or distinguish
+a quarantined late adjustment from an approved synthetic overlay. This additive owner-only
+migration generates a SHA-256 receipt for every revision, including a versioned payload,
+reason code and predecessor receipt. It backfills the original 547 revisions by reading
+the actual immutable rows, without asserting historical human approvals. A separate
+quarantine record and immutable release/closure record represent the late-review lifecycle.
+
+* Allowed: stage a bounded synthetic correction for the closed public December 2025
+  projection; release it only with the exact evidence digest, explicit synthetic
+  treatment and unchanged parent version. Exact repeats return the existing result.
+* Forbidden: financial posting, real prior-period restatement, arbitrary public mutation
+  or unreviewed release. Default outcome HOLD; stale head, mismatched evidence,
+  unsupported account, nonfinite timestamp, failed integrity verification, missing
+  approvals and over-capacity queue all deny release. The owner is the explicit local
+  control boundary, not a production reviewer identity.
+* Resource bounds: maximum 100 pending quarantine requests, 100 changes per request
+  and 64 KiB JSON. A cancelled/superseded record frees capacity without erasing
+  history. Full receipt verification on release is intentionally conservative and not
+  throughput-tested. Legacy owner-only direct `apply_batch` remains for existing
+  reproducibility; it is not a public entry point and does not enforce the new quarantine
+  lifecycle. The migration adds receipt capture to this legacy path too.
+* Receipt contract: exact PG JSONB serialization UTF-8 bytes, explicit UTC timestamp
+  and date format, integer pence as string, reason and predecessor; independent SHA-256
+  recomputation and comparison of the receipt against the revision/batch. Unkeyed
+  hashes do not prove authenticity against an owner who rewrites history. The existing
+  signed checkpoint is a different historical fixture and does not attest new receipts.
+* Replay: SQL `full_rebuild(known,effective)` remains an independent recorded/effective
+  reconstruction. The operation tests confirm correction to an earlier effective date,
+  later void, unchanged historical snapshots, exact integer totals, receipt immutability,
+  role denial, atomic validation failure and late-queue capacity.
+  **Residual risk:** this is a local, single public-data tenant study with owner authority,
+  no deployed new API, no independently confirmed accounting treatment, real customer
+  ledger or real human review. A trustable external event-root anchor and production
+  auth still need implementation. No claim of operational SLA.
+
+Run on PostgreSQL 16/17 using the existing native runner environment:
+
+```sh
+bash test-operational-lineage.sh >/tmp/chronos-operational.json
+cmp /tmp/chronos-operational.json operational-evidence/cases.json
+```
+
+The recorded [eight named operational cases](operational-evidence/cases.json) contain
+input summary, actual outcome, digest or receipt excerpt, consequences, and
+residual risks. Replay uses the same frozen public source projection and synthetic
+events; native PG17.12 execution verified all 550 revision receipts, including an
+independent UTF-8 hash recomputation. The reviewed accounting workflow is
+deliberately not enabled on hosted staging.

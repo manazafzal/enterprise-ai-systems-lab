@@ -102,12 +102,16 @@ def review(incident, as_of):
     ]
     status = 'REVIEW'
     selected = None
+    missing_signals = []
     if not current:
         reason = 'No public evidence yet at cutoff.'
+        missing_signals = ['published_observation', 'explicit_provider_attribution']
     elif len(classes) > 1:
         reason = 'Conflicting explicit attributions require human review.'
+        missing_signals = ['reconciled_provider_attribution']
     elif not classes:
         reason = 'Correlated symptoms/recovery alone cannot establish a cause.'
+        missing_signals = ['explicit_provider_attribution']
     else:
         selected = next(iter(classes))
         status = (
@@ -122,6 +126,7 @@ def review(incident, as_of):
         'status': status,
         'attribution': selected,
         'reason': reason,
+        'missing_signals': missing_signals,
         'source_url': incident['source_url'],
         'visible_observations': current,
         'correlated_signal_groups': groups,

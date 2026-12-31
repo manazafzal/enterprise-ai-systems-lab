@@ -20,11 +20,71 @@ def wilson(k, n, z=1.95996398454):
     return [round(max(0, center - radius), 6), round(min(1, center + radius), 6)]
 
 
+def unresolved_signals(issues):
+    """Stable, actionable requirements, not inferred root-cause labels."""
+    groups = {
+        'complete_collector_packet': {'malformed_collector_packet', 'local_probe_unavailable'},
+        'owned_reset_and_state_chain': {
+            'baseline_reset_unverified',
+            'broken_transition_continuity',
+            'unexpected_state_change',
+        },
+        'complete_route_and_span_manifest': {
+            'coverage_manifest_mismatch',
+            'route_manifest_mismatch',
+            'invalid_returned_route',
+            'incomplete_success_route',
+            'trace_route_mismatch',
+            'unexpected_spans',
+            'duplicate_span',
+        },
+        'valid_trace_identity_parentage_and_time': {
+            'temporal_route_mismatch',
+            'trace_context_reused_across_routes',
+            'invalid_span',
+            'unexpected_root_parent',
+            'broken_w3c_context',
+            'temporal_nesting',
+        },
+        'consistent_http_and_terminal_status': {
+            'span_http_status_mismatch',
+            'inconsistent_success',
+            'unresolved_failure',
+            'inconsistent_failure',
+        },
+    }
+    return sorted(key for key, codes in groups.items() if set(issues) & codes)
+
+
+def review_signals(records, reason):
+    """Aggregate missing or contradictory evidence from every attempted trial."""
+    signals = set()
+    for group in records:
+        for trial in group['trials']:
+            signals.update(unresolved_signals(trial['issues']))
+    observed_resets = {
+        trial['reset_sha256']
+        for group in records
+        for trial in group['trials']
+        if trial['reset_sha256'] is not None
+    }
+    if len(observed_resets) > 1:
+        signals.add('consistent_repeated_baseline_reset')
+    if 'mixed' in reason:
+        signals.add('consistent_repeated_outcomes')
+    if 'budget' in reason:
+        signals.add('complete_bounded_verification_schedule')
+    if not signals:
+        signals.add('reproduced_recovery_and_minimality_evidence')
+    return sorted(signals)
+
+
 def incomplete(reason):
     # A failed attempt is evidence of uncertainty, never evidence of recovery.
     return {
         'complete': False,
         'issues': [reason],
+        'missing_signals': unresolved_signals([reason]),
         'failed_routes': None,
         'leaf_baseline': [],
         'span_count': None,
@@ -201,8 +261,11 @@ def _inspect(packet):
     return {
         'complete': not issues,
         'issues': sorted(set(issues)),
-        'failed_routes': sum(o['status'] != 200 for o in outcomes),
-        'leaf_baseline': sorted(set(leaf)),
+        'missing_signals': unresolved_signals(issues),
+        # A partial packet may contain a real failure, but the complete route
+        # count and candidate set are not established by incomplete evidence.
+        'failed_routes': sum(o['status'] != 200 for o in outcomes) if not issues else None,
+        'leaf_baseline': sorted(set(leaf)) if not issues else [],
         'span_count': len(spans),
         'elapsed_ms': packet['elapsed_ms'],
         'reset_sha256': packet['reset_sha256'],
@@ -266,7 +329,9 @@ def investigate(run, allowed=SERVICES, *, repeats=3, max_executions=180):
             'wilson95_descriptive': wilson(success, repeats),
             'trials': trial,
             'state': (
-                'SUCCESS' if success == repeats else 'FAILURE' if success == 0 else 'UNCERTAIN'
+                'REVIEW'
+                if not all(z['complete'] for z in trial)
+                else 'SUCCESS' if success == repeats else 'FAILURE' if success == 0 else 'UNCERTAIN'
             ),
         }
         records.append(result)
@@ -345,6 +410,7 @@ def investigate(run, allowed=SERVICES, *, repeats=3, max_executions=180):
             **base,
             'status': 'REVIEW',
             'reason': str(exc),
+            'missing_signals': review_signals(records, str(exc)),
             'executions': execution_count,
             'trial_groups': records,
             'representative_packets': examples,

@@ -135,6 +135,18 @@ def analyze(case):
         gaps.append("SAME_TIMESTAMP_ORDER_UNPROVEN")
         note("SAME_TIMESTAMP_ORDER_UNPROVEN", *[e for e in rows if times.count(e["at"]) > 1])
     closures = [e for e in rows if e["kind"] in ("crm_closed", "crm_reopened")]
+    # Distinct source events asserting the same state or a reopen without
+    # a preceding close are incomplete lifecycle evidence, not confirmation.
+    open_state = True
+    previous = first
+    for closure in closures:
+        valid = (closure["kind"] == "crm_closed") == open_state
+        if not valid:
+            gaps.append("CRM_LIFECYCLE_UNVERIFIED")
+            note("CRM_LIFECYCLE_UNVERIFIED", previous, closure)
+        else:
+            open_state = not open_state
+        previous = closure
     crm = closures[-1]["kind"] if closures else None
     baseline = "RESOLVED" if crm == "crm_closed" else "NOT_RESOLVED"
     # Validate cross-system linkage before interpreting handoffs. Missing evidence != proof of failure.
@@ -377,6 +389,10 @@ def analyze(case):
             "Helpdesk data owner",
             "Material answer or an independently linked human handoff.",
         ),
+        "CRM_LIFECYCLE_UNVERIFIED": (
+            "Helpdesk data owner",
+            "Authoritative close/reopen lifecycle history with distinct transitions.",
+        ),
         "CRM_CLOSED_NOT_PROOF_OF_CUSTOMER_RESOLUTION": (
             "QA reviewer",
             "Do not treat CRM closure as proof; inspect the primary missing requirement.",
@@ -408,6 +424,7 @@ def analyze(case):
             "POLICY_CHANGE_REQUIRES_VERSION_HISTORY": 0,
             "WINDOW_CROSSES_POLICY_VERSION": 0,
             "SAME_TIMESTAMP_ORDER_UNPROVEN": 0,
+            "CRM_LIFECYCLE_UNVERIFIED": 0,
             "HANDOFF_TRIGGER_UNVERIFIED": 1,
             "PROCEDURE_ROUTE_MISSING": 2,
             "ACCEPTANCE_ROUTE_MISSING": 2,

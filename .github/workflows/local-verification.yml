@@ -46,12 +46,16 @@ jobs:
           python reproduce.py
           (cd products-stage/datachronos && python -m unittest test_persistence -v)
           (cd products-stage/datachronos && python -m unittest test_human_workflows -v && python test_human_http.py && node test_human_ui.mjs)
+          bash products-stage/datachronos/v3/test-operational-lineage.sh > "$RUNNER_TEMP/chronos-operations.json"
+          cmp "$RUNNER_TEMP/chronos-operations.json" products-stage/datachronos/v3/operational-evidence/cases.json
           bash products-stage/datachronos/v3/test-native.sh
           bash products-stage/datachronos/v3/test-model.sh --verify-only
           bash products-stage/datachronos/v3/test-model.sh
           bash products-stage/datachronos/v3/test-recovery.sh
           bash products-stage/datachronos/v3/test-scenario-campaign.sh --output "$RUNNER_TEMP/chronos-cases.jsonl" > "$RUNNER_TEMP/chronos-campaign.json"
           (cd architecture/three-plane-reference && npm test)
+          (cd products-stage/incident-atlas/v3 && python -m unittest discover -s tests -p test_operational_review_cases.py -v)
+          (cd products-stage/incident-atlas/v3 && PYTHONPATH=. python tests/test_operational_review_cases.py > "$RUNNER_TEMP/atlas-operations.json" && cmp "$RUNNER_TEMP/atlas-operations.json" evidence/operational-review-cases.json)
           (cd products-stage/incident-atlas/v3 && python -m unittest discover -s tests -p 'test_diagnosis.py' -v)
           (cd products-stage/incident-atlas/v3 && python -m unittest discover -s tests -p 'test_minimality.py' -v)
           (cd products-stage/incident-atlas/v3 && node --test tests/test-edge.mjs)

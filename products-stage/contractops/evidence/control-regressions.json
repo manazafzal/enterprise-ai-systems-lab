@@ -1,0 +1,33 @@
+{
+  "scope": "Automated local synthetic regression tests, not independent human or customer verification.",
+  "command": "python -m unittest discover -s tests -p test_principal_contract.py -v",
+  "input_source": "tests/test_principal_contract.py",
+  "cases": [
+    {
+      "name": "test_delta_with_missing_authorization_is_empty_review",
+      "result": "PASS"
+    },
+    {
+      "name": "test_explicit_empty_cannot_inherit_default_fixture_principal",
+      "result": "PASS"
+    },
+    {
+      "name": "test_explicit_malformed_current_principal_never_releases_source",
+      "result": "PASS"
+    },
+    {
+      "name": "test_omitted_fixture_principal_and_explicit_valid_identical",
+      "result": "PASS"
+    },
+    {
+      "name": "test_principal_groups_require_unambiguous_sequence",
+      "result": "PASS"
+    },
+    {
+      "name": "test_principal_requires_exact_positive_integer_epoch",
+      "result": "PASS"
+    }
+  ],
+  "passed": 6,
+  "failed": 0
+}

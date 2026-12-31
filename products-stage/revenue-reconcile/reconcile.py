@@ -1,7 +1,7 @@
 """Bounded exact integer allocation of synthetic AP line evidence; no financial writes."""
 
 from __future__ import annotations
-import csv, io, json, hashlib, difflib
+import csv, io, json, hashlib, difflib, re
 from dataclasses import dataclass
 
 MAX_LINES = 40
@@ -51,6 +51,22 @@ def strict_object(pairs):
     return d
 
 
+def line_token(value):
+    # Document and line IDs form a slash-delimited canonical reference.
+    # Reject separators, control characters, and whitespace rather than
+    # performing lossy trimming or normalizing a source identifier.
+    return type(value) is str and re.fullmatch(r'[A-Za-z0-9_.-]{1,80}', value) is not None
+
+
+def line_reference(value):
+    return (
+        type(value) is str
+        and len(value) <= 160
+        and len(value.split('/')) == 2
+        and all(line_token(part) for part in value.split('/'))
+    )
+
+
 def parse(text, fmt):
     require(isinstance(text, str), 'INVALID_DOCUMENT')
     try:
@@ -87,6 +103,7 @@ def parse(text, fmt):
             require(
                 isinstance(x[k], str) and 0 < len(x[k]) <= 80 and x[k].isascii(), 'INVALID_FIELD'
             )
+        require(line_token(x['doc']) and line_token(x['line']), 'INVALID_LINE_ID')
         require(
             isinstance(x['kind'], str)
             and x['kind'] in TYPES
@@ -100,7 +117,7 @@ def parse(text, fmt):
         require(
             isinstance(x['refs'], list)
             and len(x['refs']) <= 8
-            and all(isinstance(r, str) and 0 < len(r) <= 160 for r in x['refs'])
+            and all(line_reference(r) for r in x['refs'])
             and len(set(x['refs'])) == len(x['refs']),
             'INVALID_REFERENCE',
         )

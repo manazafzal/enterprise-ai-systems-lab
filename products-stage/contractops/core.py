@@ -272,6 +272,21 @@ def complete_rows(contract, auth, v, k):
 AUTH = {'tenant': 'demo', 'groups': ('procurement',), 'epoch': 1}
 
 
+def valid_principal(auth):
+    # The only omitted principal is the local fixture default. An explicitly
+    # supplied malformed principal must never inherit fixture authorization.
+    return (
+        type(auth) is dict
+        and set(auth) == {'tenant', 'groups', 'epoch'}
+        and type(auth['tenant']) is str
+        and type(auth['epoch']) is int
+        and auth['epoch'] >= 1
+        and type(auth['groups']) in (list, tuple)
+        and all(type(group) is str and group for group in auth['groups'])
+        and len(set(auth['groups'])) == len(auth['groups'])
+    )
+
+
 def tokenize(s):
     return re.findall(r'[a-z0-9]+', s.lower())
 
@@ -346,7 +361,9 @@ def abstain(reason):
 
 
 def solve(contract, v, k, today, auth=None, current_auth=None, baseline=None):
-    auth = auth or AUTH
+    auth = AUTH if auth is None else auth
+    if not valid_principal(auth):
+        return abstain(GENERIC_REVIEW)
     for x in (v, k, today):
         dt(x)
     if (
@@ -430,7 +447,8 @@ def solve(contract, v, k, today, auth=None, current_auth=None, baseline=None):
     # Recheck exact principal/epoch before citation delivery. Injection is only local test harness, not user API param.
     current = current_auth if current_auth is not None else auth
     if (
-        current != auth
+        not valid_principal(current)
+        or current != auth
         or not all(set(d['groups']) & set(current['groups']) for d in docs)
         or complete_rows(contract, current, v, k) is None
     ):
