@@ -57,6 +57,7 @@ jobs:
           (cd products-stage/incident-atlas/v3 && node --test tests/test-edge.mjs)
           (cd products-stage/incident-atlas/v3 && bash tests/run-postgres.sh)
           node --test architecture/public-staging-v3/tests/atlas-copy.test.mjs
+          node --test architecture/public-staging-v3/tests/proof-copy.test.mjs
           (cd products-stage/incident-atlas/v3 && python -m unittest discover -s tests -p 'test_nonmonotone.py' -v)
           (cd products-stage/incident-atlas/v3 && python -m unittest discover -s tests -p 'test_operator_inputs.py' -v)
           (cd products-stage/incident-atlas/v3 && python -m unittest discover -s tests -p 'test_notice_order.py' -v)

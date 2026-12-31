@@ -1,0 +1,28 @@
+name: Retained Python source formatting
+on: [pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  format:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check active Python formatting (exclude fixture and historical evidence)
+        run: |
+          python -m pip install black==25.11.0
+          python - <<'PY'
+          import subprocess
+          roots = ('products-host-stage/', 'products-stage/contractops/',
+                   'products-stage/datachronos/', 'products-stage/dispute-trace/',
+                   'products-stage/incident-atlas/', 'products-stage/revenue-reconcile/')
+          paths = subprocess.check_output(['git', 'ls-files', '-z', '*.py']).decode().split('\0')
+          active = [path for path in paths if (path == 'reproduce.py' or path.startswith(roots))
+                    and 'upgrade-evidence/' not in path and not path.endswith('/fixtures.py')]
+          if not active:
+              raise SystemExit('No active Python source found')
+          subprocess.run(['python', '-m', 'black', '--check', '--line-length', '100',
+                          '--skip-string-normalization', *active], check=True)
+          PY
