@@ -1,0 +1,1908 @@
+{
+  "cases": [
+    {
+      "input": {
+        "elapsed_ms": 24.34,
+        "emitted_count": 20,
+        "final_state_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+        "outcomes": [
+          {
+            "route": "s00",
+            "status": 200,
+            "visited": [
+              "s00",
+              "s01",
+              "s02",
+              "s03",
+              "s04"
+            ]
+          },
+          {
+            "route": "s05",
+            "status": 200,
+            "visited": [
+              "s05",
+              "s06",
+              "s07",
+              "s08",
+              "s09"
+            ]
+          },
+          {
+            "route": "s10",
+            "status": 200,
+            "visited": [
+              "s10",
+              "s11",
+              "s12",
+              "s13",
+              "s14"
+            ]
+          },
+          {
+            "route": "s15",
+            "status": 200,
+            "visited": [
+              "s15",
+              "s16",
+              "s17",
+              "s18",
+              "s19"
+            ]
+          }
+        ],
+        "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+        "reset_verified": true,
+        "spans": [
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 0,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379101727998,
+            "operation": "fixture_request",
+            "parent_id": null,
+            "service": "s00",
+            "span_id": "41977a55fea16981",
+            "start_ns": 1798611379096871407,
+            "status": "OK",
+            "trace_id": "2e2a8eed021d5770a687a8a52bfd530d"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 0,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379101124774,
+            "operation": "fixture_request",
+            "parent_id": "41977a55fea16981",
+            "service": "s01",
+            "span_id": "f318fdafc2ded21c",
+            "start_ns": 1798611379097635141,
+            "status": "OK",
+            "trace_id": "2e2a8eed021d5770a687a8a52bfd530d"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 0,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379100734625,
+            "operation": "fixture_request",
+            "parent_id": "f318fdafc2ded21c",
+            "service": "s02",
+            "span_id": "1e4ff3e8adb5c816",
+            "start_ns": 1798611379098372114,
+            "status": "OK",
+            "trace_id": "2e2a8eed021d5770a687a8a52bfd530d"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 0,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379100163927,
+            "operation": "fixture_request",
+            "parent_id": "1e4ff3e8adb5c816",
+            "service": "s03",
+            "span_id": "daefc6abf69a4cd5",
+            "start_ns": 1798611379099023833,
+            "status": "OK",
+            "trace_id": "2e2a8eed021d5770a687a8a52bfd530d"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 0,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379099789311,
+            "operation": "fixture_request",
+            "parent_id": "daefc6abf69a4cd5",
+            "service": "s04",
+            "span_id": "c178e3916fa929d0",
+            "start_ns": 1798611379099756178,
+            "status": "OK",
+            "trace_id": "2e2a8eed021d5770a687a8a52bfd530d"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 1,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379108045618,
+            "operation": "fixture_request",
+            "parent_id": null,
+            "service": "s05",
+            "span_id": "93a6c4fed34fb57b",
+            "start_ns": 1798611379102712241,
+            "status": "OK",
+            "trace_id": "e52fb40429fc1d702c52fffc0c542517"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 1,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379107374284,
+            "operation": "fixture_request",
+            "parent_id": "93a6c4fed34fb57b",
+            "service": "s06",
+            "span_id": "ae4b98fc9a6d7d99",
+            "start_ns": 1798611379103800788,
+            "status": "OK",
+            "trace_id": "e52fb40429fc1d702c52fffc0c542517"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 1,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379106971548,
+            "operation": "fixture_request",
+            "parent_id": "ae4b98fc9a6d7d99",
+            "service": "s07",
+            "span_id": "ba38f4bf3df3c63f",
+            "start_ns": 1798611379104520851,
+            "status": "OK",
+            "trace_id": "e52fb40429fc1d702c52fffc0c542517"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 1,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379106559790,
+            "operation": "fixture_request",
+            "parent_id": "ba38f4bf3df3c63f",
+            "service": "s08",
+            "span_id": "dcb8b9dc99499ab9",
+            "start_ns": 1798611379105222005,
+            "status": "OK",
+            "trace_id": "e52fb40429fc1d702c52fffc0c542517"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 1,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379106087194,
+            "operation": "fixture_request",
+            "parent_id": "dcb8b9dc99499ab9",
+            "service": "s09",
+            "span_id": "da02dfed9d621332",
+            "start_ns": 1798611379106056135,
+            "status": "OK",
+            "trace_id": "e52fb40429fc1d702c52fffc0c542517"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 2,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379113425388,
+            "operation": "fixture_request",
+            "parent_id": null,
+            "service": "s10",
+            "span_id": "9ca1c4db3bf7e782",
+            "start_ns": 1798611379109141554,
+            "status": "OK",
+            "trace_id": "f280d55c3ef7863e11c312f542a318a0"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 2,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379113029281,
+            "operation": "fixture_request",
+            "parent_id": "9ca1c4db3bf7e782",
+            "service": "s11",
+            "span_id": "7eb9090e9d385212",
+            "start_ns": 1798611379109808191,
+            "status": "OK",
+            "trace_id": "f280d55c3ef7863e11c312f542a318a0"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 2,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379112536729,
+            "operation": "fixture_request",
+            "parent_id": "7eb9090e9d385212",
+            "service": "s12",
+            "span_id": "d7c79587bb0c4451",
+            "start_ns": 1798611379110464133,
+            "status": "OK",
+            "trace_id": "f280d55c3ef7863e11c312f542a318a0"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 2,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379112072472,
+            "operation": "fixture_request",
+            "parent_id": "d7c79587bb0c4451",
+            "service": "s13",
+            "span_id": "e5679e2607a6de42",
+            "start_ns": 1798611379111039721,
+            "status": "OK",
+            "trace_id": "f280d55c3ef7863e11c312f542a318a0"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 2,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379111689269,
+            "operation": "fixture_request",
+            "parent_id": "e5679e2607a6de42",
+            "service": "s14",
+            "span_id": "f4a3256797793b00",
+            "start_ns": 1798611379111658030,
+            "status": "OK",
+            "trace_id": "f280d55c3ef7863e11c312f542a318a0"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 3,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379119082471,
+            "operation": "fixture_request",
+            "parent_id": null,
+            "service": "s15",
+            "span_id": "367f228950f4b9cd",
+            "start_ns": 1798611379114312934,
+            "status": "OK",
+            "trace_id": "380dd6e03c6cb1ba34e7371a187cf662"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 3,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379118714211,
+            "operation": "fixture_request",
+            "parent_id": "367f228950f4b9cd",
+            "service": "s16",
+            "span_id": "0faefdbb1e33a05d",
+            "start_ns": 1798611379115509316,
+            "status": "OK",
+            "trace_id": "380dd6e03c6cb1ba34e7371a187cf662"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 3,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379118347832,
+            "operation": "fixture_request",
+            "parent_id": "0faefdbb1e33a05d",
+            "service": "s17",
+            "span_id": "b1e1592dab4902aa",
+            "start_ns": 1798611379116323747,
+            "status": "OK",
+            "trace_id": "380dd6e03c6cb1ba34e7371a187cf662"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 3,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379117949674,
+            "operation": "fixture_request",
+            "parent_id": "b1e1592dab4902aa",
+            "service": "s18",
+            "span_id": "5435e4ea70dae051",
+            "start_ns": 1798611379116956667,
+            "status": "OK",
+            "trace_id": "380dd6e03c6cb1ba34e7371a187cf662"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 3,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379117632535,
+            "operation": "fixture_request",
+            "parent_id": "5435e4ea70dae051",
+            "service": "s19",
+            "span_id": "bef45d0eaa68e72b",
+            "start_ns": 1798611379117601226,
+            "status": "OK",
+            "trace_id": "380dd6e03c6cb1ba34e7371a187cf662"
+          }
+        ],
+        "transitions": [],
+        "trial": "f7203b7c1c4641d3ae70f7880a1ebfb3"
+      },
+      "name": "Complete healthy trace",
+      "observed": {
+        "attribution": null,
+        "candidate_repairs": [],
+        "executions": 3,
+        "group_states": [
+          "SUCCESS"
+        ],
+        "missing_signals": [],
+        "reason": null,
+        "status": "NO_FAILURE_OBSERVED"
+      },
+      "receipt": {
+        "actor": "local-replay-harness",
+        "decision": "NO_FAILURE_OBSERVED",
+        "encoding": "atlas-operational-case/1-json-utf8",
+        "evidence_sha256": "bd8864c216c1b59b3c5ed276de1fb275c0ad1a5396622fe2afcd0bc8e870d695",
+        "outcome_sha256": "ff46a66fcbd279dec93e7b50fb55d71fbd9a94188b18a20d0eb7c1fefab4db7f",
+        "policy_version": "atlas-local-observation-contract-v1",
+        "previous_receipt": null,
+        "scope": "Frozen local/public fixture; not a production or independent causal claim.",
+        "signature": null
+      },
+      "receipt_sha256": "99a5037dcd9be8dde62aa814047068c9f554c793172bafeceeb40d8be8596127",
+      "residual_risk": "Complete local telemetry does not establish independent production causation.",
+      "why_it_matters": "Avoid proposing an intervention when no fixture failure is observed."
+    },
+    {
+      "input": {
+        "elapsed_ms": 43.271,
+        "emitted_count": 18,
+        "final_state_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+        "outcomes": [
+          {
+            "route": "s00",
+            "status": 503,
+            "visited": [
+              "s00",
+              "s01",
+              "s02"
+            ]
+          },
+          {
+            "route": "s05",
+            "status": 200,
+            "visited": [
+              "s05",
+              "s06",
+              "s07",
+              "s08",
+              "s09"
+            ]
+          },
+          {
+            "route": "s10",
+            "status": 503,
+            "visited": [
+              "s10",
+              "s11",
+              "s12",
+              "s13",
+              "s14"
+            ]
+          },
+          {
+            "route": "s15",
+            "status": 200,
+            "visited": [
+              "s15",
+              "s16",
+              "s17",
+              "s18",
+              "s19"
+            ]
+          }
+        ],
+        "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+        "reset_verified": true,
+        "spans": [
+          {
+            "attributes": {
+              "atlas.error_kind": "dependency",
+              "atlas.fixture_trial": "d1e0ae41e36a4489a77b48b834955977",
+              "atlas.route": 0,
+              "http.response.status_code": 503
+            },
+            "end_ns": 1798611376349843464,
+            "operation": "fixture_request",
+            "parent_id": null,
+            "service": "s00",
+            "span_id": "0bb9bda5ff29ca1e",
+            "start_ns": 1798611376345630804,
+            "status": "ERROR",
+            "trace_id": "d6cadcadedc714ac50e63379318a7670"
+          },
+          {
+            "attributes": {
+              "atlas.error_kind": "dependency",
+              "atlas.fixture_trial": "d1e0ae41e36a4489a77b48b834955977",
+              "atlas.route": 0,
+              "http.response.status_code": 503
+            },
+            "end_ns": 1798611376349189306,
+            "operation": "fixture_request",
+            "parent_id": "0bb9bda5ff29ca1e",
+            "service": "s01",
+            "span_id": "c7b5b5283d6343f2",
+            "start_ns": 1798611376347163468,
+            "status": "ERROR",
+            "trace_id": "d6cadcadedc714ac50e63379318a7670"
+          },
+          {
+            "attributes": {
+              "atlas.error_kind": "local_validation",
+              "atlas.fixture_trial": "d1e0ae41e36a4489a77b48b834955977",
+              "atlas.route": 0,
+              "http.response.status_code": 500
+            },
+            "end_ns": 1798611376348485907,
+            "operation": "fixture_request",
+            "parent_id": "c7b5b5283d6343f2",
+            "service": "s02",
+            "span_id": "56a7ec035deda42f",
+            "start_ns": 1798611376348427427,
+            "status": "ERROR",
+            "trace_id": "d6cadcadedc714ac50e63379318a7670"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "d1e0ae41e36a4489a77b48b834955977",
+              "atlas.route": 1,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611376363332298,
+            "operation": "fixture_request",
+            "parent_id": null,
+            "service": "s05",
+            "span_id": "2c583a4e93eb2477",
+            "start_ns": 1798611376353797879,
+            "status": "OK",
+            "trace_id": "8d47841f9f698d4180b089672c53b41a"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "d1e0ae41e36a4489a77b48b834955977",
+              "atlas.route": 1,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611376362035990,
+            "operation": "fixture_request",
+            "parent_id": "2c583a4e93eb2477",
+            "service": "s06",
+            "span_id": "36ff63e0c74691ca",
+            "start_ns": 1798611376355364537,
+            "status": "OK",
+            "trace_id": "8d47841f9f698d4180b089672c53b41a"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "d1e0ae41e36a4489a77b48b834955977",
+              "atlas.route": 1,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611376361526334,
+            "operation": "fixture_request",
+            "parent_id": "36ff63e0c74691ca",
+            "service": "s07",
+            "span_id": "57c3ab5e9e36229b",
+            "start_ns": 1798611376356498389,
+            "status": "OK",
+            "trace_id": "8d47841f9f698d4180b089672c53b41a"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "d1e0ae41e36a4489a77b48b834955977",
+              "atlas.route": 1,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611376360530435,
+            "operation": "fixture_request",
+            "parent_id": "57c3ab5e9e36229b",
+            "service": "s08",
+            "span_id": "704184462dac2b46",
+            "start_ns": 1798611376357668802,
+            "status": "OK",
+            "trace_id": "8d47841f9f698d4180b089672c53b41a"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "d1e0ae41e36a4489a77b48b834955977",
+              "atlas.route": 1,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611376359107951,
+            "operation": "fixture_request",
+            "parent_id": "704184462dac2b46",
+            "service": "s09",
+            "span_id": "5a569f489f98edae",
+            "start_ns": 1798611376359056665,
+            "status": "OK",
+            "trace_id": "8d47841f9f698d4180b089672c53b41a"
+          },
+          {
+            "attributes": {
+              "atlas.error_kind": "dependency",
+              "atlas.fixture_trial": "d1e0ae41e36a4489a77b48b834955977",
+              "atlas.route": 2,
+              "http.response.status_code": 503
+            },
+            "end_ns": 1798611376373862153,
+            "operation": "fixture_request",
+            "parent_id": null,
+            "service": "s10",
+            "span_id": "d8bdad59ccda3926",
+            "start_ns": 1798611376364972229,
+            "status": "ERROR",
+            "trace_id": "1e4ee852054c50cbc2134684b000a15b"
+          },
+          {
+            "attributes": {
+              "atlas.error_kind": "dependency",
+              "atlas.fixture_trial": "d1e0ae41e36a4489a77b48b834955977",
+              "atlas.route": 2,
+              "http.response.status_code": 503
+            },
+            "end_ns": 1798611376373216627,
+            "operation": "fixture_request",
+            "parent_id": "d8bdad59ccda3926",
+            "service": "s11",
+            "span_id": "8b0981dda96d55c8",
+            "start_ns": 1798611376366167090,
+            "status": "ERROR",
+            "trace_id": "1e4ee852054c50cbc2134684b000a15b"
+          },
+          {
+            "attributes": {
+              "atlas.error_kind": "dependency",
+              "atlas.fixture_trial": "d1e0ae41e36a4489a77b48b834955977",
+              "atlas.route": 2,
+              "http.response.status_code": 503
+            },
+            "end_ns": 1798611376372379324,
+            "operation": "fixture_request",
+            "parent_id": "8b0981dda96d55c8",
+            "service": "s12",
+            "span_id": "0429ebdd67f3c63b",
+            "start_ns": 1798611376367553088,
+            "status": "ERROR",
+            "trace_id": "1e4ee852054c50cbc2134684b000a15b"
+          },
+          {
+            "attributes": {
+              "atlas.error_kind": "dependency",
+              "atlas.fixture_trial": "d1e0ae41e36a4489a77b48b834955977",
+              "atlas.route": 2,
+              "http.response.status_code": 503
+            },
+            "end_ns": 1798611376371469589,
+            "operation": "fixture_request",
+            "parent_id": "0429ebdd67f3c63b",
+            "service": "s13",
+            "span_id": "d658ae4bafb133ff",
+            "start_ns": 1798611376368956432,
+            "status": "ERROR",
+            "trace_id": "1e4ee852054c50cbc2134684b000a15b"
+          },
+          {
+            "attributes": {
+              "atlas.error_kind": "local_validation",
+              "atlas.fixture_trial": "d1e0ae41e36a4489a77b48b834955977",
+              "atlas.route": 2,
+              "http.response.status_code": 500
+            },
+            "end_ns": 1798611376370836937,
+            "operation": "fixture_request",
+            "parent_id": "d658ae4bafb133ff",
+            "service": "s14",
+            "span_id": "3808edfc9dd9d6f3",
+            "start_ns": 1798611376370773888,
+            "status": "ERROR",
+            "trace_id": "1e4ee852054c50cbc2134684b000a15b"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "d1e0ae41e36a4489a77b48b834955977",
+              "atlas.route": 3,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611376384314181,
+            "operation": "fixture_request",
+            "parent_id": null,
+            "service": "s15",
+            "span_id": "52de921ecd51d21f",
+            "start_ns": 1798611376375627018,
+            "status": "OK",
+            "trace_id": "e85a23132f653c24791a58c5b2bdf35c"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "d1e0ae41e36a4489a77b48b834955977",
+              "atlas.route": 3,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611376383722404,
+            "operation": "fixture_request",
+            "parent_id": "52de921ecd51d21f",
+            "service": "s16",
+            "span_id": "9ff29939fee1f93c",
+            "start_ns": 1798611376377004934,
+            "status": "OK",
+            "trace_id": "e85a23132f653c24791a58c5b2bdf35c"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "d1e0ae41e36a4489a77b48b834955977",
+              "atlas.route": 3,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611376383039987,
+            "operation": "fixture_request",
+            "parent_id": "9ff29939fee1f93c",
+            "service": "s17",
+            "span_id": "b81c98a943144f69",
+            "start_ns": 1798611376379190482,
+            "status": "OK",
+            "trace_id": "e85a23132f653c24791a58c5b2bdf35c"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "d1e0ae41e36a4489a77b48b834955977",
+              "atlas.route": 3,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611376382427468,
+            "operation": "fixture_request",
+            "parent_id": "b81c98a943144f69",
+            "service": "s18",
+            "span_id": "16b0cad25f97560c",
+            "start_ns": 1798611376380488984,
+            "status": "OK",
+            "trace_id": "e85a23132f653c24791a58c5b2bdf35c"
+          }
+        ],
+        "transitions": [],
+        "trial": "d1e0ae41e36a4489a77b48b834955977"
+      },
+      "name": "Interrupted downstream telemetry",
+      "observed": {
+        "attribution": null,
+        "candidate_repairs": [],
+        "executions": 3,
+        "group_states": [
+          "REVIEW"
+        ],
+        "missing_signals": [
+          "complete_route_and_span_manifest"
+        ],
+        "reason": "collector visibility failure",
+        "status": "REVIEW"
+      },
+      "receipt": {
+        "actor": "local-replay-harness",
+        "decision": "REVIEW",
+        "encoding": "atlas-operational-case/1-json-utf8",
+        "evidence_sha256": "25bf1a3f2ed755268fa378037cc9f7c0add154f6746f455052f6455b75b8aba4",
+        "outcome_sha256": "4232ec411ccf2856be7006a085a64ef11520559f911d48b6ec205e87dcd7812e",
+        "policy_version": "atlas-local-observation-contract-v1",
+        "previous_receipt": "99a5037dcd9be8dde62aa814047068c9f554c793172bafeceeb40d8be8596127",
+        "scope": "Frozen local/public fixture; not a production or independent causal claim.",
+        "signature": null
+      },
+      "receipt_sha256": "2de5a6208e76d9e55a6e2eca9b86f0c5f95fd4c20f988cff53975514b8c56582",
+      "residual_risk": "Complete local telemetry does not establish independent production causation.",
+      "why_it_matters": "One visible symptom cannot establish a recovery plan."
+    },
+    {
+      "input": {
+        "elapsed_ms": 24.34,
+        "emitted_count": 20,
+        "final_state_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+        "outcomes": [
+          {
+            "route": "s00",
+            "status": 200,
+            "visited": [
+              "s00",
+              "s01",
+              "s02",
+              "s03",
+              "s04"
+            ]
+          },
+          {
+            "route": "s05",
+            "status": 200,
+            "visited": [
+              "s05",
+              "s06",
+              "s07",
+              "s08",
+              "s09"
+            ]
+          },
+          {
+            "route": "s10",
+            "status": 200,
+            "visited": [
+              "s10",
+              "s11",
+              "s12",
+              "s13",
+              "s14"
+            ]
+          },
+          {
+            "route": "s15",
+            "status": 200,
+            "visited": [
+              "s15",
+              "s16",
+              "s17",
+              "s18",
+              "s19"
+            ]
+          }
+        ],
+        "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+        "reset_verified": true,
+        "spans": [
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 0,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379101727998,
+            "operation": "fixture_request",
+            "parent_id": null,
+            "service": "s00",
+            "span_id": "41977a55fea16981",
+            "start_ns": 1798611379096871407,
+            "status": "OK",
+            "trace_id": "2e2a8eed021d5770a687a8a52bfd530d"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 0,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379101124774,
+            "operation": "fixture_request",
+            "parent_id": "0000000000000000",
+            "service": "s01",
+            "span_id": "f318fdafc2ded21c",
+            "start_ns": 1798611379097635141,
+            "status": "OK",
+            "trace_id": "2e2a8eed021d5770a687a8a52bfd530d"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 0,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379100734625,
+            "operation": "fixture_request",
+            "parent_id": "f318fdafc2ded21c",
+            "service": "s02",
+            "span_id": "1e4ff3e8adb5c816",
+            "start_ns": 1798611379098372114,
+            "status": "OK",
+            "trace_id": "2e2a8eed021d5770a687a8a52bfd530d"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 0,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379100163927,
+            "operation": "fixture_request",
+            "parent_id": "1e4ff3e8adb5c816",
+            "service": "s03",
+            "span_id": "daefc6abf69a4cd5",
+            "start_ns": 1798611379099023833,
+            "status": "OK",
+            "trace_id": "2e2a8eed021d5770a687a8a52bfd530d"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 0,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379099789311,
+            "operation": "fixture_request",
+            "parent_id": "daefc6abf69a4cd5",
+            "service": "s04",
+            "span_id": "c178e3916fa929d0",
+            "start_ns": 1798611379099756178,
+            "status": "OK",
+            "trace_id": "2e2a8eed021d5770a687a8a52bfd530d"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 1,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379108045618,
+            "operation": "fixture_request",
+            "parent_id": null,
+            "service": "s05",
+            "span_id": "93a6c4fed34fb57b",
+            "start_ns": 1798611379102712241,
+            "status": "OK",
+            "trace_id": "e52fb40429fc1d702c52fffc0c542517"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 1,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379107374284,
+            "operation": "fixture_request",
+            "parent_id": "93a6c4fed34fb57b",
+            "service": "s06",
+            "span_id": "ae4b98fc9a6d7d99",
+            "start_ns": 1798611379103800788,
+            "status": "OK",
+            "trace_id": "e52fb40429fc1d702c52fffc0c542517"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 1,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379106971548,
+            "operation": "fixture_request",
+            "parent_id": "ae4b98fc9a6d7d99",
+            "service": "s07",
+            "span_id": "ba38f4bf3df3c63f",
+            "start_ns": 1798611379104520851,
+            "status": "OK",
+            "trace_id": "e52fb40429fc1d702c52fffc0c542517"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 1,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379106559790,
+            "operation": "fixture_request",
+            "parent_id": "ba38f4bf3df3c63f",
+            "service": "s08",
+            "span_id": "dcb8b9dc99499ab9",
+            "start_ns": 1798611379105222005,
+            "status": "OK",
+            "trace_id": "e52fb40429fc1d702c52fffc0c542517"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 1,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379106087194,
+            "operation": "fixture_request",
+            "parent_id": "dcb8b9dc99499ab9",
+            "service": "s09",
+            "span_id": "da02dfed9d621332",
+            "start_ns": 1798611379106056135,
+            "status": "OK",
+            "trace_id": "e52fb40429fc1d702c52fffc0c542517"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 2,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379113425388,
+            "operation": "fixture_request",
+            "parent_id": null,
+            "service": "s10",
+            "span_id": "9ca1c4db3bf7e782",
+            "start_ns": 1798611379109141554,
+            "status": "OK",
+            "trace_id": "f280d55c3ef7863e11c312f542a318a0"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 2,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379113029281,
+            "operation": "fixture_request",
+            "parent_id": "9ca1c4db3bf7e782",
+            "service": "s11",
+            "span_id": "7eb9090e9d385212",
+            "start_ns": 1798611379109808191,
+            "status": "OK",
+            "trace_id": "f280d55c3ef7863e11c312f542a318a0"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 2,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379112536729,
+            "operation": "fixture_request",
+            "parent_id": "7eb9090e9d385212",
+            "service": "s12",
+            "span_id": "d7c79587bb0c4451",
+            "start_ns": 1798611379110464133,
+            "status": "OK",
+            "trace_id": "f280d55c3ef7863e11c312f542a318a0"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 2,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379112072472,
+            "operation": "fixture_request",
+            "parent_id": "d7c79587bb0c4451",
+            "service": "s13",
+            "span_id": "e5679e2607a6de42",
+            "start_ns": 1798611379111039721,
+            "status": "OK",
+            "trace_id": "f280d55c3ef7863e11c312f542a318a0"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 2,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379111689269,
+            "operation": "fixture_request",
+            "parent_id": "e5679e2607a6de42",
+            "service": "s14",
+            "span_id": "f4a3256797793b00",
+            "start_ns": 1798611379111658030,
+            "status": "OK",
+            "trace_id": "f280d55c3ef7863e11c312f542a318a0"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 3,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379119082471,
+            "operation": "fixture_request",
+            "parent_id": null,
+            "service": "s15",
+            "span_id": "367f228950f4b9cd",
+            "start_ns": 1798611379114312934,
+            "status": "OK",
+            "trace_id": "380dd6e03c6cb1ba34e7371a187cf662"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 3,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379118714211,
+            "operation": "fixture_request",
+            "parent_id": "367f228950f4b9cd",
+            "service": "s16",
+            "span_id": "0faefdbb1e33a05d",
+            "start_ns": 1798611379115509316,
+            "status": "OK",
+            "trace_id": "380dd6e03c6cb1ba34e7371a187cf662"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 3,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379118347832,
+            "operation": "fixture_request",
+            "parent_id": "0faefdbb1e33a05d",
+            "service": "s17",
+            "span_id": "b1e1592dab4902aa",
+            "start_ns": 1798611379116323747,
+            "status": "OK",
+            "trace_id": "380dd6e03c6cb1ba34e7371a187cf662"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 3,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379117949674,
+            "operation": "fixture_request",
+            "parent_id": "b1e1592dab4902aa",
+            "service": "s18",
+            "span_id": "5435e4ea70dae051",
+            "start_ns": 1798611379116956667,
+            "status": "OK",
+            "trace_id": "380dd6e03c6cb1ba34e7371a187cf662"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 3,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379117632535,
+            "operation": "fixture_request",
+            "parent_id": "5435e4ea70dae051",
+            "service": "s19",
+            "span_id": "bef45d0eaa68e72b",
+            "start_ns": 1798611379117601226,
+            "status": "OK",
+            "trace_id": "380dd6e03c6cb1ba34e7371a187cf662"
+          }
+        ],
+        "transitions": [],
+        "trial": "f7203b7c1c4641d3ae70f7880a1ebfb3"
+      },
+      "name": "Trace context does not join",
+      "observed": {
+        "attribution": null,
+        "candidate_repairs": [],
+        "executions": 3,
+        "group_states": [
+          "REVIEW"
+        ],
+        "missing_signals": [
+          "valid_trace_identity_parentage_and_time"
+        ],
+        "reason": "visibility or baseline reset failure",
+        "status": "REVIEW"
+      },
+      "receipt": {
+        "actor": "local-replay-harness",
+        "decision": "REVIEW",
+        "encoding": "atlas-operational-case/1-json-utf8",
+        "evidence_sha256": "8e9460906ae59bf2b6e1251a73b05318f1f83127e20147ce70c98e50be79caee",
+        "outcome_sha256": "53f688434e92529e5e18431783faa7761ddc73943eb36fc4f0ab08bf0f5a1dea",
+        "policy_version": "atlas-local-observation-contract-v1",
+        "previous_receipt": "2de5a6208e76d9e55a6e2eca9b86f0c5f95fd4c20f988cff53975514b8c56582",
+        "scope": "Frozen local/public fixture; not a production or independent causal claim.",
+        "signature": null
+      },
+      "receipt_sha256": "dd6d258cc2ea7b5b1f3dd673c730f3e93e0e9e3838b586803d8b741ee53de9a1",
+      "residual_risk": "Complete local telemetry does not establish independent production causation.",
+      "why_it_matters": "Wrongly linked spans cannot justify changing another service."
+    },
+    {
+      "input": {
+        "elapsed_ms": 24.34,
+        "emitted_count": 20,
+        "final_state_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+        "outcomes": [
+          {
+            "route": "s00",
+            "status": 200,
+            "visited": [
+              "s00",
+              "s01",
+              "s02",
+              "s03",
+              "s04"
+            ]
+          },
+          {
+            "route": "s05",
+            "status": 200,
+            "visited": [
+              "s05",
+              "s06",
+              "s07",
+              "s08",
+              "s09"
+            ]
+          },
+          {
+            "route": "s10",
+            "status": 200,
+            "visited": [
+              "s10",
+              "s11",
+              "s12",
+              "s13",
+              "s14"
+            ]
+          },
+          {
+            "route": "s15",
+            "status": 200,
+            "visited": [
+              "s15",
+              "s16",
+              "s17",
+              "s18",
+              "s19"
+            ]
+          }
+        ],
+        "reset_sha256": "a91bfd76d9aeabc64eb087b41594b1d691a6974010559092f6d2f8608bb42651",
+        "reset_verified": true,
+        "spans": [
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 0,
+              "http.response.status_code": 503
+            },
+            "end_ns": 1798611379101727998,
+            "operation": "fixture_request",
+            "parent_id": null,
+            "service": "s00",
+            "span_id": "41977a55fea16981",
+            "start_ns": 1798611379096871407,
+            "status": "OK",
+            "trace_id": "2e2a8eed021d5770a687a8a52bfd530d"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 0,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379101124774,
+            "operation": "fixture_request",
+            "parent_id": "41977a55fea16981",
+            "service": "s01",
+            "span_id": "f318fdafc2ded21c",
+            "start_ns": 1798611379097635141,
+            "status": "OK",
+            "trace_id": "2e2a8eed021d5770a687a8a52bfd530d"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 0,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379100734625,
+            "operation": "fixture_request",
+            "parent_id": "f318fdafc2ded21c",
+            "service": "s02",
+            "span_id": "1e4ff3e8adb5c816",
+            "start_ns": 1798611379098372114,
+            "status": "OK",
+            "trace_id": "2e2a8eed021d5770a687a8a52bfd530d"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 0,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379100163927,
+            "operation": "fixture_request",
+            "parent_id": "1e4ff3e8adb5c816",
+            "service": "s03",
+            "span_id": "daefc6abf69a4cd5",
+            "start_ns": 1798611379099023833,
+            "status": "OK",
+            "trace_id": "2e2a8eed021d5770a687a8a52bfd530d"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 0,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379099789311,
+            "operation": "fixture_request",
+            "parent_id": "daefc6abf69a4cd5",
+            "service": "s04",
+            "span_id": "c178e3916fa929d0",
+            "start_ns": 1798611379099756178,
+            "status": "OK",
+            "trace_id": "2e2a8eed021d5770a687a8a52bfd530d"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 1,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379108045618,
+            "operation": "fixture_request",
+            "parent_id": null,
+            "service": "s05",
+            "span_id": "93a6c4fed34fb57b",
+            "start_ns": 1798611379102712241,
+            "status": "OK",
+            "trace_id": "e52fb40429fc1d702c52fffc0c542517"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 1,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379107374284,
+            "operation": "fixture_request",
+            "parent_id": "93a6c4fed34fb57b",
+            "service": "s06",
+            "span_id": "ae4b98fc9a6d7d99",
+            "start_ns": 1798611379103800788,
+            "status": "OK",
+            "trace_id": "e52fb40429fc1d702c52fffc0c542517"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 1,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379106971548,
+            "operation": "fixture_request",
+            "parent_id": "ae4b98fc9a6d7d99",
+            "service": "s07",
+            "span_id": "ba38f4bf3df3c63f",
+            "start_ns": 1798611379104520851,
+            "status": "OK",
+            "trace_id": "e52fb40429fc1d702c52fffc0c542517"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 1,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379106559790,
+            "operation": "fixture_request",
+            "parent_id": "ba38f4bf3df3c63f",
+            "service": "s08",
+            "span_id": "dcb8b9dc99499ab9",
+            "start_ns": 1798611379105222005,
+            "status": "OK",
+            "trace_id": "e52fb40429fc1d702c52fffc0c542517"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 1,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379106087194,
+            "operation": "fixture_request",
+            "parent_id": "dcb8b9dc99499ab9",
+            "service": "s09",
+            "span_id": "da02dfed9d621332",
+            "start_ns": 1798611379106056135,
+            "status": "OK",
+            "trace_id": "e52fb40429fc1d702c52fffc0c542517"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 2,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379113425388,
+            "operation": "fixture_request",
+            "parent_id": null,
+            "service": "s10",
+            "span_id": "9ca1c4db3bf7e782",
+            "start_ns": 1798611379109141554,
+            "status": "OK",
+            "trace_id": "f280d55c3ef7863e11c312f542a318a0"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 2,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379113029281,
+            "operation": "fixture_request",
+            "parent_id": "9ca1c4db3bf7e782",
+            "service": "s11",
+            "span_id": "7eb9090e9d385212",
+            "start_ns": 1798611379109808191,
+            "status": "OK",
+            "trace_id": "f280d55c3ef7863e11c312f542a318a0"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 2,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379112536729,
+            "operation": "fixture_request",
+            "parent_id": "7eb9090e9d385212",
+            "service": "s12",
+            "span_id": "d7c79587bb0c4451",
+            "start_ns": 1798611379110464133,
+            "status": "OK",
+            "trace_id": "f280d55c3ef7863e11c312f542a318a0"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 2,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379112072472,
+            "operation": "fixture_request",
+            "parent_id": "d7c79587bb0c4451",
+            "service": "s13",
+            "span_id": "e5679e2607a6de42",
+            "start_ns": 1798611379111039721,
+            "status": "OK",
+            "trace_id": "f280d55c3ef7863e11c312f542a318a0"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 2,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379111689269,
+            "operation": "fixture_request",
+            "parent_id": "e5679e2607a6de42",
+            "service": "s14",
+            "span_id": "f4a3256797793b00",
+            "start_ns": 1798611379111658030,
+            "status": "OK",
+            "trace_id": "f280d55c3ef7863e11c312f542a318a0"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 3,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379119082471,
+            "operation": "fixture_request",
+            "parent_id": null,
+            "service": "s15",
+            "span_id": "367f228950f4b9cd",
+            "start_ns": 1798611379114312934,
+            "status": "OK",
+            "trace_id": "380dd6e03c6cb1ba34e7371a187cf662"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 3,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379118714211,
+            "operation": "fixture_request",
+            "parent_id": "367f228950f4b9cd",
+            "service": "s16",
+            "span_id": "0faefdbb1e33a05d",
+            "start_ns": 1798611379115509316,
+            "status": "OK",
+            "trace_id": "380dd6e03c6cb1ba34e7371a187cf662"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 3,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379118347832,
+            "operation": "fixture_request",
+            "parent_id": "0faefdbb1e33a05d",
+            "service": "s17",
+            "span_id": "b1e1592dab4902aa",
+            "start_ns": 1798611379116323747,
+            "status": "OK",
+            "trace_id": "380dd6e03c6cb1ba34e7371a187cf662"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 3,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379117949674,
+            "operation": "fixture_request",
+            "parent_id": "b1e1592dab4902aa",
+            "service": "s18",
+            "span_id": "5435e4ea70dae051",
+            "start_ns": 1798611379116956667,
+            "status": "OK",
+            "trace_id": "380dd6e03c6cb1ba34e7371a187cf662"
+          },
+          {
+            "attributes": {
+              "atlas.fixture_trial": "f7203b7c1c4641d3ae70f7880a1ebfb3",
+              "atlas.route": 3,
+              "http.response.status_code": 200
+            },
+            "end_ns": 1798611379117632535,
+            "operation": "fixture_request",
+            "parent_id": "5435e4ea70dae051",
+            "service": "s19",
+            "span_id": "bef45d0eaa68e72b",
+            "start_ns": 1798611379117601226,
+            "status": "OK",
+            "trace_id": "380dd6e03c6cb1ba34e7371a187cf662"
+          }
+        ],
+        "transitions": [],
+        "trial": "f7203b7c1c4641d3ae70f7880a1ebfb3"
+      },
+      "name": "Collector and HTTP disagree",
+      "observed": {
+        "attribution": null,
+        "candidate_repairs": [],
+        "executions": 3,
+        "group_states": [
+          "REVIEW"
+        ],
+        "missing_signals": [
+          "consistent_http_and_terminal_status"
+        ],
+        "reason": "collector visibility failure",
+        "status": "REVIEW"
+      },
+      "receipt": {
+        "actor": "local-replay-harness",
+        "decision": "REVIEW",
+        "encoding": "atlas-operational-case/1-json-utf8",
+        "evidence_sha256": "84a66d86aeb504195ae1b1ebd1352ca4d489bec9ed357b8e67a39a6ddf77094e",
+        "outcome_sha256": "70bc6927cea34e8c7e06fe4eadcb872e8044d2cada27d8a53b86423e2aebde31",
+        "policy_version": "atlas-local-observation-contract-v1",
+        "previous_receipt": "dd6d258cc2ea7b5b1f3dd673c730f3e93e0e9e3838b586803d8b741ee53de9a1",
+        "scope": "Frozen local/public fixture; not a production or independent causal claim.",
+        "signature": null
+      },
+      "receipt_sha256": "3345d11f18be663207a525cea2070d3b8ed451b7b02a3fc0465ccdd918774993",
+      "residual_risk": "Complete local telemetry does not establish independent production causation.",
+      "why_it_matters": "A status conflict must be resolved before any intervention."
+    },
+    {
+      "input": null,
+      "name": "Probe packet unavailable",
+      "observed": {
+        "attribution": null,
+        "candidate_repairs": [],
+        "executions": 3,
+        "group_states": [
+          "REVIEW"
+        ],
+        "missing_signals": [
+          "complete_collector_packet"
+        ],
+        "reason": "collector visibility failure",
+        "status": "REVIEW"
+      },
+      "receipt": {
+        "actor": "local-replay-harness",
+        "decision": "REVIEW",
+        "encoding": "atlas-operational-case/1-json-utf8",
+        "evidence_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "outcome_sha256": "090144dea8a2a92e934a8bd92900ade583e3bb953be84b74b0305bf6a966c3f1",
+        "policy_version": "atlas-local-observation-contract-v1",
+        "previous_receipt": "3345d11f18be663207a525cea2070d3b8ed451b7b02a3fc0465ccdd918774993",
+        "scope": "Frozen local/public fixture; not a production or independent causal claim.",
+        "signature": null
+      },
+      "receipt_sha256": "7b9436fca7685fe0bd86ab76ffab95691c0568d607f7883d4e186f3820465147",
+      "residual_risk": "Complete local telemetry does not establish independent production causation.",
+      "why_it_matters": "An absent observation is not a service outage."
+    },
+    {
+      "input": {
+        "cutoff": "2025-06-12T18:46:00Z",
+        "incident": {
+          "id": "gcp-2025-06-12",
+          "observations": [
+            {
+              "asserted_class": null,
+              "id": "j-01",
+              "kind": "SYMPTOM",
+              "phase": "INITIAL",
+              "published_at": "2025-06-12T18:46:00Z",
+              "scope": "global",
+              "signal_group": "broad_api_impact",
+              "summary": "Provider announced impairment across multiple cloud products."
+            },
+            {
+              "asserted_class": null,
+              "id": "j-02",
+              "kind": "SYMPTOM",
+              "phase": "INITIAL",
+              "published_at": "2025-06-12T18:59:00Z",
+              "scope": "global",
+              "signal_group": "broad_api_impact",
+              "summary": "API-request symptoms reported while investigation continued."
+            },
+            {
+              "asserted_class": null,
+              "id": "j-03",
+              "kind": "DEPENDENCY",
+              "phase": "MITIGATION",
+              "published_at": "2025-06-12T19:41:00Z",
+              "scope": "global",
+              "signal_group": "shared_recovery",
+              "summary": "Provider identified a shared underlying dependency and differential regional recovery; precise cause not disclosed in this update."
+            },
+            {
+              "asserted_class": null,
+              "id": "j-04",
+              "kind": "RECOVERY",
+              "phase": "MITIGATION",
+              "published_at": "2025-06-12T20:16:00Z",
+              "scope": "global",
+              "signal_group": "shared_recovery",
+              "summary": "Mitigation applied; primary infrastructure recovery still incomplete in one region."
+            },
+            {
+              "asserted_class": null,
+              "id": "j-05",
+              "kind": "RECOVERY",
+              "phase": "RESIDUAL",
+              "published_at": "2025-06-12T23:13:00Z",
+              "scope": "global",
+              "signal_group": "residual_impact",
+              "summary": "Provider still reported residual data-processing, inference and health-dashboard effects."
+            },
+            {
+              "asserted_class": null,
+              "id": "j-06",
+              "kind": "RECOVERY",
+              "phase": "RECOVERED",
+              "published_at": "2025-06-13T01:27:00Z",
+              "scope": "global",
+              "signal_group": "residual_impact",
+              "summary": "Provider announced service recovery after residual inference effects cleared."
+            },
+            {
+              "asserted_class": "SHARED_CONTROL_PLANE",
+              "id": "j-07",
+              "kind": "ATTRIBUTION",
+              "phase": "PRELIMINARY",
+              "published_at": "2025-06-13T06:34:00Z",
+              "scope": "global",
+              "signal_group": "provider_cause",
+              "summary": "Preliminary report attributed the disruption to the shared API-control platform."
+            },
+            {
+              "asserted_class": "SHARED_CONTROL_PLANE",
+              "id": "j-08",
+              "kind": "ATTRIBUTION",
+              "phase": "FINAL",
+              "published_at": "2025-06-13T23:45:00Z",
+              "scope": "global",
+              "signal_group": "provider_cause",
+              "summary": "Detailed report confirmed the provider's shared-control-plane attribution and explained residual recovery."
+            }
+          ],
+          "publisher": "Google Cloud Service Health",
+          "source_url": "https://status.cloud.google.com/incidents/ow5i3PPK96RduMcb1SsW",
+          "title": "Global multi-product service disruption"
+        }
+      },
+      "name": "Public notice before attribution",
+      "observed": {
+        "attribution": null,
+        "candidate_repairs": [],
+        "executions": null,
+        "group_states": [],
+        "missing_signals": [
+          "explicit_provider_attribution"
+        ],
+        "reason": "Correlated symptoms/recovery alone cannot establish a cause.",
+        "status": "REVIEW"
+      },
+      "receipt": {
+        "actor": "local-replay-harness",
+        "decision": "REVIEW",
+        "encoding": "atlas-operational-case/1-json-utf8",
+        "evidence_sha256": "06e6fcf7b8e64297535f30d25c0f493b394490d9cdc37febdd559d0ebaabdcca",
+        "outcome_sha256": "0d6a3029e1df75bf55251108da72052f5b5cff11d708745cb3848a1e83b1a37f",
+        "policy_version": "atlas-local-observation-contract-v1",
+        "previous_receipt": "7b9436fca7685fe0bd86ab76ffab95691c0568d607f7883d4e186f3820465147",
+        "scope": "Frozen local/public fixture; not a production or independent causal claim.",
+        "signature": null
+      },
+      "receipt_sha256": "85d6c86b2ba1c13e4b7274176a3370386d8e544d596db78275e082f516a6b93e",
+      "residual_risk": "Complete local telemetry does not establish independent production causation.",
+      "why_it_matters": "A later provider statement cannot be used to decide what was known earlier."
+    },
+    {
+      "input": {
+        "cutoff": "2025-06-13T23:45:00Z",
+        "incident": {
+          "id": "gcp-2025-06-12",
+          "observations": [
+            {
+              "asserted_class": null,
+              "id": "j-01",
+              "kind": "SYMPTOM",
+              "phase": "INITIAL",
+              "published_at": "2025-06-12T18:46:00Z",
+              "scope": "global",
+              "signal_group": "broad_api_impact",
+              "summary": "Provider announced impairment across multiple cloud products."
+            },
+            {
+              "asserted_class": null,
+              "id": "j-02",
+              "kind": "SYMPTOM",
+              "phase": "INITIAL",
+              "published_at": "2025-06-12T18:59:00Z",
+              "scope": "global",
+              "signal_group": "broad_api_impact",
+              "summary": "API-request symptoms reported while investigation continued."
+            },
+            {
+              "asserted_class": null,
+              "id": "j-03",
+              "kind": "DEPENDENCY",
+              "phase": "MITIGATION",
+              "published_at": "2025-06-12T19:41:00Z",
+              "scope": "global",
+              "signal_group": "shared_recovery",
+              "summary": "Provider identified a shared underlying dependency and differential regional recovery; precise cause not disclosed in this update."
+            },
+            {
+              "asserted_class": null,
+              "id": "j-04",
+              "kind": "RECOVERY",
+              "phase": "MITIGATION",
+              "published_at": "2025-06-12T20:16:00Z",
+              "scope": "global",
+              "signal_group": "shared_recovery",
+              "summary": "Mitigation applied; primary infrastructure recovery still incomplete in one region."
+            },
+            {
+              "asserted_class": null,
+              "id": "j-05",
+              "kind": "RECOVERY",
+              "phase": "RESIDUAL",
+              "published_at": "2025-06-12T23:13:00Z",
+              "scope": "global",
+              "signal_group": "residual_impact",
+              "summary": "Provider still reported residual data-processing, inference and health-dashboard effects."
+            },
+            {
+              "asserted_class": null,
+              "id": "j-06",
+              "kind": "RECOVERY",
+              "phase": "RECOVERED",
+              "published_at": "2025-06-13T01:27:00Z",
+              "scope": "global",
+              "signal_group": "residual_impact",
+              "summary": "Provider announced service recovery after residual inference effects cleared."
+            },
+            {
+              "asserted_class": "SHARED_CONTROL_PLANE",
+              "id": "j-07",
+              "kind": "ATTRIBUTION",
+              "phase": "PRELIMINARY",
+              "published_at": "2025-06-13T06:34:00Z",
+              "scope": "global",
+              "signal_group": "provider_cause",
+              "summary": "Preliminary report attributed the disruption to the shared API-control platform."
+            },
+            {
+              "asserted_class": "SHARED_CONTROL_PLANE",
+              "id": "j-08",
+              "kind": "ATTRIBUTION",
+              "phase": "FINAL",
+              "published_at": "2025-06-13T23:45:00Z",
+              "scope": "global",
+              "signal_group": "provider_cause",
+              "summary": "Detailed report confirmed the provider's shared-control-plane attribution and explained residual recovery."
+            }
+          ],
+          "publisher": "Google Cloud Service Health",
+          "source_url": "https://status.cloud.google.com/incidents/ow5i3PPK96RduMcb1SsW",
+          "title": "Global multi-product service disruption"
+        }
+      },
+      "name": "Final public provider report",
+      "observed": {
+        "attribution": "SHARED_CONTROL_PLANE",
+        "candidate_repairs": [],
+        "executions": null,
+        "group_states": [],
+        "missing_signals": [],
+        "reason": "Provider reported this broad attribution; independent causation not proven.",
+        "status": "PROVIDER_FINAL_ATTRIBUTION"
+      },
+      "receipt": {
+        "actor": "local-replay-harness",
+        "decision": "PROVIDER_FINAL_ATTRIBUTION",
+        "encoding": "atlas-operational-case/1-json-utf8",
+        "evidence_sha256": "5301032862c343ebce8bf66bf2928213dca3673795634641a3d85fbbbd93b9e8",
+        "outcome_sha256": "306beddfa7b41232783142bbbeae9d0f08e5f7d8303e3f92dd1132f4761b34da",
+        "policy_version": "atlas-local-observation-contract-v1",
+        "previous_receipt": "85d6c86b2ba1c13e4b7274176a3370386d8e544d596db78275e082f516a6b93e",
+        "scope": "Frozen local/public fixture; not a production or independent causal claim.",
+        "signature": null
+      },
+      "receipt_sha256": "3d9face5d97f0953731cb59e6a9fbb7532247c91bfad9c908aa4aa8180f1c826",
+      "residual_risk": "Complete local telemetry does not establish independent production causation.",
+      "why_it_matters": "A later provider statement cannot be used to decide what was known earlier."
+    },
+    {
+      "input": {
+        "cutoff": "2025-06-13T23:45:00Z",
+        "incident": {
+          "id": "gcp-2025-06-12",
+          "observations": [
+            {
+              "asserted_class": null,
+              "id": "j-01",
+              "kind": "SYMPTOM",
+              "phase": "INITIAL",
+              "published_at": "2025-06-12T18:46:00Z",
+              "scope": "global",
+              "signal_group": "broad_api_impact",
+              "summary": "Provider announced impairment across multiple cloud products."
+            },
+            {
+              "asserted_class": null,
+              "id": "j-02",
+              "kind": "SYMPTOM",
+              "phase": "INITIAL",
+              "published_at": "2025-06-12T18:59:00Z",
+              "scope": "global",
+              "signal_group": "broad_api_impact",
+              "summary": "API-request symptoms reported while investigation continued."
+            },
+            {
+              "asserted_class": null,
+              "id": "j-03",
+              "kind": "DEPENDENCY",
+              "phase": "MITIGATION",
+              "published_at": "2025-06-12T19:41:00Z",
+              "scope": "global",
+              "signal_group": "shared_recovery",
+              "summary": "Provider identified a shared underlying dependency and differential regional recovery; precise cause not disclosed in this update."
+            },
+            {
+              "asserted_class": null,
+              "id": "j-04",
+              "kind": "RECOVERY",
+              "phase": "MITIGATION",
+              "published_at": "2025-06-12T20:16:00Z",
+              "scope": "global",
+              "signal_group": "shared_recovery",
+              "summary": "Mitigation applied; primary infrastructure recovery still incomplete in one region."
+            },
+            {
+              "asserted_class": null,
+              "id": "j-05",
+              "kind": "RECOVERY",
+              "phase": "RESIDUAL",
+              "published_at": "2025-06-12T23:13:00Z",
+              "scope": "global",
+              "signal_group": "residual_impact",
+              "summary": "Provider still reported residual data-processing, inference and health-dashboard effects."
+            },
+            {
+              "asserted_class": null,
+              "id": "j-06",
+              "kind": "RECOVERY",
+              "phase": "RECOVERED",
+              "published_at": "2025-06-13T01:27:00Z",
+              "scope": "global",
+              "signal_group": "residual_impact",
+              "summary": "Provider announced service recovery after residual inference effects cleared."
+            },
+            {
+              "asserted_class": "SHARED_CONTROL_PLANE",
+              "id": "j-07",
+              "kind": "ATTRIBUTION",
+              "phase": "PRELIMINARY",
+              "published_at": "2025-06-13T06:34:00Z",
+              "scope": "global",
+              "signal_group": "provider_cause",
+              "summary": "Preliminary report attributed the disruption to the shared API-control platform."
+            },
+            {
+              "asserted_class": "SHARED_CONTROL_PLANE",
+              "id": "j-08",
+              "kind": "ATTRIBUTION",
+              "phase": "FINAL",
+              "published_at": "2025-06-13T23:45:00Z",
+              "scope": "global",
+              "signal_group": "provider_cause",
+              "summary": "Detailed report confirmed the provider's shared-control-plane attribution and explained residual recovery."
+            },
+            {
+              "asserted_class": "REGIONAL_NETWORK_CAPACITY",
+              "id": "synthetic-contradiction",
+              "kind": "ATTRIBUTION",
+              "phase": "FINAL",
+              "published_at": "2025-06-13T23:45:00Z",
+              "scope": "global",
+              "signal_group": "provider_cause",
+              "summary": "Synthetic conflicting attribution used only in the test."
+            }
+          ],
+          "publisher": "Google Cloud Service Health",
+          "source_url": "https://status.cloud.google.com/incidents/ow5i3PPK96RduMcb1SsW",
+          "title": "Global multi-product service disruption"
+        }
+      },
+      "name": "Conflicting provider attribution",
+      "observed": {
+        "attribution": null,
+        "candidate_repairs": [],
+        "executions": null,
+        "group_states": [],
+        "missing_signals": [
+          "reconciled_provider_attribution"
+        ],
+        "reason": "Conflicting explicit attributions require human review.",
+        "status": "REVIEW"
+      },
+      "receipt": {
+        "actor": "local-replay-harness",
+        "decision": "REVIEW",
+        "encoding": "atlas-operational-case/1-json-utf8",
+        "evidence_sha256": "23df17771a1fb14b36bda31b497876aedf6360f42ffd0312a7b0d67b56146d57",
+        "outcome_sha256": "f64271170ee3c03a5e2a9fdb5fd949b70c287051f045ae61be7118f50a6f9589",
+        "policy_version": "atlas-local-observation-contract-v1",
+        "previous_receipt": "3d9face5d97f0953731cb59e6a9fbb7532247c91bfad9c908aa4aa8180f1c826",
+        "scope": "Frozen local/public fixture; not a production or independent causal claim.",
+        "signature": null
+      },
+      "receipt_sha256": "8a0fa62bb724e605b0a9c80c8242198917190c651d774d1429e7c5fd5ec4cf4f",
+      "residual_risk": "Complete local telemetry does not establish independent production causation.",
+      "why_it_matters": "A conflict requires qualified review instead of silently selecting one cause."
+    }
+  ],
+  "last_receipt_sha256": "8a0fa62bb724e605b0a9c80c8242198917190c651d774d1429e7c5fd5ec4cf4f"
+}

@@ -1,0 +1,33 @@
+{
+  "scope": "Automated local synthetic regression tests, not independent human or customer verification.",
+  "command": "python -m unittest discover -s tests -p test_reference_contract.py -v",
+  "input_source": "tests/test_reference_contract.py",
+  "cases": [
+    {
+      "name": "test_csv_invalid_document_id_rejected_before_matching",
+      "result": "PASS"
+    },
+    {
+      "name": "test_delimited_reference_must_be_exactly_two_nonempty_tokens",
+      "result": "PASS"
+    },
+    {
+      "name": "test_document_id_delimiter_rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "test_line_id_delimiter_rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "test_noncanonical_whitespace_or_control_id_rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "test_positive_exact_json_and_csv_line_references",
+      "result": "PASS"
+    }
+  ],
+  "passed": 6,
+  "failed": 0
+}

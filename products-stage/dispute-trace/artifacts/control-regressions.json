@@ -1,0 +1,33 @@
+{
+  "scope": "Automated local synthetic regression tests, not independent human or customer verification.",
+  "command": "python -m unittest discover -s tests -p test_crm_lifecycle.py -v",
+  "input_source": "tests/test_crm_lifecycle.py",
+  "cases": [
+    {
+      "name": "test_exact_duplicate_close_remains_idempotent",
+      "result": "PASS"
+    },
+    {
+      "name": "test_no_crm_closure_required_for_customer_confirmation",
+      "result": "PASS"
+    },
+    {
+      "name": "test_reopen_without_prior_close_withholds_even_later_confirmation",
+      "result": "PASS"
+    },
+    {
+      "name": "test_repeated_distinct_closures_withhold",
+      "result": "PASS"
+    },
+    {
+      "name": "test_repeated_distinct_reopens_withhold",
+      "result": "PASS"
+    },
+    {
+      "name": "test_valid_closure_and_reopen_retains_new_confirmation",
+      "result": "PASS"
+    }
+  ],
+  "passed": 6,
+  "failed": 0
+}

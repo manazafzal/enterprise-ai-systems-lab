@@ -90,3 +90,53 @@ of defects (144 red cases before correction). It includes 100 actual local
 from two public provider incidents. The remaining cases are synthetic/model-based,
 not human trials or production telemetry. Raw and corrected records, reproducible
 runner and regression logs are included; earlier evidence is unchanged.
+
+## Operational evidence requirements (local replay)
+
+**Engineering decision.** The previous local investigator correctly returned REVIEW
+on incomplete telemetry, but could label the underlying trial group FAILURE and
+still show partial leaf candidates and an observed route count as if established.
+This concealed an important distinction between a service failure and failed
+collection. In a frozen red replay with one missing span, the previous inspector
+returned candidate leaves s02/s14 and two failures despite incomplete evidence.
+The new inspector emits an explicit missing/conflicting evidence requirements list,
+withholds route counts and candidate leaves, and labels the group REVIEW. The parent
+result includes a union of requirements across all attempted trials. Budget
+exhaustion and mixed repeated outcomes also identify what remains unverified.
+As-of public notices distinguish absent explicit provider attribution from
+contradictory attribution and never invent an independent cause.
+
+* Decision boundary: evaluate completeness of a fixed owned local trace registry,
+  or qualified public provider statements by publication cutoff. Never infer
+  customer/root-cause conclusions, remediate external infrastructure, or execute
+  arbitrary URLs/actions.
+* Evidence and limits: four complete route manifests, matching span counts and W3C
+  trace identity/parentage/time, consistent status and reset, repeat consistency;
+  20 owned services, 3–9 repeated executions and absolute cap 300. Missing evidence
+  yields REVIEW, with no candidate intervention or reliable aggregate failure count.
+  A healthy fixture only yields NO_FAILURE_OBSERVED, not incident-free assurance.
+* Durable evidence: frozen recorded loopback collector packets, public normalized
+  notice rows and clearly labelled synthetic changes. New operational receipts
+  contain a version, input and outcome SHA-256, prior receipt digest, local replay
+  actor, and explicitly null signature (hash-chain evidence only). Old published
+  evidence and hosted data remain byte-identical. A full receipt replay reproduces
+  the eight cases and their chain exactly.
+* Residual risk: observations may be semantically wrong even when complete; the
+  fixed registry does not detect uninstrumented dependencies or real independent
+  causal alternatives. This local test does not attest production availability,
+  coverage, clocks or provider claims. The public replay remains a fixed read-only
+  study, not a new hosted diagnostic service.
+
+```sh
+python -m unittest discover -s tests -p test_operational_review_cases.py -v
+PYTHONPATH=. python tests/test_operational_review_cases.py >/tmp/atlas-operational.json
+cmp /tmp/atlas-operational.json evidence/operational-review-cases.json
+```
+
+[Eight recorded cases](evidence/operational-review-cases.json): complete healthy
+trace, missing collector export, broken trace-parent context, conflicting HTTP
+status, unavailable collector packet, pre-attribution public notice, qualified
+final provider statement, and conflicting attribution. A re-run of the full
+1,264-scenario campaign also passed locally (100 real loopback probes, 64 public
+notice reconstruction cases, remaining synthetic/model-based scenarios). These
+are AI-executed automated tests, not human or production field tests.

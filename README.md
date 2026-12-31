@@ -10,6 +10,8 @@ This repository contains **two of the six featured systems** and **three of the 
 
 **2,464 recorded scenarios** across DataChronos and Incident Atlas, part of the 7,940-case cross-repository automated verification campaign. These are independently runnable, bounded research implementations and evidence, not authenticated customer deployments.
 
+[Enterprise Control Contract and architecture overview](https://github.com/manazafzal/frontier-enterprise-ai/tree/main/controls)
+
 ## Featured systems
 
 | System | Current source | Public workbench | Recorded scenario evidence |

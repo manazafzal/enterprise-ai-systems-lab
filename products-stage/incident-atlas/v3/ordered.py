@@ -1,7 +1,7 @@
 """Non-monotone stateful fixture: bounded ordered search, no arbitrary external action."""
 
 from itertools import permutations
-from diagnosis import collect_attempt, wilson
+from diagnosis import collect_attempt, review_signals, wilson
 
 REGISTRY = ('s02', 's04', 's07', 's14')
 
@@ -124,6 +124,7 @@ def investigate_ordered(run, repeats=3, max_executions=180):
             **base,
             'status': 'REVIEW',
             'reason': str(err),
+            'missing_signals': review_signals(groups, str(err)),
             'executions': count,
             'baseline': groups[0] if groups else None,
             'trial_groups': groups,
